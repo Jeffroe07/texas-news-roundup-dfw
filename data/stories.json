@@ -1,7 +1,511 @@
 {
-  "updated_at": "2026-12-05T03:35:41.720502+00:00",
-  "count": 186,
+  "updated_at": "2026-12-05T12:36:21.878099+00:00",
+  "count": 198,
   "stories": [
+    {
+      "id": "4343f76c6a764a086087",
+      "title": "Kyrie Irving joins Mavericks' growing injury list in NBA Cup quarterfinal loss to Spurs",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXMyQmtYR1h0bGVzU0lRS2E4dXc2bC1JWkZhMFdmLVpGdW9XalBMMTdmYTlsVkVqd3FGUlFZNXNJcFFYSngyUWlVN3dpZWhOU08wWWxHa291Vnk1VVUwUm1CLU40NUg2ZGRNTmlLVW5QcnJXOGd5YnVNQU15d0N2TEZfWVR4elRFUU1qZ2E1ZVBFV3psaDF6TmNOMG9NRFYtb1poYTdBMEs3ZXlB?oc=5",
+      "source": "Dallas News",
+      "summary": "Kyrie Irving joins Mavericks' growing injury list in NBA Cup quarterfinal loss to Spurs Dallas News",
+      "published_at": "2026-12-05T12:05:50+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\nKyrie Irving joins Mavericks' growing injury list in NBA Cup quarterfinal loss to Spurs\n\nSource: Dallas News\nRead more: https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXMyQmtYR1h0bGVzU0lRS2E4dXc2bC1JWkZhMFdmLVpGdW9XalBMMTdmYTlsVkVqd3FGUlFZNXNJcFFYSngyUWlVN3dpZWhOU08wWWxHa291Vnk1VVUwUm1CLU40NUg2ZGRNTmlLVW5QcnJXOGd5YnVNQU15d0N2TEZfWVR4elRFUU1qZ2E1ZVBFV3psaDF6TmNOMG9NRFYtb1poYTdBMEs3ZXlB?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "f924dcbae849f18f9996",
+      "title": "Tornadoes, large hail possible as severe storms threaten North Texas Saturday. Here’s the timeline",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDhvMEhPMk9QNkp1NDlxTlRWNzdwMlM5bnctbGoxMFh5cXNTVjNjdkh1MlNsQTFfZ3QzWFZyaVdHNDNEWmNNTkVXRnZWOGZFbXNiQjY0dk1yVmdvWWdPT3JxbzhwT1BRWjNUbnBNbjZDRFdFVGVmOHJoRF9iZnczREhMWnlvcGx5ZlVfN2VIVk4xNjk4QTVxU01LdVg0azN3ZGRNeTdxUzU?oc=5",
+      "source": "Dallas News",
+      "summary": "Tornadoes, large hail possible as severe storms threaten North Texas Saturday. Here’s the timeline Dallas News",
+      "published_at": "2026-12-05T12:02:38+00:00",
+      "category": "Weather",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🌪️ WEATHER — DFW\n\nTornadoes, large hail possible as severe storms threaten North Texas Saturday. Here’s the timeline\n\nSource: Dallas News\nRead more: https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDhvMEhPMk9QNkp1NDlxTlRWNzdwMlM5bnctbGoxMFh5cXNTVjNjdkh1MlNsQTFfZ3QzWFZyaVdHNDNEWmNNTkVXRnZWOGZFbXNiQjY0dk1yVmdvWWdPT3JxbzhwT1BRWjNUbnBNbjZDRFdFVGVmOHJoRF9iZnczREhMWnlvcGx5ZlVfN2VIVk4xNjk4QTVxU01LdVg0azN3ZGRNeTdxUzU?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "4c92555e86ad8c9c1e64",
+      "title": "Washington imbroglio leads Fort Worth attorney to federal bench nomination",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXdKTnM1aFB1V3hiMEdQNlJXYzU5ajVERHlrbWR5clFvU2dpS2praWZneU9EeWRpaHo1WURZRnM4RHcta2NJeXlQQlFFUmUtRG1ZR2IxVmphQlNPekRtWEVZWGliVV9oXzVTR001RHdFcXFZMEJKRDJETUVXZ2RNSEpKYldwa2hELXNNVWotc2phOVo1VUNRNFFqd00xVWQ3ci1Va01GbDdweW4tLUhqN1NXYlI?oc=5",
+      "source": "Fort Worth Report",
+      "summary": "Washington imbroglio leads Fort Worth attorney to federal bench nomination Fort Worth Report",
+      "published_at": "2026-12-05T12:00:55+00:00",
+      "category": "Breaking",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🔴 BREAKING — DFW\n\nWashington imbroglio leads Fort Worth attorney to federal bench nomination\n\nSource: Fort Worth Report\nRead more: https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXdKTnM1aFB1V3hiMEdQNlJXYzU5ajVERHlrbWR5clFvU2dpS2praWZneU9EeWRpaHo1WURZRnM4RHcta2NJeXlQQlFFUmUtRG1ZR2IxVmphQlNPekRtWEVZWGliVV9oXzVTR001RHdFcXFZMEJKRDJETUVXZ2RNSEpKYldwa2hELXNNVWotc2phOVo1VUNRNFFqd00xVWQ3ci1Va01GbDdweW4tLUhqN1NXYlI?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "488740b800de5e964a48",
+      "title": "Dallas Cowboys news: Tyler Booker trending to play vs. Seahawks",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHRwQlUtWlk5UjJTMGJSSEM4YXVZNHczRWNiUFQ4RnFGcS1HRkR1dkJmR0UzUFdJWENGaElCN2V1aWNPYmppM01yWnNUa1ZJS08wZ2U2MGxrOXRERnQxS3lhaC1WRHlnZHJkU1huSURGYzRWR0cyWVIybGVMLWxRUWtEM0VvV3dBUzhxMHl6emlDNndvSUp3THdDbW5UWGVyLTdJ?oc=5",
+      "source": "Blogging The Boys",
+      "summary": "Dallas Cowboys news: Tyler Booker trending to play vs. Seahawks Blogging The Boys",
+      "published_at": "2026-12-05T12:00:00+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\nDallas Cowboys news: Tyler Booker trending to play vs. Seahawks\n\nSource: Blogging The Boys\nRead more: https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHRwQlUtWlk5UjJTMGJSSEM4YXVZNHczRWNiUFQ4RnFGcS1HRkR1dkJmR0UzUFdJWENGaElCN2V1aWNPYmppM01yWnNUa1ZJS08wZ2U2MGxrOXRERnQxS3lhaC1WRHlnZHJkU1huSURGYzRWR0cyWVIybGVMLWxRUWtEM0VvV3dBUzhxMHl6emlDNndvSUp3THdDbW5UWGVyLTdJ?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "ad56b81a511752f9217a",
+      "title": "Dallas County Attorney’s Office Sees Community Support for First Toy Drive",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONXJDMlZidTQzTnpFQURIX1FoNl9Yb2JJLXpkdE51UDhMbXRJTWQ4UDc3cFdsVXl3TFNEcE5vakI2V0Y1bmJYSUMxZy1HaC0wOWJzeGRCd3FxRWE4bEZHUkFJYXZ4RThhNk1RTUF5d3NOOE83WXpFNm9XU0F0NXpROWFaSFk0aFdBcmdzN192RlFoSHNqc2dQeV9aNGNmTWsxalQzZm11cXNEeGZkOWs5OGIwS2otNEo0djJyRg?oc=5",
+      "source": "Raccoon Valley Radio",
+      "summary": "Dallas County Attorney’s Office Sees Community Support for First Toy Drive Raccoon Valley Radio",
+      "published_at": "2026-12-05T11:44:23+00:00",
+      "category": "Community",
+      "thumbnail": "",
+      "official": false,
+      "caption": "📍 COMMUNITY — DFW\n\nDallas County Attorney’s Office Sees Community Support for First Toy Drive\n\nSource: Raccoon Valley Radio\nRead more: https://news.google.com/rss/articles/CBMivAFBVV95cUxONXJDMlZidTQzTnpFQURIX1FoNl9Yb2JJLXpkdE51UDhMbXRJTWQ4UDc3cFdsVXl3TFNEcE5vakI2V0Y1bmJYSUMxZy1HaC0wOWJzeGRCd3FxRWE4bEZHUkFJYXZ4RThhNk1RTUF5d3NOOE83WXpFNm9XU0F0NXpROWFaSFk0aFdBcmdzN192RlFoSHNqc2dQeV9aNGNmTWsxalQzZm11cXNEeGZkOWs5OGIwS2otNEo0djJyRg?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "57030f975fc0414a777f",
+      "title": "Meet New Members of South Dallas BPW Club",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBydVpraENDSHJrbFZwZzBVdmZUcDg2NUdtUTVYXzZtd05wRm5aV3RUeHlSd0l1RDBURUNCVnItU19ZalAxcm96NjI5WkJublRzczl0cjNWT0VjNzZ2RVRmR2xrVkZjeWlCWVgyVlpSR3FEeXdIem5DQg?oc=5",
+      "source": "Texas Metro News",
+      "summary": "Meet New Members of South Dallas BPW Club Texas Metro News",
+      "published_at": "2026-12-05T11:32:12+00:00",
+      "category": "Community",
+      "thumbnail": "",
+      "official": false,
+      "caption": "📍 COMMUNITY — DFW\n\nMeet New Members of South Dallas BPW Club\n\nSource: Texas Metro News\nRead more: https://news.google.com/rss/articles/CBMieEFVX3lxTFBydVpraENDSHJrbFZwZzBVdmZUcDg2NUdtUTVYXzZtd05wRm5aV3RUeHlSd0l1RDBURUNCVnItU19ZalAxcm96NjI5WkJublRzczl0cjNWT0VjNzZ2RVRmR2xrVkZjeWlCWVgyVlpSR3FEeXdIem5DQg?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "f7df3901a55135bf9911",
+      "title": "Vancouver hosts Dallas following Lekkerimaki's 2-goal game - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcWxuTDRWWkJMQURYbTRhWEJWWWRBRWVtanpVeVp0b3NfTGdILU1HbEhfTThiRHY4RVFrQXJreElmV1JEdElPSlJQazIzcjFlZkFyTFRrT2FzYmZVQkNoVmphN0NORE9rMFdMaENuQlF3MXRVVVlXOVlxdnNvMDllUG1wcGFYR1RmZVBzS2FKRmJWdEZ2Nm1IUTNB0gGfAUFVX3lxTE5WdndoUWw2S2Y3MU5EZXNEdUJjeVpRMjJTb0VOaFpfUTljemcxTHFjbUxnX04xeFlQRmk0MHVUc0FQa2pZcDhibk1MWHVVeHQwcXl0RW45MWlWTWtwR2tZNkxGTDAyc2lJNE9XQVV3R3FTWHd2TkF4a2hEeFN1aVZGWTBoVGNHQmZQZzJGOXN6U0poOVVaeFQtYUwteDh4dw?oc=5",
+      "source": "Breaking News, Latest News and Videos",
+      "summary": "Vancouver hosts Dallas following Lekkerimaki's 2-goal game ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-12-05T11:29:07+00:00",
+      "category": "Breaking",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🔴 BREAKING — DFW\n\nVancouver hosts Dallas following Lekkerimaki's 2-goal game - ABC News\n\nSource: Breaking News, Latest News and Videos\nRead more: https://news.google.com/rss/articles/CBMimgFBVV95cUxNcWxuTDRWWkJMQURYbTRhWEJWWWRBRWVtanpVeVp0b3NfTGdILU1HbEhfTThiRHY4RVFrQXJreElmV1JEdElPSlJQazIzcjFlZkFyTFRrT2FzYmZVQkNoVmphN0NORE9rMFdMaENuQlF3MXRVVVlXOVlxdnNvMDllUG1wcGFYR1RmZVBzS2FKRmJWdEZ2Nm1IUTNB0gGfAUFVX3lxTE5WdndoUWw2S2Y3MU5EZXNEdUJjeVpRMjJTb0VOaFpfUTljemcxTHFjbUxnX04xeFlQRmk0MHVUc0FQa2pZcDhibk1MWHVVeHQwcXl0RW45MWlWTWtwR2tZNkxGTDAyc2lJNE9XQVV3R3FTWHd2TkF4a2hEeFN1aVZGWTBoVGNHQmZQZzJGOXN6U0poOVVaeFQtYUwteDh4dw?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "2d4330714575e5b4fd01",
+      "title": "North Texas faces Saturday storm threat with tornadoes, large hail possible",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY0dEcHJpVkJfeGdUamhlTlBQbTlDTjB4MWJ4RlpocTk0UmtBdHRjWU0yWDh0aktMc0JWd0hEenJKQnd6TjZZWGRudWxMZU5GbUJMbk9hcngxb05abi1uMFZJTkFjM2tmeDhqVm5uUkRtX1MwUWVoVy1qcjdmTzRteFlBVXpNSU5uUU5ucG5BR3R5MGx0TFVnRzNIZFY?oc=5",
+      "source": "Yahoo",
+      "summary": "North Texas faces Saturday storm threat with tornadoes, large hail possible Yahoo",
+      "published_at": "2026-12-05T10:45:00+00:00",
+      "category": "Weather",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🌪️ WEATHER — DFW\n\nNorth Texas faces Saturday storm threat with tornadoes, large hail possible\n\nSource: Yahoo\nRead more: https://news.google.com/rss/articles/CBMinAFBVV95cUxOY0dEcHJpVkJfeGdUamhlTlBQbTlDTjB4MWJ4RlpocTk0UmtBdHRjWU0yWDh0aktMc0JWd0hEenJKQnd6TjZZWGRudWxMZU5GbUJMbk9hcngxb05abi1uMFZJTkFjM2tmeDhqVm5uUkRtX1MwUWVoVy1qcjdmTzRteFlBVXpNSU5uUU5ucG5BR3R5MGx0TFVnRzNIZFY?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "fed6dfe910a8911d37eb",
+      "title": "Letters — War powers, veterans, Pete Sessions, UT Dallas, Dallas Cowboys",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYkdWYWVOXzhGN0w1SU55UjZfQ3lid3pjMDFSbl9vRlllajJWVHV5bVBqYjJZcHJWVVJXc3pSSU5QOXhyMFJHVERPeVRHcjI4Y1h2SFVMYjNQeDRfRm5yRTVzS0hCTWYyaURQaXpCSXgyc3JhbDFxTjVyd2phdmtCOUcxSmN2TTBfYzhzNU9NSF9jOGJjX2lpclJpSE9WVTdWc3hlZWxiWGZaT1dTRGVEX0ZkYjBrVW5SSzdKdTAzWjg?oc=5",
+      "source": "Dallas News",
+      "summary": "Letters — War powers, veterans, Pete Sessions, UT Dallas, Dallas Cowboys Dallas News",
+      "published_at": "2026-12-05T10:32:51+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\nLetters — War powers, veterans, Pete Sessions, UT Dallas, Dallas Cowboys\n\nSource: Dallas News\nRead more: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYkdWYWVOXzhGN0w1SU55UjZfQ3lid3pjMDFSbl9vRlllajJWVHV5bVBqYjJZcHJWVVJXc3pSSU5QOXhyMFJHVERPeVRHcjI4Y1h2SFVMYjNQeDRfRm5yRTVzS0hCTWYyaURQaXpCSXgyc3JhbDFxTjVyd2phdmtCOUcxSmN2TTBfYzhzNU9NSF9jOGJjX2lpclJpSE9WVTdWc3hlZWxiWGZaT1dTRGVEX0ZkYjBrVW5SSzdKdTAzWjg?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "cff2714ce25d7a3ba32e",
+      "title": "Santa visiting North Texas Street on Dec. 18",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYTZUQy1ndmZURENRbnBOd2Q0RjJaU29qRmp5NWIyOFU4TlB4cVVKd1NVSnMzNUtUbk82dXM4cC1wanRLUzEzclNfUnNyeXpjRU1LSkl1UEU0cXl3ZWQxcnRUX0pYM3hPQ2lnWHpwQTJkY29ic1RrRTFCTC1tZFRBQVNmdnB5ZnBtcHZiWURUWFJQOUpjaWJHWmp1ZWhSczM5STZEel92SjFROGNZOXZ6RWhSa1pIWWNOMEc1S2cyTWREV1pSc19Z?oc=5",
+      "source": "Daily Republic",
+      "summary": "Santa visiting North Texas Street on Dec. 18 Daily Republic",
+      "published_at": "2026-12-05T10:00:00+00:00",
+      "category": "Breaking",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🔴 BREAKING — DFW\n\nSanta visiting North Texas Street on Dec. 18\n\nSource: Daily Republic\nRead more: https://news.google.com/rss/articles/CBMixwFBVV95cUxQYTZUQy1ndmZURENRbnBOd2Q0RjJaU29qRmp5NWIyOFU4TlB4cVVKd1NVSnMzNUtUbk82dXM4cC1wanRLUzEzclNfUnNyeXpjRU1LSkl1UEU0cXl3ZWQxcnRUX0pYM3hPQ2lnWHpwQTJkY29ic1RrRTFCTC1tZFRBQVNmdnB5ZnBtcHZiWURUWFJQOUpjaWJHWmp1ZWhSczM5STZEel92SjFROGNZOXZ6RWhSa1pIWWNOMEc1S2cyTWREV1pSc19Z?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "8238178c76bb5e26ae72",
+      "title": "North Texas hosts Pippins and Mississippi Valley State",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQktVY1d5anVzOTdoQlBpY05CcFp0ajIwS0xWaTZFeVI3Q28wNXNuZVotNWt6ZURZbi1FdmV2dTljMnF5dDNPdHVwVF9raFY3djZCbjc1YUdfQzZLeDFWRmxPRzJKYUZNSEVleWZfajdSSkxTWDlqcTR2ZHpTaW84SFNUT1RySkJNOGNNV2k5eEQ5Ny16WXZYQg?oc=5",
+      "source": "FOX Sports",
+      "summary": "North Texas hosts Pippins and Mississippi Valley State FOX Sports",
+      "published_at": "2026-12-05T09:25:21+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\nNorth Texas hosts Pippins and Mississippi Valley State\n\nSource: FOX Sports\nRead more: https://news.google.com/rss/articles/CBMimAFBVV95cUxQQktVY1d5anVzOTdoQlBpY05CcFp0ajIwS0xWaTZFeVI3Q28wNXNuZVotNWt6ZURZbi1FdmV2dTljMnF5dDNPdHVwVF9raFY3djZCbjc1YUdfQzZLeDFWRmxPRzJKYUZNSEVleWZfajdSSkxTWDlqcTR2ZHpTaW84SFNUT1RySkJNOGNNV2k5eEQ5Ny16WXZYQg?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "67b8cdd59624540e1c53",
+      "title": "Dallas Mavericks Announce Bad Injury News On Kyrie Irving",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSzlMWkpTSFN3dTNvWWFKZTNRaHM4bkhPUTVJU0Z6R3gtalhUNERJeHhSbkVic3Y0aDNOMVhJVlZvV2c2RGlIMmQ1V2lZU1o2X2duVE1heGVDSkw1dWlJQUpvTWFCUGh5dTBld1BiMk5HTjJJWm9tNmhfTWo2OW16bktHNk5aX0lDNEVzSmU1X3Q2amc?oc=5",
+      "source": "Yahoo Sports",
+      "summary": "Dallas Mavericks Announce Bad Injury News On Kyrie Irving Yahoo Sports",
+      "published_at": "2026-12-05T09:02:57+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\nDallas Mavericks Announce Bad Injury News On Kyrie Irving\n\nSource: Yahoo Sports\nRead more: https://news.google.com/rss/articles/CBMikwFBVV95cUxPSzlMWkpTSFN3dTNvWWFKZTNRaHM4bkhPUTVJU0Z6R3gtalhUNERJeHhSbkVic3Y0aDNOMVhJVlZvV2c2RGlIMmQ1V2lZU1o2X2duVE1heGVDSkw1dWlJQUpvTWFCUGh5dTBld1BiMk5HTjJJWm9tNmhfTWo2OW16bktHNk5aX0lDNEVzSmU1X3Q2amc?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "ae2b18b602cf5c7d6455",
+      "title": "Military accidentally triggers Air Force One slide ahead of Trump's Dallas trip: Source - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMm56TGFOUzZ6cUN4TW5jTlRWTGtUZ09HNXBOb1ZGdXBlTk9veVN1U0NIRUxNN2Q5NnlNeDJIei1jcGhzcHVoR1loQWtBbndYckZHVHJ3RlBsWk5GbmNUanZXSDAwbXJ0dTZIcmdGVWVvVWNOcWpBaXpUbEl2RmZKbFBrSnNETk9uN25MTUVyaG5QNHpCOG1sbnNHYzBmVGlMX2ZDQ9IBqgFBVV95cUxOWWVpZk83Vkh2dTg4WXVCWGNwVzBDMDlZSFVZVlUwZHBwcHI4elVJTl9TampQS3BuZEYxb18xcFdOa3VKQ2dodmpVUnIwYzFiN2JRV2tNSDFtZzhuSVhVbThLYUl1ZGdsUVRWRWh1Q045MFVnWWJiMEplUU5vWHFDdFFScFBmeVZrUEFJX2NROEhwTDZ0N21YN0V3VGhnN1hOMVhwQllKaVZ4UQ?oc=5",
+      "source": "Breaking News, Latest News and Videos",
+      "summary": "Military accidentally triggers Air Force One slide ahead of Trump's Dallas trip: Source ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-12-05T08:40:15+00:00",
+      "category": "Breaking",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🔴 BREAKING — DFW\n\nMilitary accidentally triggers Air Force One slide ahead of Trump's Dallas trip: Source - ABC News\n\nSource: Breaking News, Latest News and Videos\nRead more: https://news.google.com/rss/articles/CBMipAFBVV95cUxOMm56TGFOUzZ6cUN4TW5jTlRWTGtUZ09HNXBOb1ZGdXBlTk9veVN1U0NIRUxNN2Q5NnlNeDJIei1jcGhzcHVoR1loQWtBbndYckZHVHJ3RlBsWk5GbmNUanZXSDAwbXJ0dTZIcmdGVWVvVWNOcWpBaXpUbEl2RmZKbFBrSnNETk9uN25MTUVyaG5QNHpCOG1sbnNHYzBmVGlMX2ZDQ9IBqgFBVV95cUxOWWVpZk83Vkh2dTg4WXVCWGNwVzBDMDlZSFVZVlUwZHBwcHI4elVJTl9TampQS3BuZEYxb18xcFdOa3VKQ2dodmpVUnIwYzFiN2JRV2tNSDFtZzhuSVhVbThLYUl1ZGdsUVRWRWh1Q045MFVnWWJiMEplUU5vWHFDdFFScFBmeVZrUEFJX2NROEhwTDZ0N21YN0V3VGhnN1hOMVhwQllKaVZ4UQ?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "c324710ba4d984caea65",
+      "title": "Rain expected for Saturday's Dallas Holiday Parade: What to know about the route, weather and more",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOXVkNnhsR0o0TVBaeDBMQjcwTUVrT09mSFpacm9vb1kwS1lBUVhDRlFOMzhLRC0ybFdKYkJPcHpNOHh6N1dQeGV2WFRMb0pnSW5LYzdjM2JuSDIxMDVpUVB5OHRQc2NpUVo0amFMb19RNjZ0eHhWX2trYUJKeW1XbjFLQ0JaNFJXUS03bGxwNmQ3TmFnT0EyLXo4ZzVKdkZRdzZSWHUwV2F1aXFMUHE2MUoyUHA4Q1E?oc=5",
+      "source": "Dallas News",
+      "summary": "Rain expected for Saturday's Dallas Holiday Parade: What to know about the route, weather and more Dallas News",
+      "published_at": "2026-12-05T08:32:46+00:00",
+      "category": "Weather",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🌪️ WEATHER — DFW\n\nRain expected for Saturday's Dallas Holiday Parade: What to know about the route, weather and more\n\nSource: Dallas News\nRead more: https://news.google.com/rss/articles/CBMitwFBVV95cUxQOXVkNnhsR0o0TVBaeDBMQjcwTUVrT09mSFpacm9vb1kwS1lBUVhDRlFOMzhLRC0ybFdKYkJPcHpNOHh6N1dQeGV2WFRMb0pnSW5LYzdjM2JuSDIxMDVpUVB5OHRQc2NpUVo0amFMb19RNjZ0eHhWX2trYUJKeW1XbjFLQ0JaNFJXUS03bGxwNmQ3TmFnT0EyLXo4ZzVKdkZRdzZSWHUwV2F1aXFMUHE2MUoyUHA4Q1E?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "25b1a3f7483fe0cbc557",
+      "title": "Mark Solomon: Dallas Managing Partner at Katten",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWm5oZEkxUFQwMjFKVXQzdWdXaWx1RkNtWF9aMzM0RjUzc2pvTDRBYVdZUC1TdE9xMWk5QzZJSDhQcWZWLVQ3dU50djZUZ2dXUFc1WGFqRmJoaDhaaHdNalFSSXU3NnRsb0VxTnRnZlBpQjRCMl9xRzBRUjdwelY1a3lBeWxPQUdRT2FVU0FsdzM4Zw?oc=5",
+      "source": "D Magazine",
+      "summary": "Mark Solomon: Dallas Managing Partner at Katten D Magazine",
+      "published_at": "2026-12-05T08:25:19+00:00",
+      "category": "Breaking",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🔴 BREAKING — DFW\n\nMark Solomon: Dallas Managing Partner at Katten\n\nSource: D Magazine\nRead more: https://news.google.com/rss/articles/CBMikgFBVV95cUxNWm5oZEkxUFQwMjFKVXQzdWdXaWx1RkNtWF9aMzM0RjUzc2pvTDRBYVdZUC1TdE9xMWk5QzZJSDhQcWZWLVQ3dU50djZUZ2dXUFc1WGFqRmJoaDhaaHdNalFSSXU3NnRsb0VxTnRnZlBpQjRCMl9xRzBRUjdwelY1a3lBeWxPQUdRT2FVU0FsdzM4Zw?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "5facc7e1d94f9344118e",
+      "title": "Metrocare board votes to ‘wind down’ Dallas County operations",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV01heDJBTkFuSlR2ZkRuM1lySC03Q3hUOWlUU3phTzhRR3ZFSGRzY3ZObmoxTTdVcDVqU1JZbmhSRkZ3S2hKSDBfa1Bjd0lxa1Npa25oQWFEdUZ0elNubFhGeW1YUlo0bzZfLWc0WjVWYlc1WnhJckRVYThCdnF5RENtMFRwNXozMTRqdVhQa2lzOGN2ZVVJ?oc=5",
+      "source": "KERA News Breakthroughs",
+      "summary": "Metrocare board votes to ‘wind down’ Dallas County operations KERA News Breakthroughs",
+      "published_at": "2026-12-05T07:25:57+00:00",
+      "category": "Breaking",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🔴 BREAKING — DFW\n\nMetrocare board votes to ‘wind down’ Dallas County operations\n\nSource: KERA News Breakthroughs\nRead more: https://news.google.com/rss/articles/CBMilwFBVV95cUxOV01heDJBTkFuSlR2ZkRuM1lySC03Q3hUOWlUU3phTzhRR3ZFSGRzY3ZObmoxTTdVcDVqU1JZbmhSRkZ3S2hKSDBfa1Bjd0lxa1Npa25oQWFEdUZ0elNubFhGeW1YUlo0bzZfLWc0WjVWYlc1WnhJckRVYThCdnF5RENtMFRwNXozMTRqdVhQa2lzOGN2ZVVJ?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "015d4a18f7e01d91722c",
+      "title": "A Revolution in Print: Dallas Zine Fest Returns",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWER5VDc0bE1YaDhyakRVR2dGV3dKb0RpcEZiMzVQMGdCMHR0QXFCbkJKM0phS0x1QVRiTDhSX29CYUdOYkVTdm0zRjNpeklOVGpyb3NELUwtV1kxanpVYlUzNDVMbGE5b0M3dXNHSUVMdTgyamZrejVaMHRBbVQ4eHpYWjBNVnc?oc=5",
+      "source": "Glasstire",
+      "summary": "A Revolution in Print: Dallas Zine Fest Returns Glasstire",
+      "published_at": "2026-12-05T07:18:45+00:00",
+      "category": "Breaking",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🔴 BREAKING — DFW\n\nA Revolution in Print: Dallas Zine Fest Returns\n\nSource: Glasstire\nRead more: https://news.google.com/rss/articles/CBMihwFBVV95cUxQWER5VDc0bE1YaDhyakRVR2dGV3dKb0RpcEZiMzVQMGdCMHR0QXFCbkJKM0phS0x1QVRiTDhSX29CYUdOYkVTdm0zRjNpeklOVGpyb3NELUwtV1kxanpVYlUzNDVMbGE5b0M3dXNHSUVMdTgyamZrejVaMHRBbVQ4eHpYWjBNVnc?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "084a13e1a6ec1f511d24",
+      "title": "Saint Louis City SC visits Dallas after shutout victory",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb2gyZkpBOU5NZlZWU1ZQQmpSU19IUXVMRTVUZVpVTThVUWVMRTBJVmZKLTJEODlxOEtKY1N3U21FWnJEd3c4TDBscUZ2U3Z1dUVSRUZNcmV2YXZHVldzMDJYbHktc3VJYnJHUVA3LWU2bnFKNExJQUItbTFnVkR6emxicElLUGFYT19oZGtjYTZzaTU4elJZWGxQaEsyUQ?oc=5",
+      "source": "FOX Sports",
+      "summary": "Saint Louis City SC visits Dallas after shutout victory FOX Sports",
+      "published_at": "2026-12-05T07:03:15+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\nSaint Louis City SC visits Dallas after shutout victory\n\nSource: FOX Sports\nRead more: https://news.google.com/rss/articles/CBMingFBVV95cUxNb2gyZkpBOU5NZlZWU1ZQQmpSU19IUXVMRTVUZVpVTThVUWVMRTBJVmZKLTJEODlxOEtKY1N3U21FWnJEd3c4TDBscUZ2U3Z1dUVSRUZNcmV2YXZHVldzMDJYbHktc3VJYnJHUVA3LWU2bnFKNExJQUItbTFnVkR6emxicElLUGFYT19oZGtjYTZzaTU4elJZWGxQaEsyUQ?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "b53a977683ea0027dd57",
+      "title": "5 thoughts from Mavericks-Spurs: Dallas still can't solve Wembanyama, bounced from NBA Cup",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZVpob3AtajNERGZVeUg0ZnVERzhxUUtsV2tsSnFUbEFYYk5zRGZkTWFHOXRxUkJsaklaSXRaVzlCbmZZSHNoRWpNaktoSVJ2WXpSNW1zYjBkNmlJQ1h2WlhvT2pDazJYd3UxbUlkMHF0M0pHc0VDN1ZBUUVpakpqdi0yRWNhZkZpYURwcXVvMmdSbWhKX2x0YWpKV3dZaGpYSnlSOWo0QVRPbHJJaUNlNzl5aw?oc=5",
+      "source": "Dallas News",
+      "summary": "5 thoughts from Mavericks-Spurs: Dallas still can't solve Wembanyama, bounced from NBA Cup Dallas News",
+      "published_at": "2026-12-05T06:51:37+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\n5 thoughts from Mavericks-Spurs: Dallas still can't solve Wembanyama, bounced from NBA Cup\n\nSource: Dallas News\nRead more: https://news.google.com/rss/articles/CBMiswFBVV95cUxNZVpob3AtajNERGZVeUg0ZnVERzhxUUtsV2tsSnFUbEFYYk5zRGZkTWFHOXRxUkJsaklaSXRaVzlCbmZZSHNoRWpNaktoSVJ2WXpSNW1zYjBkNmlJQ1h2WlhvT2pDazJYd3UxbUlkMHF0M0pHc0VDN1ZBUUVpakpqdi0yRWNhZkZpYURwcXVvMmdSbWhKX2x0YWpKV3dZaGpYSnlSOWo0QVRPbHJJaUNlNzl5aw?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "2ac3076801db848a435b",
+      "title": "De'Aaron Fox, Post‑Game vs Dallas Mavericks 12/04/26",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX1ViT0UtTXg4VEdrTHN0UzI3QnVOQUV3UGxaLW1sb0FacDYzMkZNYU4wQ21lTHFPcUxzQ2l5Z3Racm40eS1iY3Y3SjZsbF9laTREaGVNTWl1SEFHaVdsU0FEZFhtT2JIMHJzYXpmOWNHTjlZdU53ekZMd1ZNXzY4S1dKSkRlMmpzcERR?oc=5",
+      "source": "NBA.com",
+      "summary": "De'Aaron Fox, Post‑Game vs Dallas Mavericks 12/04/26 NBA.com",
+      "published_at": "2026-12-05T06:34:43+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\nDe'Aaron Fox, Post‑Game vs Dallas Mavericks 12/04/26\n\nSource: NBA.com\nRead more: https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX1ViT0UtTXg4VEdrTHN0UzI3QnVOQUV3UGxaLW1sb0FacDYzMkZNYU4wQ21lTHFPcUxzQ2l5Z3Racm40eS1iY3Y3SjZsbF9laTREaGVNTWl1SEFHaVdsU0FEZFhtT2JIMHJzYXpmOWNHTjlZdU53ekZMd1ZNXzY4S1dKSkRlMmpzcERR?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "a04d89de5f74de8bda64",
+      "title": "‘Helped Our Spacing’: Dusty May Credits Santi Aldama For Cooper Flagg’s Driving Room",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeTZzY1lVYjc3TE43MHd0NThvZzZHVUxKRzgzOTd4bGx3RDdub0ljLWxnbHl0X0dhWENIMUpJVUlyRGRzSWRhLVJLQTd1alFEU3NtVTF3ZTdaaXdhTS1yR3JKSHk1dEFpTVgzZFN3WXZudEJjcnN2ZWNQMXZiYU5MbjVMVG9tZ05GOHA4RWl6QQ?oc=5",
+      "source": "Dallas Hoops Journal",
+      "summary": "‘Helped Our Spacing’: Dusty May Credits Santi Aldama For Cooper Flagg’s Driving Room Dallas Hoops Journal",
+      "published_at": "2026-12-05T06:31:27+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\n‘Helped Our Spacing’: Dusty May Credits Santi Aldama For Cooper Flagg’s Driving Room\n\nSource: Dallas Hoops Journal\nRead more: https://news.google.com/rss/articles/CBMijwFBVV95cUxNeTZzY1lVYjc3TE43MHd0NThvZzZHVUxKRzgzOTd4bGx3RDdub0ljLWxnbHl0X0dhWENIMUpJVUlyRGRzSWRhLVJLQTd1alFEU3NtVTF3ZTdaaXdhTS1yR3JKSHk1dEFpTVgzZFN3WXZudEJjcnN2ZWNQMXZiYU5MbjVMVG9tZ05GOHA4RWl6QQ?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "f328d7d88f00e699d7c1",
+      "title": "Men’s Basketball Dominates Bradley in 76-49 Victory",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDBzSWt3cEdsNUczQ2FrUXV6SkhleGZvdGYyN3ZBbGhQRW4xa0FqLWRucnRobncxMWFfRDh4dUtoeDh0cEtVdlFVdjlJRFk5czEzX3o3dzdtcnhSNVdFZ1ZwQTlpWmdacU1jMmFTQmN1UXRhTVBrTm85OEJOcGo2NFotTVJWQXZCeVlReW9BNnBNeVFGNzRlMmotbkJaX2dTMnhGYmZB?oc=5",
+      "source": "University of North Texas Athletics",
+      "summary": "Men’s Basketball Dominates Bradley in 76-49 Victory University of North Texas Athletics",
+      "published_at": "2026-12-05T06:21:49+00:00",
+      "category": "Breaking",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🔴 BREAKING — DFW\n\nMen’s Basketball Dominates Bradley in 76-49 Victory\n\nSource: University of North Texas Athletics\nRead more: https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDBzSWt3cEdsNUczQ2FrUXV6SkhleGZvdGYyN3ZBbGhQRW4xa0FqLWRucnRobncxMWFfRDh4dUtoeDh0cEtVdlFVdjlJRFk5czEzX3o3dzdtcnhSNVdFZ1ZwQTlpWmdacU1jMmFTQmN1UXRhTVBrTm85OEJOcGo2NFotTVJWQXZCeVlReW9BNnBNeVFGNzRlMmotbkJaX2dTMnhGYmZB?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "d9d80175faf7da506e91",
+      "title": "San Antonio Spurs vs Dallas Mavericks Dec 4, 2026 Game - Scores, Stats & Highlights",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDdqVXBJNWF4NWNWN0gwT0NXVmlESEdVUEs0UDlTeGM5WHNMbUJQZTZxRWZWS3NUR1FreUFkdDJlUFpUWkdOVm1lbXhsSWZHbl82X3BWZmJYWmlJVDF0MTJlMU14N3B1dWs5UlI5U0w1RTVLRlM2R2p0cWV4V0VfRS1YRkFJb0JO?oc=5",
+      "source": "NBA.com",
+      "summary": "San Antonio Spurs vs Dallas Mavericks Dec 4, 2026 Game - Scores, Stats & Highlights NBA.com",
+      "published_at": "2026-12-05T06:11:13+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\nSan Antonio Spurs vs Dallas Mavericks Dec 4, 2026 Game - Scores, Stats & Highlights\n\nSource: NBA.com\nRead more: https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDdqVXBJNWF4NWNWN0gwT0NXVmlESEdVUEs0UDlTeGM5WHNMbUJQZTZxRWZWS3NUR1FreUFkdDJlUFpUWkdOVm1lbXhsSWZHbl82X3BWZmJYWmlJVDF0MTJlMU14N3B1dWs5UlI5U0w1RTVLRlM2R2p0cWV4V0VfRS1YRkFJb0JO?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "064de4002e0488ea85ec",
+      "title": "Dallas Mavericks vs. San Antonio Spurs - 1st Quarter Highlights",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzJvOFc1WmY4d2FjSHluNjEtbDlrMHF2VFNaak51TnlveEtaXzRRWTJOMWE1aC1LamVHSDNlOUVidlFUeWt0ZzBPdjVGMlM1QVRQQXo0QndPb3ByajNmNmUzQVlwblAySk1QYkVvM2pjLWtKdHEtWjh5Y0d5bW5DV09UOUJscC1LMEFnTEktZnk0bl8zUlphRUp3?oc=5",
+      "source": "NBA.com",
+      "summary": "Dallas Mavericks vs. San Antonio Spurs - 1st Quarter Highlights NBA.com",
+      "published_at": "2026-12-05T06:03:54+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\nDallas Mavericks vs. San Antonio Spurs - 1st Quarter Highlights\n\nSource: NBA.com\nRead more: https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzJvOFc1WmY4d2FjSHluNjEtbDlrMHF2VFNaak51TnlveEtaXzRRWTJOMWE1aC1LamVHSDNlOUVidlFUeWt0ZzBPdjVGMlM1QVRQQXo0QndPb3ByajNmNmUzQVlwblAySk1QYkVvM2pjLWtKdHEtWjh5Y0d5bW5DV09UOUJscC1LMEFnTEktZnk0bl8zUlphRUp3?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "85f4bfaa0371fe9fc031",
+      "title": "‘Very Difficult Shots’: Dusty May Explains Dallas Mavericks’ Coverage Changes On Victor Wembanyama",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUWxVTUd4MWFad1dPR2Jac0NoY2dEcTFqamxILVUyMng3VTMyTEVsTEFtRzVxUTJfb2p6dFRUaGM1ZGNubEFjVGxmamJGZGhHWEhaSUlVRzFuOVlnRDE2a0xpWGgyc2RwR18yZEZYOFlJZzNRa0pQYWZCVUpCcHFTN0x0RENJWjRPemxZMA?oc=5",
+      "source": "Dallas Hoops Journal",
+      "summary": "‘Very Difficult Shots’: Dusty May Explains Dallas Mavericks’ Coverage Changes On Victor Wembanyama Dallas Hoops Journal",
+      "published_at": "2026-12-05T06:03:23+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\n‘Very Difficult Shots’: Dusty May Explains Dallas Mavericks’ Coverage Changes On Victor Wembanyama\n\nSource: Dallas Hoops Journal\nRead more: https://news.google.com/rss/articles/CBMijAFBVV95cUxNUWxVTUd4MWFad1dPR2Jac0NoY2dEcTFqamxILVUyMng3VTMyTEVsTEFtRzVxUTJfb2p6dFRUaGM1ZGNubEFjVGxmamJGZGhHWEhaSUlVRzFuOVlnRDE2a0xpWGgyc2RwR18yZEZYOFlJZzNRa0pQYWZCVUpCcHFTN0x0RENJWjRPemxZMA?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "f3ef27148f5169b6935a",
+      "title": "San Antonio Spurs vs. Dallas Mavericks: Game Highlight",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNU0dONWoxZ252YjBROXlGaGdzQzlydFN6Rnd6VDBKa3o1NzRLekwxc2xfLTE2UUNiUFQwb1hTUjZudG5EZ2ZsTHlNM09hMk5BTnJ6N3FnbXF0TnUtN0ltQTRpR1FjRmpBU2lnaw?oc=5",
+      "source": "ESPN",
+      "summary": "San Antonio Spurs vs. Dallas Mavericks: Game Highlight ESPN",
+      "published_at": "2026-12-05T05:41:22+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\nSan Antonio Spurs vs. Dallas Mavericks: Game Highlight\n\nSource: ESPN\nRead more: https://news.google.com/rss/articles/CBMibEFVX3lxTFBNU0dONWoxZ252YjBROXlGaGdzQzlydFN6Rnd6VDBKa3o1NzRLekwxc2xfLTE2UUNiUFQwb1hTUjZudG5EZ2ZsTHlNM09hMk5BTnJ6N3FnbXF0TnUtN0ltQTRpR1FjRmpBU2lnaw?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "57e6128694007cb8220b",
+      "title": "Dallas Mavericks vs. San Antonio Spurs - Game Highlights",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLWxRX1ZoV2J1X1pDMGV4Qi1BRHJfbmtRaEhoMTVHT2hDdmZRbW85T3RCclhMaDR6b1Jad1RieGhBOVNjMzRwSENhZnd3bmMyVERUVlB4bFB0MGFsQzctc2Q0NkVVb01HVVlYeTFFTHZpQ19oUXh3eVZfQ0VESjlZMzREZllqSE9XUDdub2ZONA?oc=5",
+      "source": "Yahoo Sports",
+      "summary": "Dallas Mavericks vs. San Antonio Spurs - Game Highlights Yahoo Sports",
+      "published_at": "2026-12-05T05:38:00+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\nDallas Mavericks vs. San Antonio Spurs - Game Highlights\n\nSource: Yahoo Sports\nRead more: https://news.google.com/rss/articles/CBMijwFBVV95cUxQLWxRX1ZoV2J1X1pDMGV4Qi1BRHJfbmtRaEhoMTVHT2hDdmZRbW85T3RCclhMaDR6b1Jad1RieGhBOVNjMzRwSENhZnd3bmMyVERUVlB4bFB0MGFsQzctc2Q0NkVVb01HVVlYeTFFTHZpQ19oUXh3eVZfQ0VESjlZMzREZllqSE9XUDdub2ZONA?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "4ab433e39001d0909ac9",
+      "title": "Mavericks vs Spurs Final Score: Dallas falls in NBA Cup to San Antonio, 129-122",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNc2FwRHBMVnNoalRPYnlFZmZncl9icXZyZUpTQ2xHbXlzSXcwdTdEc1FwRkRrS1ByZFFNU3dJZmZLc0VuSmk3MHdodExCUXR0azFZaDJ4TFFILU1HUWNqX3F5cWpVMkZiZUhxRHNRQkVRdVJoQ2wwOXRaZ21yanR6dmxOalBRczJMczJrY2Q5MlhqUE5aOVRhLVdvNGMyREVnbDIxZVRTNWROZ01uS3IwbDVvVzUtb3U3N0pUdUFDcUN3MlE2Y1dUZUlKeGRXX25Gakx2VUNOWm5HYmhWUDE4OUs2Z2huNnhsX0E4?oc=5",
+      "source": "Mavs Moneyball",
+      "summary": "Mavericks vs Spurs Final Score: Dallas falls in NBA Cup to San Antonio, 129-122 Mavs Moneyball",
+      "published_at": "2026-12-05T05:36:00+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\nMavericks vs Spurs Final Score: Dallas falls in NBA Cup to San Antonio, 129-122\n\nSource: Mavs Moneyball\nRead more: https://news.google.com/rss/articles/CBMi6wFBVV95cUxNc2FwRHBMVnNoalRPYnlFZmZncl9icXZyZUpTQ2xHbXlzSXcwdTdEc1FwRkRrS1ByZFFNU3dJZmZLc0VuSmk3MHdodExCUXR0azFZaDJ4TFFILU1HUWNqX3F5cWpVMkZiZUhxRHNRQkVRdVJoQ2wwOXRaZ21yanR6dmxOalBRczJMczJrY2Q5MlhqUE5aOVRhLVdvNGMyREVnbDIxZVRTNWROZ01uS3IwbDVvVzUtb3U3N0pUdUFDcUN3MlE2Y1dUZUlKeGRXX25Gakx2VUNOWm5HYmhWUDE4OUs2Z2huNnhsX0E4?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "9b427de721cb04318d6a",
+      "title": "Rose M. Dallas",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5taGpmUWljaDVEbGw2SEhGNXA5VDhjVGxMVW1FT3NMZlFadldPbXBFR0U3SW1qM2ZSNlhpQmtYZjhza3NJUFF2YXY0VjB4SkJHV1RDczdKYk9ja3pFSUFPeU4wMGc?oc=5",
+      "source": "The Dominion Post",
+      "summary": "Rose M. Dallas The Dominion Post",
+      "published_at": "2026-12-05T05:34:08+00:00",
+      "category": "Breaking",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🔴 BREAKING — DFW\n\nRose M. Dallas\n\nSource: The Dominion Post\nRead more: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5taGpmUWljaDVEbGw2SEhGNXA5VDhjVGxMVW1FT3NMZlFadldPbXBFR0U3SW1qM2ZSNlhpQmtYZjhza3NJUFF2YXY0VjB4SkJHV1RDczdKYk9ja3pFSUFPeU4wMGc?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "2a14017173b9f4ab9fd2",
+      "title": "San Antonio vs. Dallas, Final Score: Spurs win 3rd straight over Mavs to advance in Cup, 129-122",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTUFEek5rNjFSa3RQc2lYYmxmblNzSWJLZWZOY0dKWG9lRGVjcFdqYnVLZU5oUEVLQm9wX1Fwcmd2T2ViTWtoMllvUkxMb1BTWWFKRFlMb3pQTV9oVERVNjlFcVpVbE9mdUNNODA0QTN1bzdUdzdBLXkzdGxuU1lLZWtBWi13VVlHc21iSjlxR1dpYWlCRGtubjBnVTQtWGlBYVBFVUdES2FPdUFyTmxYd1ZNdnk2czJVc3ZSUzN6Y2FoT2ZNZWN4RHVwOTdrMVU3aWdRWUtPMEtiTU0?oc=5",
+      "source": "Pounding The Rock",
+      "summary": "San Antonio vs. Dallas, Final Score: Spurs win 3rd straight over Mavs to advance in Cup, 129-122 Pounding The Rock",
+      "published_at": "2026-12-05T05:33:00+00:00",
+      "category": "Breaking",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🔴 BREAKING — DFW\n\nSan Antonio vs. Dallas, Final Score: Spurs win 3rd straight over Mavs to advance in Cup, 129-122\n\nSource: Pounding The Rock\nRead more: https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTUFEek5rNjFSa3RQc2lYYmxmblNzSWJLZWZOY0dKWG9lRGVjcFdqYnVLZU5oUEVLQm9wX1Fwcmd2T2ViTWtoMllvUkxMb1BTWWFKRFlMb3pQTV9oVERVNjlFcVpVbE9mdUNNODA0QTN1bzdUdzdBLXkzdGxuU1lLZWtBWi13VVlHc21iSjlxR1dpYWlCRGtubjBnVTQtWGlBYVBFVUdES2FPdUFyTmxYd1ZNdnk2czJVc3ZSUzN6Y2FoT2ZNZWN4RHVwOTdrMVU3aWdRWUtPMEtiTU0?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "a7ed49b02cb645c9347e",
+      "title": "Mavericks’ Late Rally Falls Short Against Spurs In NBA Cup",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc1JuVUw0cFM0dGFqc1Z5Qk5lUUJRRzQ4ZV9lNjFPVFQ1aW9KeFdIYjlwQktFRG5va3pDTzBaejlfWVdtaGJ0aHNTajlQMUxWNGJCU3JJOFhYRlU5eVgyVEdfQU1sZml5eXJheGVHOTdISFFDai0yM3NXY1VMbG9DdA?oc=5",
+      "source": "Dallas Hoops Journal",
+      "summary": "Mavericks’ Late Rally Falls Short Against Spurs In NBA Cup Dallas Hoops Journal",
+      "published_at": "2026-12-05T05:31:57+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\nMavericks’ Late Rally Falls Short Against Spurs In NBA Cup\n\nSource: Dallas Hoops Journal\nRead more: https://news.google.com/rss/articles/CBMigAFBVV95cUxPc1JuVUw0cFM0dGFqc1Z5Qk5lUUJRRzQ4ZV9lNjFPVFQ1aW9KeFdIYjlwQktFRG5va3pDTzBaejlfWVdtaGJ0aHNTajlQMUxWNGJCU3JJOFhYRlU5eVgyVEdfQU1sZml5eXJheGVHOTdISFFDai0yM3NXY1VMbG9DdA?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "c8fe336aed68e2a357ed",
+      "title": "NBA Cup highlights: Spurs 129, Mavericks 122",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZXRJbk84VXJBd0E4MjYtcVp1MXpBV3NMaDVONXJIUDVTWmVpS2dRS1NjTV8tcmY4NDFMN3FIUWFEalFrNHJCWlpLQ0xxVzV6VHhrUnlrbFJ2NG9wcW1fcUMxRFJlVnpCVDU3VEtDMmgwNGdwSjVXaWkyT2lCRklUQ0ZR0gGKAUFVX3lxTFBwbHlxUlNiM1ljVU45c2I1dHBxYm5VcUxZbzJhV0NrVl9FVjNXVEkwdThnN0dwZ2RGUDNHaXJlN3ZVQzNqT29PQmttczduU25xMUgtOEFSVm04R0pGNkUxc3BJTG5JVUhBSHc0Mk53bUtqRWJaX0FXbzV5ODBkLWhJaHFwRUpiVmNRdw?oc=5",
+      "source": "NBC 5 Dallas-Fort Worth",
+      "summary": "NBA Cup highlights: Spurs 129, Mavericks 122 NBC 5 Dallas-Fort Worth",
+      "published_at": "2026-12-05T05:30:37+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\nNBA Cup highlights: Spurs 129, Mavericks 122\n\nSource: NBC 5 Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMiggFBVV95cUxQZXRJbk84VXJBd0E4MjYtcVp1MXpBV3NMaDVONXJIUDVTWmVpS2dRS1NjTV8tcmY4NDFMN3FIUWFEalFrNHJCWlpLQ0xxVzV6VHhrUnlrbFJ2NG9wcW1fcUMxRFJlVnpCVDU3VEtDMmgwNGdwSjVXaWkyT2lCRklUQ0ZR0gGKAUFVX3lxTFBwbHlxUlNiM1ljVU45c2I1dHBxYm5VcUxZbzJhV0NrVl9FVjNXVEkwdThnN0dwZ2RGUDNHaXJlN3ZVQzNqT29PQmttczduU25xMUgtOEFSVm04R0pGNkUxc3BJTG5JVUhBSHc0Mk53bUtqRWJaX0FXbzV5ODBkLWhJaHFwRUpiVmNRdw?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "2cfbae53de3986042f2c",
+      "title": "Severe weather threat postpones North Texas holiday events",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVd3c1MtNXFrMlo5bGYyQUNZUy1MRU9fYjdMZGVIMEFfSGdGT1lUc2tsMW5wNmVzVVRxdWhkRDh1dGZ4ZUxzbWNSUExNQy1zZ0ZMZFJqNXBMajNjZUFlZVVkVkpaSGhDMVZBdkY5S2VSWE5ZcHpQWTQxaUJ6REpvRFBkalN4cVZXcW0xcXh4dDZoZ0lWbHlIQi1Nbw?oc=5",
+      "source": "CBS News",
+      "summary": "Severe weather threat postpones North Texas holiday events CBS News",
+      "published_at": "2026-12-05T05:07:00+00:00",
+      "category": "Weather",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🌪️ WEATHER — DFW\n\nSevere weather threat postpones North Texas holiday events\n\nSource: CBS News\nRead more: https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVd3c1MtNXFrMlo5bGYyQUNZUy1MRU9fYjdMZGVIMEFfSGdGT1lUc2tsMW5wNmVzVVRxdWhkRDh1dGZ4ZUxzbWNSUExNQy1zZ0ZMZFJqNXBMajNjZUFlZVVkVkpaSGhDMVZBdkY5S2VSWE5ZcHpQWTQxaUJ6REpvRFBkalN4cVZXcW0xcXh4dDZoZ0lWbHlIQi1Nbw?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "93fefb70f6c5f0922740",
+      "title": "Plano, Dallas Stars agreement on Willow Bend arena expires",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTms1RnBreW91UlZFQ01Sa1AtRmwzME13OWFDZzh4dkJNak5MUlNvVURUWkRuWDJmUk91aXQ4TTBJY1RfMWY5Z3o3V3RuU2ctdElDa0FQeUhUTFpPUzJEc21oUHZwWEZaTUtmYVFBNEhZdVJSVWZtb0tLMk52ZTBmRWQ5b0puZnp6TU43VFVIaFN2QWFlVTRUazhVcTY4Z3ZLQ25wa3BYQQ?oc=5",
+      "source": "Community Impact Newspaper",
+      "summary": "Plano, Dallas Stars agreement on Willow Bend arena expires Community Impact Newspaper",
+      "published_at": "2026-12-05T05:00:00+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\nPlano, Dallas Stars agreement on Willow Bend arena expires\n\nSource: Community Impact Newspaper\nRead more: https://news.google.com/rss/articles/CBMipwFBVV95cUxOTms1RnBreW91UlZFQ01Sa1AtRmwzME13OWFDZzh4dkJNak5MUlNvVURUWkRuWDJmUk91aXQ4TTBJY1RfMWY5Z3o3V3RuU2ctdElDa0FQeUhUTFpPUzJEc21oUHZwWEZaTUtmYVFBNEhZdVJSVWZtb0tLMk52ZTBmRWQ5b0puZnp6TU43VFVIaFN2QWFlVTRUazhVcTY4Z3ZLQ25wa3BYQQ?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "06551273888aa5cd7f52",
+      "title": "PHOTOS: San Antonio Spurs take on Dallas Mavericks",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlR0clNEUURqTlpWQkNQdUVLUHhpSGJOcVRHNWh0bURPb2ZlWm9fa2lGQzVoYnZqaEppTjZvRGx5cnFCOHdfYUxOaTNKSllBQVExNDZCQVpyM1BwUUNoZ1FVejVSXy1uUG54encya1o2NEZjRHZSSHFCNnppbkZia2Q5VkR4dHdyV3htaEs1ZzM1Zw?oc=5",
+      "source": "WOAI",
+      "summary": "PHOTOS: San Antonio Spurs take on Dallas Mavericks WOAI",
+      "published_at": "2026-12-05T04:42:31+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\nPHOTOS: San Antonio Spurs take on Dallas Mavericks\n\nSource: WOAI\nRead more: https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlR0clNEUURqTlpWQkNQdUVLUHhpSGJOcVRHNWh0bURPb2ZlWm9fa2lGQzVoYnZqaEppTjZvRGx5cnFCOHdfYUxOaTNKSllBQVExNDZCQVpyM1BwUUNoZ1FVejVSXy1uUG54encya1o2NEZjRHZSSHFCNnppbkZia2Q5VkR4dHdyV3htaEs1ZzM1Zw?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "c937d3f3b7ef60e1796c",
+      "title": "Braves fall to North Texas on Friday Night",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3lrMjN5VDZxOUN1UDJCOVAtdWZqY0liVWJSNE5pTU01ZzQwdXN5MU4zcHYycGstb0IwMGdMLUtnV2QxOVBkbHh6eFZIb0dXa1ZERG1pSWU0akZIMWJMS2ctZFk2VDVOd3Jub2dFX2cxU3RQUEpFcjFNNGtkajdabVF4MTBPZDJSUHBYdjRjc1pMbGJNZnU3WGtHeGwtbjJKMTBEdmlzdw?oc=5",
+      "source": "Bradley University Athletics",
+      "summary": "Braves fall to North Texas on Friday Night Bradley University Athletics",
+      "published_at": "2026-12-05T04:37:17+00:00",
+      "category": "Breaking",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🔴 BREAKING — DFW\n\nBraves fall to North Texas on Friday Night\n\nSource: Bradley University Athletics\nRead more: https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3lrMjN5VDZxOUN1UDJCOVAtdWZqY0liVWJSNE5pTU01ZzQwdXN5MU4zcHYycGstb0IwMGdMLUtnV2QxOVBkbHh6eFZIb0dXa1ZERG1pSWU0akZIMWJMS2ctZFk2VDVOd3Jub2dFX2cxU3RQUEpFcjFNNGtkajdabVF4MTBPZDJSUHBYdjRjc1pMbGJNZnU3WGtHeGwtbjJKMTBEdmlzdw?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "0e2de1272dd7ec3fcd11",
+      "title": "Men's Basketball Rallies Past Dallas in SCAC Opener",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZUFDWFAwZDAtVkNnRjNkT1VRYmlDRnNOcjFzOGU3SWp6S29od1p3bGpTQ2I4OWhzS21PWTE3X29ad1JfNkNwSG9CU1ZiVkVjVGs0Wm9lVU1CQmtBRDNIS0VQUy1uVTdETklaMDl1eVNSMUNVY1F0UGdZZlJnWjdSdm5TN3kxcDlGZjZFV3B3SG5kOFJ5Xzd4SnliMEJ1dGo3THpmQw?oc=5",
+      "source": "Concordia University Texas Athletics",
+      "summary": "Men's Basketball Rallies Past Dallas in SCAC Opener Concordia University Texas Athletics",
+      "published_at": "2026-12-05T04:21:26+00:00",
+      "category": "Breaking",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🔴 BREAKING — DFW\n\nMen's Basketball Rallies Past Dallas in SCAC Opener\n\nSource: Concordia University Texas Athletics\nRead more: https://news.google.com/rss/articles/CBMipAFBVV95cUxNZUFDWFAwZDAtVkNnRjNkT1VRYmlDRnNOcjFzOGU3SWp6S29od1p3bGpTQ2I4OWhzS21PWTE3X29ad1JfNkNwSG9CU1ZiVkVjVGs0Wm9lVU1CQmtBRDNIS0VQUy1uVTdETklaMDl1eVNSMUNVY1F0UGdZZlJnWjdSdm5TN3kxcDlGZjZFV3B3SG5kOFJ5Xzd4SnliMEJ1dGo3THpmQw?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "4b1a1097fb267cf23c53",
+      "title": "Women's Basketball Bounces Dallas in Conference Opener",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0lnUU8tbWx6UnFKODUwUy1NWlpZdUxKTzZFbWVfRlZUUkZSX19ac0xPS0M4U1JwSUNVSFRoQTV0WGRWUzZ6a2xHNHdLSmRqYWY3MU0wRnNZMHRnUFk0OTZMQl9WdkpvMkVWS2xPRG9xdV9DckNSdExra1ZQTGpXOVB4bGFtZHNISEtXTFE0UnFVbmxzSnRiX2FQYXRzdVVnVUNRZ1ZUS3g?oc=5",
+      "source": "Concordia University Texas Athletics",
+      "summary": "Women's Basketball Bounces Dallas in Conference Opener Concordia University Texas Athletics",
+      "published_at": "2026-12-05T04:21:26+00:00",
+      "category": "Breaking",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🔴 BREAKING — DFW\n\nWomen's Basketball Bounces Dallas in Conference Opener\n\nSource: Concordia University Texas Athletics\nRead more: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0lnUU8tbWx6UnFKODUwUy1NWlpZdUxKTzZFbWVfRlZUUkZSX19ac0xPS0M4U1JwSUNVSFRoQTV0WGRWUzZ6a2xHNHdLSmRqYWY3MU0wRnNZMHRnUFk0OTZMQl9WdkpvMkVWS2xPRG9xdV9DckNSdExra1ZQTGpXOVB4bGFtZHNISEtXTFE0UnFVbmxzSnRiX2FQYXRzdVVnVUNRZ1ZUS3g?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "102af3a6af90eda55590",
+      "title": "Loved ones speak out after Fort Worth woman fatally shot while visiting Arkansas",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQemtkekhtbUdvcXNVdDVvby16cTMwNUw1ZHpzS1NUa2p5cFg5djlGbUN6a0JXbHpyOFctWXVPeXAySG5OcnNsY0VjZHVsU2hydmdrLWEtV1NQMUV6TWtpanpwQUFGSm50YlFQdi1TajZSbG4xZjZhUk01czMzd3pBWmg2QUY5LTE0d3Y0LUp2Q1hKblFGWFBiYl9FQnViOThmNHZ5VkQtbEI1Q1oxZjJqYXJrdDlqNGdTMDlMTkt2MFc4QmQxT0pqY9IB0AFBVV95cUxQcDNLTHVrWmVYUTJpZzNCS1RnbGpxblRkY0kxdUlRX0VjcDA1bEhOdXYtT3czSlJ5TTJ1Q1YxVnh0VWVQbl9yc2hVZS1QdHFzd3NJbDUyWlhxU1F6V1lxSGdVdzl4WmYtdHc5a0pmVmpwSzQ2b1Jjc25rTG81ZDRzNG5lZ1owYUV6S2ZFcUt6UE4tS3g2WFJva0RxdFFhcUJZNThNLXI5b0Y0WmJWNVZyeDBjeGowUmxBa2dUdzhXX183aTl4NVNqWkxzampQTUlS?oc=5",
+      "source": "NBC 5 Dallas-Fort Worth",
+      "summary": "Loved ones speak out after Fort Worth woman fatally shot while visiting Arkansas NBC 5 Dallas-Fort Worth",
+      "published_at": "2026-12-05T04:15:15+00:00",
+      "category": "Breaking",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🔴 BREAKING — DFW\n\nLoved ones speak out after Fort Worth woman fatally shot while visiting Arkansas\n\nSource: NBC 5 Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQemtkekhtbUdvcXNVdDVvby16cTMwNUw1ZHpzS1NUa2p5cFg5djlGbUN6a0JXbHpyOFctWXVPeXAySG5OcnNsY0VjZHVsU2hydmdrLWEtV1NQMUV6TWtpanpwQUFGSm50YlFQdi1TajZSbG4xZjZhUk01czMzd3pBWmg2QUY5LTE0d3Y0LUp2Q1hKblFGWFBiYl9FQnViOThmNHZ5VkQtbEI1Q1oxZjJqYXJrdDlqNGdTMDlMTkt2MFc4QmQxT0pqY9IB0AFBVV95cUxQcDNLTHVrWmVYUTJpZzNCS1RnbGpxblRkY0kxdUlRX0VjcDA1bEhOdXYtT3czSlJ5TTJ1Q1YxVnh0VWVQbl9yc2hVZS1QdHFzd3NJbDUyWlhxU1F6V1lxSGdVdzl4WmYtdHc5a0pmVmpwSzQ2b1Jjc25rTG81ZDRzNG5lZ1owYUV6S2ZFcUt6UE4tS3g2WFJva0RxdFFhcUJZNThNLXI5b0Y0WmJWNVZyeDBjeGowUmxBa2dUdzhXX183aTl4NVNqWkxzampQTUlS?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "f1a610a02502d05ea653",
+      "title": "Severe weather forces North Texas holiday events to be postponed, rescheduled",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMEFZcmhteVB0SFRDM2dxVGpXcEU4dWo2b09iU2o0YXY5UWlEUDFCV2lFVHk4WU5rTng4RjFZVE5tRnNhUkhaSkoyNGhNeEpmUU1Oa1JOQmc3RTcweXp0NVlKUElEQmRCa1JNQ0IxelAyMVJ4dGlKYTNUdVlOY2hiNHV6YVBLcTNBMWg4YWtNT0I1aGNoN1ZfNlotR3kwalZnSk9fWmo3QjBkT1NCZXowbUEwM0Fvdw?oc=5",
+      "source": "CBS News",
+      "summary": "Severe weather forces North Texas holiday events to be postponed, rescheduled CBS News",
+      "published_at": "2026-12-05T04:02:00+00:00",
+      "category": "Weather",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🌪️ WEATHER — DFW\n\nSevere weather forces North Texas holiday events to be postponed, rescheduled\n\nSource: CBS News\nRead more: https://news.google.com/rss/articles/CBMitgFBVV95cUxPMEFZcmhteVB0SFRDM2dxVGpXcEU4dWo2b09iU2o0YXY5UWlEUDFCV2lFVHk4WU5rTng4RjFZVE5tRnNhUkhaSkoyNGhNeEpmUU1Oa1JOQmc3RTcweXp0NVlKUElEQmRCa1JNQ0IxelAyMVJ4dGlKYTNUdVlOY2hiNHV6YVBLcTNBMWg4YWtNT0I1aGNoN1ZfNlotR3kwalZnSk9fWmo3QjBkT1NCZXowbUEwM0Fvdw?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "9a45ba22c0bc923fbf6b",
+      "title": "Dallas weather: December 4 overnight forecast",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WQm5adWFLVS1nenRDeUpsRm1jeFlZYkpuel9RcXVfMkNiMk5NaDZQUk1tN2tXM0FkVXJkbVJDOElCaTByRWlyTWgtRGxVOWRUSzFIczlUdGhWeEc4ZV9kbtIBZkFVX3lxTE56VXQ5Ym9CenJVa2VEbklHTkRKa1ZCNkx4Wm9ZNUZGNkxpY3p0NFFMT0h1ODMybUdJOHk5UmpTdm9PZFdGcHdTUE8zcWk0QzZJeTFvcUM3WWwwdTh0LWRpU1d3OV81UQ?oc=5",
+      "source": "FOX 4 News Dallas-Fort Worth",
+      "summary": "Dallas weather: December 4 overnight forecast FOX 4 News Dallas-Fort Worth",
+      "published_at": "2026-12-05T04:01:21+00:00",
+      "category": "Weather",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🌪️ WEATHER — DFW\n\nDallas weather: December 4 overnight forecast\n\nSource: FOX 4 News Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WQm5adWFLVS1nenRDeUpsRm1jeFlZYkpuel9RcXVfMkNiMk5NaDZQUk1tN2tXM0FkVXJkbVJDOElCaTByRWlyTWgtRGxVOWRUSzFIczlUdGhWeEc4ZV9kbtIBZkFVX3lxTE56VXQ5Ym9CenJVa2VEbklHTkRKa1ZCNkx4Wm9ZNUZGNkxpY3p0NFFMT0h1ODMybUdJOHk5UmpTdm9PZFdGcHdTUE8zcWk0QzZJeTFvcUM3WWwwdTh0LWRpU1d3OV81UQ?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "9ef41e0ccbc91b847a0b",
+      "title": "Bill Belichick’s Potential Decision on Dallas Cowboys HC Job Emerges",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWG5iV0FxSGUwWkJ6MnlUWDlKOUZrcDhtMVZwOUhpRUExNTBabzlCZi02RU93YUZVYmpRT0NVcXNJeDIzQWVzVTJ0NWtZb2RKTERYbUpaN0M5X0E5RzNVeHNBdkJ1UGw5V0dEN2NCZl90bmxFU3QwRmlDRHh3bUE1RERCUDJ2ZndlekFvcElrZkswenZZYTJWRw?oc=5",
+      "source": "Yahoo Sports",
+      "summary": "Bill Belichick’s Potential Decision on Dallas Cowboys HC Job Emerges Yahoo Sports",
+      "published_at": "2026-12-05T03:41:00+00:00",
+      "category": "Sports",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🏟️ SPORTS — DFW\n\nBill Belichick’s Potential Decision on Dallas Cowboys HC Job Emerges\n\nSource: Yahoo Sports\nRead more: https://news.google.com/rss/articles/CBMimAFBVV95cUxPWG5iV0FxSGUwWkJ6MnlUWDlKOUZrcDhtMVZwOUhpRUExNTBabzlCZi02RU93YUZVYmpRT0NVcXNJeDIzQWVzVTJ0NWtZb2RKTERYbUpaN0M5X0E5RzNVeHNBdkJ1UGw5V0dEN2NCZl90bmxFU3QwRmlDRHh3bUE1RERCUDJ2ZndlekFvcElrZkswenZZYTJWRw?oc=5\n\nTexas News Roundup"
+    },
     {
       "id": "2c7665c3570b0d2b3c27",
       "title": "Family seeks answers after Fort Worth woman killed in home state of Arkansas",
@@ -15,28 +519,16 @@
       "caption": "🔴 BREAKING — DFW\n\nFamily seeks answers after Fort Worth woman killed in home state of Arkansas\n\nSource: NBC 5 Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNlc1ZzRCQUFvQ3Y4S1M4X3VpOVJlN1d3VGYwYUY1aGRjZ0xLXzRSUW9OQjg2SHpMVVJIRFNITm5kSWxaTzRMdk45VklzM0QtQWpwbV9mZUNDaVR1SXRGcFZrWFM0R0hzVWNjdWxfWGNkMXFzeUNvWU1nOTVWelVNclhGTjZUSnJVOHh6S1JTdkVwMU1TcVJxeHFTMllHdjRxYXY5bUprcDdYRkXSAbMBQVVfeXFMUEptanpndHY2UGs0U0ZfbjJ1T0tlVTduTWljeC1Mb0ctZmhYM1lrNllBTHNTbVVNcHJabldmQXVKTmtJN2xWZ3pPX1BTVm9WV3JMMlhsb0h2RXR4MzY5RG95dW1sVU95T081T3lvSUphcHQwVEEzVmNmMUZHYVU3WVd6Z3BWa1dTUGE1LS1Jb1Y5M21kVzlQRFJ2TWFsejhDY3FNeGdQSjlqeXlnZGJkM2NweVE?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "c31ed5d3a54744734881",
-      "title": "Bradley Braves vs. North Texas Mean Green: Game Highlights",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nRzdPV3ZLUUFXZ2pTWERaM1dPYzZ1NHA2SnkyTld5cnpwSjhORWZDcTFBM2p1dzNQNE1CUEhGOHBNZFZNWEFmeFpZYjZWXzFZanE0VDdxTUE2RFU0Ty13SGNldjVpa3R2T3lPNHFn?oc=5",
-      "source": "ESPN",
-      "summary": "Bradley Braves vs. North Texas Mean Green: Game Highlights ESPN",
-      "published_at": "2026-12-05T03:04:27+00:00",
-      "category": "Breaking",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nBradley Braves vs. North Texas Mean Green: Game Highlights\n\nSource: ESPN\nRead more: https://news.google.com/rss/articles/CBMibkFVX3lxTE5nRzdPV3ZLUUFXZ2pTWERaM1dPYzZ1NHA2SnkyTld5cnpwSjhORWZDcTFBM2p1dzNQNE1CUEhGOHBNZFZNWEFmeFpZYjZWXzFZanE0VDdxTUE2RFU0Ty13SGNldjVpa3R2T3lPNHFn?oc=5\n\nTexas News Roundup"
-    },
-    {
       "id": "4902a5e2ae7a42898618",
       "title": "See a snapshot of the senior populations for Keller, Roanoke, Fort Worth",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS0g2al9ucjhEeWtXVGJjRjhHUjBMWWZabXJrTjh2TG8waHVNdGRYZ3lzZDYxYjFZdjQzQ2xqMUFtQzBhVEtvakNwemlhWlR1UVlzUmtIeTh2ZWFlaE5uOHJ0V1dsUmNMcjhvUklaWmJ4MTRidGR0SW82QjJpenBEUkw4VUpJWm5JdzhaNWd6alJtMTFLTlh4UEk3eE5Yaml1OGdOdlJDaUhOcUoyay1wU0hZRG1aVDRVcnZXWDhYQ0RZTmdGVmJscE9lMlNZRTZ5QnZucTdvcS1EeFQzVFpv?oc=5",
       "source": "Community Impact Newspaper",
       "summary": "See a snapshot of the senior populations for Keller, Roanoke, Fort Worth Community Impact Newspaper",
       "published_at": "2026-12-05T03:00:00+00:00",
-      "category": "Breaking",
+      "category": "Community",
       "thumbnail": "",
       "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nSee a snapshot of the senior populations for Keller, Roanoke, Fort Worth\n\nSource: Community Impact Newspaper\nRead more: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS0g2al9ucjhEeWtXVGJjRjhHUjBMWWZabXJrTjh2TG8waHVNdGRYZ3lzZDYxYjFZdjQzQ2xqMUFtQzBhVEtvakNwemlhWlR1UVlzUmtIeTh2ZWFlaE5uOHJ0V1dsUmNMcjhvUklaWmJ4MTRidGR0SW82QjJpenBEUkw4VUpJWm5JdzhaNWd6alJtMTFLTlh4UEk3eE5Yaml1OGdOdlJDaUhOcUoyay1wU0hZRG1aVDRVcnZXWDhYQ0RZTmdGVmJscE9lMlNZRTZ5QnZucTdvcS1EeFQzVFpv?oc=5\n\nTexas News Roundup"
+      "caption": "📍 COMMUNITY — DFW\n\nSee a snapshot of the senior populations for Keller, Roanoke, Fort Worth\n\nSource: Community Impact Newspaper\nRead more: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS0g2al9ucjhEeWtXVGJjRjhHUjBMWWZabXJrTjh2TG8waHVNdGRYZ3lzZDYxYjFZdjQzQ2xqMUFtQzBhVEtvakNwemlhWlR1UVlzUmtIeTh2ZWFlaE5uOHJ0V1dsUmNMcjhvUklaWmJ4MTRidGR0SW82QjJpenBEUkw4VUpJWm5JdzhaNWd6alJtMTFLTlh4UEk3eE5Yaml1OGdOdlJDaUhOcUoyay1wU0hZRG1aVDRVcnZXWDhYQ0RZTmdGVmJscE9lMlNZRTZ5QnZucTdvcS1EeFQzVFpv?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "3cd279749b9615898718",
@@ -51,12 +543,24 @@
       "caption": "📍 COMMUNITY — DFW\n\nExtraco Banks opens first North Texas branch in Frisco\n\nSource: Community Impact Newspaper\nRead more: https://news.google.com/rss/articles/CBMiowFBVV95cUxQeTJEMnR0cXhsR1hLUi0wMkZHb3hzWm9laDF3ZWhSZXFlcTJTOVpiQjByZ0VvVmUxZGx2dGJzZkc4Tk5MX20wOGtqSUR0ZkxCSWtDWmRweThUX3NyMWk0OFJ0dHdtUUdreUlNV3llQUZPSlRYWURycm95YUM0bjVLMncyNkZtbGxyZkotWVJzR05WNnh0Zm50QUQwRTFSTzIyQ3hF?oc=5\n\nTexas News Roundup"
     },
     {
+      "id": "4fd95304c2565c08d9fd",
+      "title": "Leaders aim to spur development in Richardson’s West Spring Valley area",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmZjRGY1MUdwNTlGX1d2WXlVQVdMRVhFTkNZR3BaUXBxV1JOMVJIZTg1UE1SODNMVlVSMm5UaE5tVDBrZlNGZVhpbmFsaHlFMjcya3BrbVNoSnozQlF0NW1jbGxCOFlFa1UwaUF2bGtzS1drNkktMEJZR05nbU5JQzlIeXk2RWROQnM3YWtsQ2xHTHJ6UkJqWS1xNzNVcm9ZckVabGppR0tnZnRrOXVZbk00VGdmMlBERTkyNUMxNUc?oc=5",
+      "source": "Community Impact Newspaper",
+      "summary": "Leaders aim to spur development in Richardson’s West Spring Valley area Community Impact Newspaper",
+      "published_at": "2026-12-05T03:00:00+00:00",
+      "category": "Community",
+      "thumbnail": "",
+      "official": false,
+      "caption": "📍 COMMUNITY — DFW\n\nLeaders aim to spur development in Richardson’s West Spring Valley area\n\nSource: Community Impact Newspaper\nRead more: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmZjRGY1MUdwNTlGX1d2WXlVQVdMRVhFTkNZR3BaUXBxV1JOMVJIZTg1UE1SODNMVlVSMm5UaE5tVDBrZlNGZVhpbmFsaHlFMjcya3BrbVNoSnozQlF0NW1jbGxCOFlFa1UwaUF2bGtzS1drNkktMEJZR05nbU5JQzlIeXk2RWROQnM3YWtsQ2xHTHJ6UkJqWS1xNzNVcm9ZckVabGppR0tnZnRrOXVZbk00VGdmMlBERTkyNUMxNUc?oc=5\n\nTexas News Roundup"
+    },
+    {
       "id": "d567d8658d70410f70e2",
       "title": "‘You took my one and only son.’ Friend pleads guilty to manslaughter in teen’s death",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBleGlSQjMwTHM4Yk1SNVdCVjNGbkcxYkNoalkxcDVzY1NseWxWdU93NG5zN0lmeHowUjZoQndjMmRZTlBMenQ3SnRiNEMzaDZmX0FaS0NaTFZVYWlnQk9GRHpHRzE5V1QzZ1Brdl9ubVZGZlR6T3Nr0gF3QVVfeXFMTjhsZ09qYzJGUjdUUzhUZzg2eFFmdmU3VldhU3Y4UHAzNGxJMjFNU0VIRVFrSXpQY29KLVdWbTllY3hSZlNSampMME5nbHFXSkxEczJSdkRtdy01cTRudG5TeVktdjE1bkpMcjdoZDJONzY0akFOek0?oc=5",
       "source": "Fort Worth Star-Telegram",
       "summary": "‘You took my one and only son.’ Friend pleads guilty to manslaughter in teen’s death Fort Worth Star-Telegram",
-      "published_at": "2026-12-05T02:47:07+00:00",
+      "published_at": "2026-12-05T02:47:00+00:00",
       "category": "Police",
       "thumbnail": "",
       "official": false,
@@ -75,28 +579,16 @@
       "caption": "🚨 POLICE — DFW\n\nTrackdown Arrest: Suspect arrested in connection to summer shooting at Frisco home\n\nSource: FOX 4 News Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMipAFBVV95cUxNMGFOYWFWWlY5VF96czNQU3lpRkhFMkFXb01JMDI5YlMxd01CSVJEYjBCWGZzYzFxOUNpSzVHV2NyRVViNjNmV1RnNW1xWWRmTk5jUmtWNFR3dmpIUmpmR21CX3RTSy1DXzFub1BQZDZtUlN0cVlOWWc3dEhOdU5wZjBNdTVDWXF5ZXZpd2taUDFXMm9sV0RIZjZZVTd2MDBiemtidQ?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "303f22a0749f277f0114",
+      "id": "d87e274842a050604ffc",
       "title": "Former Dallas mayors Miller and Leppert overall favor the Mavs arena development deal, doubt parts",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc3dpRWh3NElFRGxEMVM0WlpBcEo4d09MRl9MdllRVTE0d1RPSmFwQjZlSEdyTmhpbFE5a3gyOGtkcHdESGRUNlh1UG4wbWZUV29ub3p6NWRGZzdwOFkyRmpfUmJmd2lHbmEwUzZQMEMtbV85MlA2X2RSYi1jUDhpeHpjUW5nRWZ4TVBEOHNyamk3bHptTU9IcTVhVXRsM0tsVDY2cWs0SzdmRXU1T3lDLTRDa2VxV0RMTWtoaE16UXA5ZGFId3llQnpCX2hXbVU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRTBaWndyWjFES29TRGxicC1fVk52Q3NqM0NwbGJaN1VQMG94Ym81QnVYUmZoUFRrdGZvSlNXdkEtT0VJZG81OTdVTlY1cXEySy1SaThTRVozMTNDXzl1V1VLQXV6ZFpqQ1FBM19zUU02YmpFenFseElvWUs0ZlZIOFFZQWVLbXRiT185S25xWnVCenYxYUFNVkFGS3Z4OThzNUdYa2NyMUFUSEhxZzIwWU05MzFMQjEzZmJpSHJkWXo1Z21XVllwclB4am5jSkREV1BwQ2VXZUJBQkw2SUx1TDF2Q2pNLWNkY3c?oc=5",
       "source": "CBS News",
       "summary": "Former Dallas mayors Miller and Leppert overall favor the Mavs arena development deal, doubt parts CBS News",
       "published_at": "2026-12-05T02:34:00+00:00",
       "category": "Police",
       "thumbnail": "",
       "official": false,
-      "caption": "🚨 POLICE — DFW\n\nFormer Dallas mayors Miller and Leppert overall favor the Mavs arena development deal, doubt parts\n\nSource: CBS News\nRead more: https://news.google.com/rss/articles/CBMizwFBVV95cUxOc3dpRWh3NElFRGxEMVM0WlpBcEo4d09MRl9MdllRVTE0d1RPSmFwQjZlSEdyTmhpbFE5a3gyOGtkcHdESGRUNlh1UG4wbWZUV29ub3p6NWRGZzdwOFkyRmpfUmJmd2lHbmEwUzZQMEMtbV85MlA2X2RSYi1jUDhpeHpjUW5nRWZ4TVBEOHNyamk3bHptTU9IcTVhVXRsM0tsVDY2cWs0SzdmRXU1T3lDLTRDa2VxV0RMTWtoaE16UXA5ZGFId3llQnpCX2hXbVU?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "4206fb877da6e950a7af",
-      "title": "Bill Belichick to Dallas? Texas vs. Georgia Predictions & Week 13 NFL Picks",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sb0xVeXhZcndpSlVOeTRvNnlGVFI0RWd3UXcxMkJmeHJMNEw3QkZQVnNYNkdsOWVxRWM4WGRVeGxsVTNESkVhX0lON3pJT0szcVh4VktoVVVQMkx5RnF4enZXd9IBaEFVX3lxTE5QQWtCbFpJQWRkY2ozWVVhb3cyU0Yzb29aa1Zrc0xiNlJMbUFZMjNCWjZmaks2THJwdGRjTnBhZFRNOTBlWmozVUsxbFRxYWFSb2hpRUVaTzNoTnFkWWN6Rk4tMzZFNW4x?oc=5",
-      "source": "FOX 7 Austin",
-      "summary": "Bill Belichick to Dallas? Texas vs. Georgia Predictions & Week 13 NFL Picks FOX 7 Austin",
-      "published_at": "2026-12-05T02:10:06+00:00",
-      "category": "Breaking",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nBill Belichick to Dallas? Texas vs. Georgia Predictions & Week 13 NFL Picks\n\nSource: FOX 7 Austin\nRead more: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sb0xVeXhZcndpSlVOeTRvNnlGVFI0RWd3UXcxMkJmeHJMNEw3QkZQVnNYNkdsOWVxRWM4WGRVeGxsVTNESkVhX0lON3pJT0szcVh4VktoVVVQMkx5RnF4enZXd9IBaEFVX3lxTE5QQWtCbFpJQWRkY2ozWVVhb3cyU0Yzb29aa1Zrc0xiNlJMbUFZMjNCWjZmaks2THJwdGRjTnBhZFRNOTBlWmozVUsxbFRxYWFSb2hpRUVaTzNoTnFkWWN6Rk4tMzZFNW4x?oc=5\n\nTexas News Roundup"
+      "caption": "🚨 POLICE — DFW\n\nFormer Dallas mayors Miller and Leppert overall favor the Mavs arena development deal, doubt parts\n\nSource: CBS News\nRead more: https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRTBaWndyWjFES29TRGxicC1fVk52Q3NqM0NwbGJaN1VQMG94Ym81QnVYUmZoUFRrdGZvSlNXdkEtT0VJZG81OTdVTlY1cXEySy1SaThTRVozMTNDXzl1V1VLQXV6ZFpqQ1FBM19zUU02YmpFenFseElvWUs0ZlZIOFFZQWVLbXRiT185S25xWnVCenYxYUFNVkFGS3Z4OThzNUdYa2NyMUFUSEhxZzIwWU05MzFMQjEzZmJpSHJkWXo1Z21XVllwclB4am5jSkREV1BwQ2VXZUJBQkw2SUx1TDF2Q2pNLWNkY3c?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "624f3e91bd7e85cfca89",
@@ -109,30 +601,6 @@
       "thumbnail": "",
       "official": false,
       "caption": "🚨 POLICE — DFW\n\nArlington officials reveal details for 2026 Interlochen Holiday Lights\n\nSource: WFAA\nRead more: https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVS1UVVZMQjQzaTE2YjdIZDdBZlJEdi1JNHBoRTRwZS1wa0U5b05zM0pVZkVUMktwOFZvR3I2OVNwN0hVeHp1c3A1Tl9kbldSWUl0REpUeW43MmFULU1ualM3MENKWEV5Uk9zWW5sVlZ5ZTM4MmthT2FFTkJWTFp6RENFaVdVbnB0aG9WckJZUHozMHNyNVQ5eVM3MTdQY1dfSWJMb0tOM1ZwbElsRm5lVExtZ2x6RU9jRlZrTUxfelNJNFd5R09adkVIXzlxWUtMcjlUQWI3cTRjRHpvX2E3YmFWRTU3OWRDWEE?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "d1ff51a411158b506123",
-      "title": "Mitch Johnson, Pre‑Game vs Dallas Mavericks | 12/4/26",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcU9LZ3k5akdOZUFxVnhBd2dPME83X0dfWC0ydDBUMmliZkI0MjJXbTlCb3llNkQ1T2VKUGpLM3hvazhqaWVZNkxYOXJfZnN6ajFmZjRfeENnNklGTnlkWDZnRDBOM2VmRjdDclpLY2pqUHRoTFJoVldEOXFoQnctUDJDWWMxSDZzOWhF?oc=5",
-      "source": "NBA.com",
-      "summary": "Mitch Johnson, Pre‑Game vs Dallas Mavericks | 12/4/26 NBA.com",
-      "published_at": "2026-12-05T02:05:38+00:00",
-      "category": "Sports",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🏟️ SPORTS — DFW\n\nMitch Johnson, Pre‑Game vs Dallas Mavericks | 12/4/26\n\nSource: NBA.com\nRead more: https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcU9LZ3k5akdOZUFxVnhBd2dPME83X0dfWC0ydDBUMmliZkI0MjJXbTlCb3llNkQ1T2VKUGpLM3hvazhqaWVZNkxYOXJfZnN6ajFmZjRfeENnNklGTnlkWDZnRDBOM2VmRjdDclpLY2pqUHRoTFJoVldEOXFoQnctUDJDWWMxSDZzOWhF?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "74170e071e1660a8eda3",
-      "title": "3 things to know about Stars-Canucks: Dallas seeks bounce-back win to close out road trip",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV3AwdzVTaFMteTA4U1NURHRqMkw0YmdPbGd6aTJ5VDl0WUtmRmZZYTJrbDI4UnJnbEduelBPYjRYb1RpbkNfZE5UdlZlMVU5dlRZelY3SG9UZ0NWMTF2VWd5NXFHeWJHSzhZRm5TbXJleF9rX1VDRy1MZ3dkR3h3blk2dzJpdTlhbEZpcEZyOWIyOFRTdDYzS2hWRFN1MlZuVmdlQy1ZR0dBbVk?oc=5",
-      "source": "Dallas News",
-      "summary": "3 things to know about Stars-Canucks: Dallas seeks bounce-back win to close out road trip Dallas News",
-      "published_at": "2026-12-05T02:02:18+00:00",
-      "category": "Traffic",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🚧 TRAFFIC — DFW\n\n3 things to know about Stars-Canucks: Dallas seeks bounce-back win to close out road trip\n\nSource: Dallas News\nRead more: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV3AwdzVTaFMteTA4U1NURHRqMkw0YmdPbGd6aTJ5VDl0WUtmRmZZYTJrbDI4UnJnbEduelBPYjRYb1RpbkNfZE5UdlZlMVU5dlRZelY3SG9UZ0NWMTF2VWd5NXFHeWJHSzhZRm5TbXJleF9rX1VDRy1MZ3dkR3h3blk2dzJpdTlhbEZpcEZyOWIyOFRTdDYzS2hWRFN1MlZuVmdlQy1ZR0dBbVk?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "b4e999f2a7d3ec006ebd",
@@ -171,18 +639,6 @@
       "caption": "🏟️ SPORTS — DFW\n\nIt’s time for NBA Cup Basketball: San Antonio Spurs vs Dallas Mavericks\n\nSource: Pounding The Rock\nRead more: https://news.google.com/rss/articles/CBMizgFBVV95cUxNYkRsOHRXSjB3LXZZOW1hZ3FtVEVMQjNDU3BQU3h0djV5TWJSc19pNWFnN0VCTVRJOWkxUjVpS3hpb2FLZzFaTnhGZkpPLTV0R0M0LUEwbFRyMFdlNkl5TFJicVUxUVF2YWpZN1BPWGhBbWhONUFFWWVuVDNBb0JDOVZIX1huME1sSmwxTmJpcWs0blJPRW5SbWVMYTJ4NmtPUDVOdlJ2VS12WlhGMzRQY3g5a3RHaGNhMno2Z2RtUEd2eHI0cWVQd2Z3NFc4QQ?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "7de5a12563b93e98cdf2",
-      "title": "Mavericks Injury Report: Tobi Lawal Available vs. Spurs",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUE45N25kdk15VDR0VVBUTWtFWFdYQjZMUGRIZURxOGpzUnJ6cGxpcy1idWNIaGM1NEVYTGhBU25lb0doMzVDSlV5UU9zd1I0blNOWm9uWWU2SmY4cTFPWDJ4X01wZnpydTJ2akNJb2hRYVZPVXozbmJaVGl6Z1I1UUpEWVdXZ0VHSlFKMjdSNURZWW9pTHJF?oc=5",
-      "source": "Dallas Hoops Journal",
-      "summary": "Mavericks Injury Report: Tobi Lawal Available vs. Spurs Dallas Hoops Journal",
-      "published_at": "2026-12-05T01:53:48+00:00",
-      "category": "Sports",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🏟️ SPORTS — DFW\n\nMavericks Injury Report: Tobi Lawal Available vs. Spurs\n\nSource: Dallas Hoops Journal\nRead more: https://news.google.com/rss/articles/CBMilwFBVV95cUxQUE45N25kdk15VDR0VVBUTWtFWFdYQjZMUGRIZURxOGpzUnJ6cGxpcy1idWNIaGM1NEVYTGhBU25lb0doMzVDSlV5UU9zd1I0blNOWm9uWWU2SmY4cTFPWDJ4X01wZnpydTJ2akNJb2hRYVZPVXozbmJaVGl6Z1I1UUpEWVdXZ0VHSlFKMjdSNURZWW9pTHJF?oc=5\n\nTexas News Roundup"
-    },
-    {
       "id": "0f832b90255768a001e3",
       "title": "Democrat who won Fort Worth area House seat ineligible because of felony record",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeXBjWlJwdndJM3NoQ1AydVZLaEE5TTJaaWk0MUFHWXpvLU14RkVaSlJ6SXA1NE43bjJGMDNOS1RWV2Nsa3QzbHRvNDJPZG9RUzZ5TjJRVTh2Z09neWxEUVlycTNqYm9jRFFUS2RhclZiQ1R6YTRPUzV5TnVhci1pb2tzTUZQUXlSdHpvM21ZM1dGWGR3NnfSAZYBQVVfeXFMTWNoNU5qQVBGakFjX0tockJRUUMzUGMwX25jVkZoanprbDZVWm5VbGJzLWRtdmg2VFhOaUFPLTZ4RHJJdHlnalpBbWJxdlNQbzFDQ05IbnlqQnVZU0hJTDFUU2p6Uzh3NDB1TmRTVm5HSXNVenFUUTFjSVlmMG9KanlVUFg1b1BWR09mTjZwRmEyamU4Qm9R?oc=5",
@@ -207,64 +663,16 @@
       "caption": "🚨 POLICE — DFW\n\nOne person killed in Fort Worth rollover accident, police say\n\nSource: Fort Worth Star-Telegram\nRead more: https://news.google.com/rss/articles/CBMib0FVX3lxTE0yRGZHNnRBRFR1YjZocHdyMlJXYnFzcVFMUElmQ1Jab2VoU2dZZXQ1dFVaTzl5Z1VONWxWS0RrMDM0eXNrOWdDeGVELUhLRjBZNkxrVHFIaFlhMVZvdWhSaVNlSVljRlNEb1RVa1E3ONIBb0FVX3lxTFBuVUZESHBIdVdGc09fMW84TTRSX3p6MUh0U2FSNHFaTzE5RDdyS2ZMSGk0Yy1iUGUybTFwWm10MlJIVkpZd2o3d3JGT0duUFJhSzVzV2kzS19tLUloMDZpb0JRYXRnUFZrX1h2NDFGQQ?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "924144721d48219c8e37",
-      "title": "‘Without Contact’: Dusty May Explains Which Floaters Dallas Mavericks Can Take Against San Antonio Spurs",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc19aSFl1TkVMTXprWkpqV1NidTNaWlFwZjV3Y0pIYVpkOTZBY1JPR2EzWXpmeGMyUHlraDlCSUNuc1pQRXVnbGZ1R1p4dVREWVdkTkkxaVZmV0l5UXRkcklid3BwX1F0aVE3YmhPbnBjUzVRVGQtU2RBeEJsbXliYlpSb2RZUVEtWDJrSmhn?oc=5",
-      "source": "Dallas Hoops Journal",
-      "summary": "‘Without Contact’: Dusty May Explains Which Floaters Dallas Mavericks Can Take Against San Antonio Spurs Dallas Hoops Journal",
-      "published_at": "2026-12-05T01:25:41+00:00",
-      "category": "Sports",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🏟️ SPORTS — DFW\n\n‘Without Contact’: Dusty May Explains Which Floaters Dallas Mavericks Can Take Against San Antonio Spurs\n\nSource: Dallas Hoops Journal\nRead more: https://news.google.com/rss/articles/CBMijgFBVV95cUxQc19aSFl1TkVMTXprWkpqV1NidTNaWlFwZjV3Y0pIYVpkOTZBY1JPR2EzWXpmeGMyUHlraDlCSUNuc1pQRXVnbGZ1R1p4dVREWVdkTkkxaVZmV0l5UXRkcklid3BwX1F0aVE3YmhPbnBjUzVRVGQtU2RBeEJsbXliYlpSb2RZUVEtWDJrSmhn?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "5facc7e1d94f9344118e",
-      "title": "Metrocare board votes to ‘wind down’ Dallas County operations",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV01heDJBTkFuSlR2ZkRuM1lySC03Q3hUOWlUU3phTzhRR3ZFSGRzY3ZObmoxTTdVcDVqU1JZbmhSRkZ3S2hKSDBfa1Bjd0lxa1Npa25oQWFEdUZ0elNubFhGeW1YUlo0bzZfLWc0WjVWYlc1WnhJckRVYThCdnF5RENtMFRwNXozMTRqdVhQa2lzOGN2ZVVJ?oc=5",
-      "source": "KERA News Breakthroughs",
-      "summary": "Metrocare board votes to ‘wind down’ Dallas County operations KERA News Breakthroughs",
-      "published_at": "2026-12-05T01:22:34+00:00",
-      "category": "Breaking",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nMetrocare board votes to ‘wind down’ Dallas County operations\n\nSource: KERA News Breakthroughs\nRead more: https://news.google.com/rss/articles/CBMilwFBVV95cUxOV01heDJBTkFuSlR2ZkRuM1lySC03Q3hUOWlUU3phTzhRR3ZFSGRzY3ZObmoxTTdVcDVqU1JZbmhSRkZ3S2hKSDBfa1Bjd0lxa1Npa25oQWFEdUZ0elNubFhGeW1YUlo0bzZfLWc0WjVWYlc1WnhJckRVYThCdnF5RENtMFRwNXozMTRqdVhQa2lzOGN2ZVVJ?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "2ae5a32e1b9e48a4902b",
-      "title": "‘Winning Habits’: Dusty May Details What Dallas Mavericks Miss Without Caleb Martin",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdF81Q2ZuQmwyMDV0YldxZkNVWjRnMHRzSnRmM0VkbUQ3RllQSy1IQU9UZ3FHT3N2ckJJS3RQSjhNZHU5S2FSektibWUtRDBQR1hrbzRMLUJVcXRnMUlORzdxRFFUTGlTM1Iya184bzE0c0Y0R2NaUjhCY242NkRoeHkyVWs3TTQ?oc=5",
-      "source": "Dallas Hoops Journal",
-      "summary": "‘Winning Habits’: Dusty May Details What Dallas Mavericks Miss Without Caleb Martin Dallas Hoops Journal",
-      "published_at": "2026-12-05T01:19:51+00:00",
-      "category": "Sports",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🏟️ SPORTS — DFW\n\n‘Winning Habits’: Dusty May Details What Dallas Mavericks Miss Without Caleb Martin\n\nSource: Dallas Hoops Journal\nRead more: https://news.google.com/rss/articles/CBMihwFBVV95cUxPdF81Q2ZuQmwyMDV0YldxZkNVWjRnMHRzSnRmM0VkbUQ3RllQSy1IQU9UZ3FHT3N2ckJJS3RQSjhNZHU5S2FSektibWUtRDBQR1hrbzRMLUJVcXRnMUlORzdxRFFUTGlTM1Iya184bzE0c0Y0R2NaUjhCY242NkRoeHkyVWs3TTQ?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "3b53d1bb4e731194ca98",
-      "title": "Texas secretary of state can rule on Fort Worth-area House candidate’s eligibility",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdnAxSmNJWGlzMmxqR1NZUXZwVThkYjVCM2tNWTZydi1nRHRBVkJLOWpya2FUSmxVWjBvMEhjQlRKUTM4WHFCM20xZlBUNTRMQUVMRzVIZXZHRTE5QTNId0l3bjhIRVAwYXRJdmNKdkQ4MUpvdXExRVEzZ2dNMzM0WmM0UFdaWHB1SzVwSHRTRUswd2pIYXdYT0l0ek5ZckdiM0o2R3RGekFuQWlfcWhvZ1lWN3VqMlhFRVNIeWxR?oc=5",
-      "source": "Fort Worth Report",
-      "summary": "Texas secretary of state can rule on Fort Worth-area House candidate’s eligibility Fort Worth Report",
-      "published_at": "2026-12-05T01:19:14+00:00",
-      "category": "Breaking",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nTexas secretary of state can rule on Fort Worth-area House candidate’s eligibility\n\nSource: Fort Worth Report\nRead more: https://news.google.com/rss/articles/CBMivgFBVV95cUxNdnAxSmNJWGlzMmxqR1NZUXZwVThkYjVCM2tNWTZydi1nRHRBVkJLOWpya2FUSmxVWjBvMEhjQlRKUTM4WHFCM20xZlBUNTRMQUVMRzVIZXZHRTE5QTNId0l3bjhIRVAwYXRJdmNKdkQ4MUpvdXExRVEzZ2dNMzM0WmM0UFdaWHB1SzVwSHRTRUswd2pIYXdYT0l0ek5ZckdiM0o2R3RGekFuQWlfcWhvZ1lWN3VqMlhFRVNIeWxR?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "937524688d7017bec769",
-      "title": "Bradley vs. North Texas (Dec 4, 2026) Live Score",
+      "id": "4a8b843e7674eb16e210",
+      "title": "North Texas 76-49 Bradley (Dec 4, 2026) Final Score",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41LWNKWGlCZmFhSktkdm9USDJZQjdQMVhEdmJOTm1xXzZmNGwyaWpCXzl5Z24xVjRlQjRVWWpwVHVwU0JkRXNCcTZ3aUp4NEJiaWljcXdGVzNQY3VpWlN2NVJOU0U3MmRWdlE1V09hdEZZREJsaXd3?oc=5",
       "source": "ESPN",
-      "summary": "Bradley vs. North Texas (Dec 4, 2026) Live Score ESPN",
+      "summary": "North Texas 76-49 Bradley (Dec 4, 2026) Final Score ESPN",
       "published_at": "2026-12-05T01:05:20+00:00",
       "category": "Breaking",
       "thumbnail": "",
       "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nBradley vs. North Texas (Dec 4, 2026) Live Score\n\nSource: ESPN\nRead more: https://news.google.com/rss/articles/CBMid0FVX3lxTE41LWNKWGlCZmFhSktkdm9USDJZQjdQMVhEdmJOTm1xXzZmNGwyaWpCXzl5Z24xVjRlQjRVWWpwVHVwU0JkRXNCcTZ3aUp4NEJiaWljcXdGVzNQY3VpWlN2NVJOU0U3MmRWdlE1V09hdEZZREJsaXd3?oc=5\n\nTexas News Roundup"
+      "caption": "🔴 BREAKING — DFW\n\nNorth Texas 76-49 Bradley (Dec 4, 2026) Final Score\n\nSource: ESPN\nRead more: https://news.google.com/rss/articles/CBMid0FVX3lxTE41LWNKWGlCZmFhSktkdm9USDJZQjdQMVhEdmJOTm1xXzZmNGwyaWpCXzl5Z24xVjRlQjRVWWpwVHVwU0JkRXNCcTZ3aUp4NEJiaWljcXdGVzNQY3VpWlN2NVJOU0U3MmRWdlE1V09hdEZZREJsaXd3?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "4bbf027cbbdad1377205",
@@ -279,28 +687,16 @@
       "caption": "🔴 BREAKING — DFW\n\nEast Fort Worth open space could become a housing development. Residents are pushing back\n\nSource: Fort Worth Report\nRead more: https://news.google.com/rss/articles/CBMixwFBVV95cUxNN1ZzTWJzYkJVdUp4c2JZT0lBa0dMcm1uclpXNXBJLWRtT0wzZGdJQ3FsWG4xeFVHbUUwZVhTbkNwMjFXZ2stb1FOa2U3ZmEwX1JOenUzNHIyMEI5M1RMa24xbXkwZDJvdkVQZGNuOGVJZk01bndFMGk0dzBRbU90ZF91TE10dmVpUDY4XzZrOW1KU25CTEFzTHBCeEh4TDgzY184NFNoVzVWbFlLWWRyTl9Rbl9lTGNxX2dUSnhxSWpocUYycFM4?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "5fca47fbf6b7a323bf76",
-      "title": "Nancy Cook Obituary (1936 - 2026)",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR1ZWZndNLV9FYTA1WEdTeUVLb0pBT2NGaVg0X1pzRV9JSUN1Yk96OTFFdDNNVjZrZG5MNFhmMWJuMGQ0RzhoZDQ2cEg2RlJZb1J5bWNfRVQ5RUVIdXR3bHhiVUhjZ1BlSGRFZ1pyZmVaSmxPdGZOSkZBMmk4MlRBYW9iN3A0V2N0UHJGeV9LbElSLU5fUjVUQ3ZiM2wwQQ?oc=5",
-      "source": "Dallas News",
-      "summary": "Nancy Cook Obituary (1936 - 2026) Dallas News",
-      "published_at": "2026-12-05T00:51:19+00:00",
-      "category": "Breaking",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nNancy Cook Obituary (1936 - 2026)\n\nSource: Dallas News\nRead more: https://news.google.com/rss/articles/CBMingFBVV95cUxPR1ZWZndNLV9FYTA1WEdTeUVLb0pBT2NGaVg0X1pzRV9JSUN1Yk96OTFFdDNNVjZrZG5MNFhmMWJuMGQ0RzhoZDQ2cEg2RlJZb1J5bWNfRVQ5RUVIdXR3bHhiVUhjZ1BlSGRFZ1pyZmVaSmxPdGZOSkZBMmk4MlRBYW9iN3A0V2N0UHJGeV9LbElSLU5fUjVUQ3ZiM2wwQQ?oc=5\n\nTexas News Roundup"
-    },
-    {
       "id": "e6fd471e97947dc38a0d",
       "title": "Sunny South Dallas breaks ground on $41M community park",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeHNzd0RyTVZjUFBjMEhRRmR5RW9rS2laRC1nUm85dC01MHV0Y25zRHRnNUEwTm1PN3l3Q3dSVFpHamdBVjF1RU9PRHJURFk0OGpYZzZ0aTRXTjVoV2pHNlVsb3lJTldVZkprMmRvZGE4OHFJaVhyNkJqSi1mVmxnemZBbHJONG9Va3dWdFlub0FtelVtaDFGa2wxeVZsVnV0b3BoRGJjaHlrZU83RS1nNXRYMndrTmFYa1o0MzZHU2FpejltNUZKaEVKYlhXMENZX3MtV3RIOA?oc=5",
       "source": "WFAA",
       "summary": "Sunny South Dallas breaks ground on $41M community park WFAA",
       "published_at": "2026-12-05T00:49:40+00:00",
-      "category": "Breaking",
+      "category": "Community",
       "thumbnail": "",
       "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nSunny South Dallas breaks ground on $41M community park\n\nSource: WFAA\nRead more: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeHNzd0RyTVZjUFBjMEhRRmR5RW9rS2laRC1nUm85dC01MHV0Y25zRHRnNUEwTm1PN3l3Q3dSVFpHamdBVjF1RU9PRHJURFk0OGpYZzZ0aTRXTjVoV2pHNlVsb3lJTldVZkprMmRvZGE4OHFJaVhyNkJqSi1mVmxnemZBbHJONG9Va3dWdFlub0FtelVtaDFGa2wxeVZsVnV0b3BoRGJjaHlrZU83RS1nNXRYMndrTmFYa1o0MzZHU2FpejltNUZKaEVKYlhXMENZX3MtV3RIOA?oc=5\n\nTexas News Roundup"
+      "caption": "📍 COMMUNITY — DFW\n\nSunny South Dallas breaks ground on $41M community park\n\nSource: WFAA\nRead more: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeHNzd0RyTVZjUFBjMEhRRmR5RW9rS2laRC1nUm85dC01MHV0Y25zRHRnNUEwTm1PN3l3Q3dSVFpHamdBVjF1RU9PRHJURFk0OGpYZzZ0aTRXTjVoV2pHNlVsb3lJTldVZkprMmRvZGE4OHFJaVhyNkJqSi1mVmxnemZBbHJONG9Va3dWdFlub0FtelVtaDFGa2wxeVZsVnV0b3BoRGJjaHlrZU83RS1nNXRYMndrTmFYa1o0MzZHU2FpejltNUZKaEVKYlhXMENZX3MtV3RIOA?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "70c49d015ae28e3162d0",
@@ -315,30 +711,6 @@
       "caption": "🚧 TRAFFIC — DFW\n\nFort Worth Driver Ejected, Killed in Oak Grove Road Crash\n\nSource: Hoodline\nRead more: https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWliUjNtTXJ4d3ZTcGhWUUxmUHp4RVhneFZGUm5BcV9DY2NLRTgtY3BxNFVpV083cmdtN083WWxQTlkxRU1NTkVCNGpmRjhiSVBDYmVUS3l0STEyd0RJN1BZbWRZX0pPOVcwYzJlQVpxQnVicldEaG1jVDB5M3dRWDlTaDVickpVWUNHcS1LNA?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "6512dcf6ea60509ee46a",
-      "title": "How to avoid the flu with cases on the rise in north Texas",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fQkpmREtwM3hXMmNDVHpmRmdIeTAwemlWdlA5SlYzU2dPaWhfLWdXOWZFdkdPMU5HazhiRktndDNtdUpobVhLUjFoeDM2SDFpb3l4eExBMktZN09Pd2RERU5BV1BLT1RpUDV0dThEcS1KSTNaYy1ZdmxLQ2xidjjSAZMBQVVfeXFMT3liUE42S2ZmZTIxSTFhQkk1R3dfanVUbEloT3h0czdkWXRTT2tWWmhKaTBubmhhaFNUckNJTThfU3Exbnc2SDl6bXJiTGp3M3hsWVgxUDJESFhrMnNzTHRoZl9MSHFNbnlUWDFxejYwVVhSVG5vZ1JtV2JLbG5uc1pydjhycTZzd0xKNGYydGhrUjhr?oc=5",
-      "source": "KXII",
-      "summary": "How to avoid the flu with cases on the rise in north Texas KXII",
-      "published_at": "2026-12-05T00:43:00+00:00",
-      "category": "Breaking",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nHow to avoid the flu with cases on the rise in north Texas\n\nSource: KXII\nRead more: https://news.google.com/rss/articles/CBMif0FVX3lxTE9fQkpmREtwM3hXMmNDVHpmRmdIeTAwemlWdlA5SlYzU2dPaWhfLWdXOWZFdkdPMU5HazhiRktndDNtdUpobVhLUjFoeDM2SDFpb3l4eExBMktZN09Pd2RERU5BV1BLT1RpUDV0dThEcS1KSTNaYy1ZdmxLQ2xidjjSAZMBQVVfeXFMT3liUE42S2ZmZTIxSTFhQkk1R3dfanVUbEloT3h0czdkWXRTT2tWWmhKaTBubmhhaFNUckNJTThfU3Exbnc2SDl6bXJiTGp3M3hsWVgxUDJESFhrMnNzTHRoZl9MSHFNbnlUWDFxejYwVVhSVG5vZ1JtV2JLbG5uc1pydjhycTZzd0xKNGYydGhrUjhr?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "015d4a18f7e01d91722c",
-      "title": "A Revolution in Print: Dallas Zine Fest Returns",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWER5VDc0bE1YaDhyakRVR2dGV3dKb0RpcEZiMzVQMGdCMHR0QXFCbkJKM0phS0x1QVRiTDhSX29CYUdOYkVTdm0zRjNpeklOVGpyb3NELUwtV1kxanpVYlUzNDVMbGE5b0M3dXNHSUVMdTgyamZrejVaMHRBbVQ4eHpYWjBNVnc?oc=5",
-      "source": "Glasstire",
-      "summary": "A Revolution in Print: Dallas Zine Fest Returns Glasstire",
-      "published_at": "2026-12-05T00:27:39+00:00",
-      "category": "Breaking",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nA Revolution in Print: Dallas Zine Fest Returns\n\nSource: Glasstire\nRead more: https://news.google.com/rss/articles/CBMihwFBVV95cUxQWER5VDc0bE1YaDhyakRVR2dGV3dKb0RpcEZiMzVQMGdCMHR0QXFCbkJKM0phS0x1QVRiTDhSX29CYUdOYkVTdm0zRjNpeklOVGpyb3NELUwtV1kxanpVYlUzNDVMbGE5b0M3dXNHSUVMdTgyamZrejVaMHRBbVQ4eHpYWjBNVnc?oc=5\n\nTexas News Roundup"
-    },
-    {
       "id": "e952697ce388b891828a",
       "title": "Fort Worth police warn of porch pirates during holiday shopping season",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNDJCeThzSUJqMHRjUm9WSURRM3ozcFlhX18tM2QwTjBNMkg1dmlLdmY3N2wxN1RmaVJINXY3ellmQ3paQjc2RFBIVGo4VTZ6NVZUcGdRYlJRQ2p1Tlg0YVU3ZnR3ZmtITk5GNTRxcXlTSXBFRTVPQ2xBcWdmOHVpUEFOcE9oZmt3STk4VnlaTHdacTBUWERTbFRNV2dHczNOR2Y4ckNobndmNjg?oc=5",
@@ -349,18 +721,6 @@
       "thumbnail": "",
       "official": false,
       "caption": "🚨 POLICE — DFW\n\nFort Worth police warn of porch pirates during holiday shopping season\n\nSource: CBS News\nRead more: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNDJCeThzSUJqMHRjUm9WSURRM3ozcFlhX18tM2QwTjBNMkg1dmlLdmY3N2wxN1RmaVJINXY3ellmQ3paQjc2RFBIVGo4VTZ6NVZUcGdRYlJRQ2p1Tlg0YVU3ZnR3ZmtITk5GNTRxcXlTSXBFRTVPQ2xBcWdmOHVpUEFOcE9oZmt3STk4VnlaTHdacTBUWERTbFRNV2dHczNOR2Y4ckNobndmNjg?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "56be08ac23b29eb76d9d",
-      "title": "North Texas women’s basketball win streak ends in 89-79 loss to No. 25 Baylor",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxON3BYTmtnNjZQSHFOVnI4VVFZd0lWWENfaHhPNGZLNGZJYTVPdWJYLW9xWDRTUVBheVZsa1lWaWlPTlpOdGxBVVNGdkhtcV9MMWtaWXhIRjdzUlNRTFhMOVF6TXVBMGFDME5jYmVDVjh6WjUxeDJZaWFxbVV1U2pTY2FYUF9JM0FmVWVmY0dkVEdCbm9zcEt1Z3l1SmloRGdxdC0zVUo1NWVlbU5RZlRXUWhMZ0ZfcW9FU3Q3aHN0MGxKSWNZU2tqVGZDVkpQSHhNZ2NObTU2ZjRWb1cxN1NieGFUdjM?oc=5",
-      "source": "North Texas Daily",
-      "summary": "North Texas women’s basketball win streak ends in 89-79 loss to No. 25 Baylor North Texas Daily",
-      "published_at": "2026-12-05T00:12:00+00:00",
-      "category": "Breaking",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nNorth Texas women’s basketball win streak ends in 89-79 loss to No. 25 Baylor\n\nSource: North Texas Daily\nRead more: https://news.google.com/rss/articles/CBMi5AFBVV95cUxON3BYTmtnNjZQSHFOVnI4VVFZd0lWWENfaHhPNGZLNGZJYTVPdWJYLW9xWDRTUVBheVZsa1lWaWlPTlpOdGxBVVNGdkhtcV9MMWtaWXhIRjdzUlNRTFhMOVF6TXVBMGFDME5jYmVDVjh6WjUxeDJZaWFxbVV1U2pTY2FYUF9JM0FmVWVmY0dkVEdCbm9zcEt1Z3l1SmloRGdxdC0zVUo1NWVlbU5RZlRXUWhMZ0ZfcW9FU3Q3aHN0MGxKSWNZU2tqVGZDVkpQSHhNZ2NObTU2ZjRWb1cxN1NieGFUdjM?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "0dd71fd5e4cfd60b01cc",
@@ -380,7 +740,7 @@
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPMVMxSlNXdGlLZEpVMGZhSllqaEV3SHN2UV9qLWxaU2pxYWVWbDFWVGUtYVVtbklORDVVSjJCV1ZTMWVDRTdrQ3JIZ0NlZmNLSjRRRXlEVlFFS193YXZCd2tramd5WmNzOXd3OEtDUi05X0gwaXV4MjFBQWpPN2p5Z0d2SXVXRHRpRFVyTEs1SXliVnhmX3dzUVRkMTJVUEZHSTNUVmlPdjJaemVPejRnVFkxQmlFWjFhUng5aHdPY2RUX2JsUVJTVGNkeC1lUnMwWmI5cDhYbGE0bERwdG1qTFpUQ1BsWFh2VUQzWEc3Qmx4eVdZdDdyZG5TNDVSM21sYl9oUWgxdy14RWJaZkE?oc=5",
       "source": "WFAA",
       "summary": "Now that the Mavericks have a new deal with the City of Dallas, what about the Stars? WFAA",
-      "published_at": "2026-12-04T23:58:17+00:00",
+      "published_at": "2026-12-04T23:59:08+00:00",
       "category": "Sports",
       "thumbnail": "",
       "official": false,
@@ -411,28 +771,16 @@
       "caption": "🚧 TRAFFIC — DFW\n\nLela Morrison Obituary (2026) - Dallas, TX - Aria Cremation Service and Funeral Home - Northwest Highway\n\nSource: Legacy obituary\nRead more: https://news.google.com/rss/articles/CBMiggFBVV95cUxPVjY2bkdMajlIeExQVUE4b1djaXlpTm0xRTFCdWJ3UmIxWmh4NnlqZ2FrWWFQNnFGd0YxTjgyRXBGSTZnNWNZSVBLdXQ4RWNsSWZwUnM4aU4wZlllODY5SnBHZ0w5YVJ2LWxlTXAzbWNERl92UEF4cnZjM3ktZFl5YmNn?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "fa22fd970cecfc84e151",
-      "title": "Manhunt continues for Granbury man who burned deputy",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MRi1BN2hpMHh3aXpBM2pSdDBweURlS08tazdmOU1xYlp3SjdlR2xURlFUTTJqeXNmalllaHNFcVhjdjJNeGpsZHFKOEtGdENoLWtJTkxFZko3VmNYR2c5LdIBZkFVX3lxTE5MQzNzOWpEOVJQUlJKWnJEcVFUQm9VQXEwRFNBUi0zMWR0djlWN3F6RU1lRVRoU2xFZEtRTUdMMVJDODB0eV8tdXZXUkVQYkFTcFRHR0JXb2YyNTItbG9rVVpWZjlsZw?oc=5",
-      "source": "FOX 4 News Dallas-Fort Worth",
-      "summary": "Manhunt continues for Granbury man who burned deputy FOX 4 News Dallas-Fort Worth",
-      "published_at": "2026-12-04T23:38:51+00:00",
-      "category": "Breaking",
+      "id": "05e6cf77a9bc96e0e27f",
+      "title": "Spagnola: No other choice but to run the table",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2JMOGJCZmUzTHpycmhraVNsaExxTEZ5Z2QzZXIxMUdOc01EVGl1d1hZSzBNVm4tYV85VkFNSmRRSmNZX3l4ZFZER0h0NEFnb2JJMEU2bUYyWG03b1BDNnQxS3RtQU8tWV94bnZQSnRQVVNjbFZGRE85QVQtR0p1cEhNRHNnck0?oc=5",
+      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "summary": "Spagnola: No other choice but to run the table Dallas Cowboys | Official Site of the Dallas Cowboys",
+      "published_at": "2026-12-04T23:38:47+00:00",
+      "category": "Sports",
       "thumbnail": "",
       "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nManhunt continues for Granbury man who burned deputy\n\nSource: FOX 4 News Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MRi1BN2hpMHh3aXpBM2pSdDBweURlS08tazdmOU1xYlp3SjdlR2xURlFUTTJqeXNmalllaHNFcVhjdjJNeGpsZHFKOEtGdENoLWtJTkxFZko3VmNYR2c5LdIBZkFVX3lxTE5MQzNzOWpEOVJQUlJKWnJEcVFUQm9VQXEwRFNBUi0zMWR0djlWN3F6RU1lRVRoU2xFZEtRTUdMMVJDODB0eV8tdXZXUkVQYkFTcFRHR0JXb2YyNTItbG9rVVpWZjlsZw?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "484c255d151dbf8869f9",
-      "title": "North Texas faces threat of severe thunderstorms, heavy rain Saturday",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaEtPcUh3bUt3dG44eEVJcmo4NU5EQW9VU2szbkF5ZGk3UFVRVVlCaERxYnIwMmtoTG5RcTNkc3JyWXg2WE55VkY2aU5najJWVHVCZk45UnMwbW9KZ1BKWEdibVlZLW9DcXhHN016UkMzTGJJczI3bTBETjJJczRycVpRNURLQ0NKUk5EZzBpUFJQeTVDbWdmODd1SG9NRjY3eS1rdXJqRUQ?oc=5",
-      "source": "CBS News",
-      "summary": "North Texas faces threat of severe thunderstorms, heavy rain Saturday CBS News",
-      "published_at": "2026-12-04T23:37:00+00:00",
-      "category": "Weather",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🌪️ WEATHER — DFW\n\nNorth Texas faces threat of severe thunderstorms, heavy rain Saturday\n\nSource: CBS News\nRead more: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaEtPcUh3bUt3dG44eEVJcmo4NU5EQW9VU2szbkF5ZGk3UFVRVVlCaERxYnIwMmtoTG5RcTNkc3JyWXg2WE55VkY2aU5najJWVHVCZk45UnMwbW9KZ1BKWEdibVlZLW9DcXhHN016UkMzTGJJczI3bTBETjJJczRycVpRNURLQ0NKUk5EZzBpUFJQeTVDbWdmODd1SG9NRjY3eS1rdXJqRUQ?oc=5\n\nTexas News Roundup"
+      "caption": "🏟️ SPORTS — DFW\n\nSpagnola: No other choice but to run the table\n\nSource: Dallas Cowboys | Official Site of the Dallas Cowboys\nRead more: https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2JMOGJCZmUzTHpycmhraVNsaExxTEZ5Z2QzZXIxMUdOc01EVGl1d1hZSzBNVm4tYV85VkFNSmRRSmNZX3l4ZFZER0h0NEFnb2JJMEU2bUYyWG03b1BDNnQxS3RtQU8tWV94bnZQSnRQVVNjbFZGRE85QVQtR0p1cEhNRHNnck0?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "1bc35ca9ae880a0ebd7b",
@@ -447,76 +795,16 @@
       "caption": "🏟️ SPORTS — DFW\n\nFormer Dallas mayors praise proposed $3.2 billion Mavericks deal\n\nSource: CBS News\nRead more: https://news.google.com/rss/articles/CBMiogFBVV95cUxOUzhNQlFrWjdXcEh4bGo4bEI0MUkzalBjcFhlc0FsX3Z0M010QVItM0JjdThqRFc1cTh1V2x0SUpiRW1FT1M0SFQ5MDBPb19XemlZc1R4eHNYZVlVeTJKMVVya1dnRFliUklfUzcteGE4NE9XWk55RlBOX0pmMWxDcGlZNXRGY2ZoMUZaeDJpY3N3eERhVlkzNV9GSEJDUGxRUnc?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "be4aecb651e852063547",
-      "title": "FSU Football Targeting Dallas Cowboys Assistant For Key Defensive Staff Role",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOalJndmxmLWdQcERzU0dTeFppYTlaVHVkM0FxTFVNWWRlWHhsa18tdXpaNXpNcVVuV3cybnFXc2twSVVPN2taQlRweUlGRnk2YnNnMGtyTDRxTFVvcEZaWlVUc0JNTk1VR3dtVzA0enF4ZXp3MkctYzhqakRpTGpDYklUYS1Mb01scWFlWGdNYU9BQm15bkxNcXZZdUlFNjZGNjd6Z1dzMnF3TGlQMC1GNFN1U1hmcjVsM0E1SFdxTzdPVHFqVm1lMkoydkdqdXYxbERvR2c0MktfQ1RodjhpNWVwYWpkOG5jM0FEN3QtaEZmWGk3LXNF?oc=5",
-      "source": "Sports Illustrated",
-      "summary": "FSU Football Targeting Dallas Cowboys Assistant For Key Defensive Staff Role Sports Illustrated",
-      "published_at": "2026-12-04T23:31:01+00:00",
-      "category": "Sports",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🏟️ SPORTS — DFW\n\nFSU Football Targeting Dallas Cowboys Assistant For Key Defensive Staff Role\n\nSource: Sports Illustrated\nRead more: https://news.google.com/rss/articles/CBMi9wFBVV95cUxOalJndmxmLWdQcERzU0dTeFppYTlaVHVkM0FxTFVNWWRlWHhsa18tdXpaNXpNcVVuV3cybnFXc2twSVVPN2taQlRweUlGRnk2YnNnMGtyTDRxTFVvcEZaWlVUc0JNTk1VR3dtVzA0enF4ZXp3MkctYzhqakRpTGpDYklUYS1Mb01scWFlWGdNYU9BQm15bkxNcXZZdUlFNjZGNjd6Z1dzMnF3TGlQMC1GNFN1U1hmcjVsM0E1SFdxTzdPVHFqVm1lMkoydkdqdXYxbERvR2c0MktfQ1RodjhpNWVwYWpkOG5jM0FEN3QtaEZmWGk3LXNF?oc=5\n\nTexas News Roundup"
-    },
-    {
       "id": "71dfc78aa5fafd7f3304",
       "title": "$41 million Community Park at Fair Park breaks ground in South Dallas",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjB0elNTeVJoRjk0ZlNkc2pwLW1RXzJ0eV8tYTV6UGVNeVpWODdnY0NUWVcwX2VZeW5WbXZCV0ZISWdLaTZ4NXZ1c2tlUXcyTkpzWWh0WGR5MUw4a3VkUnQ4NXRVVWdQWFlvb3ljakdHSjNIUm4wSE1DRi14bTY2cWY1dGZ6UE1yRjJnYW1QbVZFMFNMWlJZbnF0eVVWZXRUV3pTV0UzN2VQa3E4bDFESGJLZXF0Xzh20gHAAUFVX3lxTFBDLXo2amdRLUl5U1FGQWdBREdvZ25Wb0UyTkk2aVNoN01NT01pT3NqVW1RMVR0RkRzekxNUjhPUndYWEtaNkgzbU9RYUdWZ3EtaG1qbUM3QzkwcVRtWmduQjc3azhVVGhrQVRmRS1qN19OQjdKcnllYUN6em5fbHRGWndOVUhnQ1VfUFZXRWoxa3FWVnZRcUZlaEN5U2hOMVZsSTRnZ21WdUZYM3FvZ2czVEJEcEhNTi1LXzAtbE42MA?oc=5",
       "source": "NBC 5 Dallas-Fort Worth",
       "summary": "$41 million Community Park at Fair Park breaks ground in South Dallas NBC 5 Dallas-Fort Worth",
       "published_at": "2026-12-04T23:18:17+00:00",
-      "category": "Breaking",
+      "category": "Community",
       "thumbnail": "",
       "official": false,
-      "caption": "🔴 BREAKING — DFW\n\n$41 million Community Park at Fair Park breaks ground in South Dallas\n\nSource: NBC 5 Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjB0elNTeVJoRjk0ZlNkc2pwLW1RXzJ0eV8tYTV6UGVNeVpWODdnY0NUWVcwX2VZeW5WbXZCV0ZISWdLaTZ4NXZ1c2tlUXcyTkpzWWh0WGR5MUw4a3VkUnQ4NXRVVWdQWFlvb3ljakdHSjNIUm4wSE1DRi14bTY2cWY1dGZ6UE1yRjJnYW1QbVZFMFNMWlJZbnF0eVVWZXRUV3pTV0UzN2VQa3E4bDFESGJLZXF0Xzh20gHAAUFVX3lxTFBDLXo2amdRLUl5U1FGQWdBREdvZ25Wb0UyTkk2aVNoN01NT01pT3NqVW1RMVR0RkRzekxNUjhPUndYWEtaNkgzbU9RYUdWZ3EtaG1qbUM3QzkwcVRtWmduQjc3azhVVGhrQVRmRS1qN19OQjdKcnllYUN6em5fbHRGWndOVUhnQ1VfUFZXRWoxa3FWVnZRcUZlaEN5U2hOMVZsSTRnZ21WdUZYM3FvZ2czVEJEcEhNTi1LXzAtbE42MA?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "3f2e9f8cad2497a5e4a3",
-      "title": "Ready for play: Fort Worth restaurant featuring board games gives Arlington a turn",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR01hbnpqOXlrOGNnX1h4dUdPUnJEelRkWHFkSHNVaXhGQ1ZfeDFvY3A5LWRXWnJCRGFONEtSeUp5bjBzOXhZUWVSMF9OdUxGOXhSeVUxelJPS3JRZFRiWDFmZ3JqUk1vUUQ2dnZ3RW5sZ0ppX2M0OG5wTFRxejdncURjSVk0bncxV0Qzd0s3YkFSM282WTM0Rkljc2xWcEQtamZUTlRESFhHYWpWeVBPN1NZWTYwX05YaFlTWE9n?oc=5",
-      "source": "Fort Worth Report",
-      "summary": "Ready for play: Fort Worth restaurant featuring board games gives Arlington a turn Fort Worth Report",
-      "published_at": "2026-12-04T23:17:46+00:00",
-      "category": "Breaking",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nReady for play: Fort Worth restaurant featuring board games gives Arlington a turn\n\nSource: Fort Worth Report\nRead more: https://news.google.com/rss/articles/CBMivgFBVV95cUxOR01hbnpqOXlrOGNnX1h4dUdPUnJEelRkWHFkSHNVaXhGQ1ZfeDFvY3A5LWRXWnJCRGFONEtSeUp5bjBzOXhZUWVSMF9OdUxGOXhSeVUxelJPS3JRZFRiWDFmZ3JqUk1vUUQ2dnZ3RW5sZ0ppX2M0OG5wTFRxejdncURjSVk0bncxV0Qzd0s3YkFSM282WTM0Rkljc2xWcEQtamZUTlRESFhHYWpWeVBPN1NZWTYwX05YaFlTWE9n?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "cc315b6f766afb9294a4",
-      "title": "Convicted sex trafficker faces life in prison in North Texas teen's death",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb3BndExncnEycTVFd1M5VzhscENBZXlyS1o2eFpyUEJhRjhOWFBDc3hpbGRuU293WDVzLWpLR3RiaXd4cXZQclVFSDFYRFZROHYzSXlmWE9SemdQMHVSNHdMU0ZsRndlbEl1V3IyRl9taFJ0X0lOSk15U0V5eVhiUVJZZHR2NDAtSjFTWWhJNlBjZHpza3ZraXZXMkVjRXBqaWg0R0ZRaWtfWlZDVUR2bUZtUUltSUZmZHJHVmF30gHGAUFVX3lxTE5sWDdtN0NZQXd5Z09ITkZTSGtmQ01MRl83d1I4NWYyTHdGZWVSQVVJQml5SXhSMDJZS3NpS1VDc2JEUGQxSTBmano3T1kyMlliWkhsek1kQUpwRlU2emdmTllDY0ZPeDM0WUdBT0JuMGU5cGFtUVFJTlNyTUZNT1NmQ2V6SU1ldEk1cHhPZFo3UFBDeDRxcTFQclNLTWlNb0ZSWkVsQTlMbHhyNGRZVVhET1A5Z0RVa1htSXdMNURmNHNjU1ZPQQ?oc=5",
-      "source": "NBC 5 Dallas-Fort Worth",
-      "summary": "Convicted sex trafficker faces life in prison in North Texas teen's death NBC 5 Dallas-Fort Worth",
-      "published_at": "2026-12-04T23:12:52+00:00",
-      "category": "Traffic",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🚧 TRAFFIC — DFW\n\nConvicted sex trafficker faces life in prison in North Texas teen's death\n\nSource: NBC 5 Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMivgFBVV95cUxOb3BndExncnEycTVFd1M5VzhscENBZXlyS1o2eFpyUEJhRjhOWFBDc3hpbGRuU293WDVzLWpLR3RiaXd4cXZQclVFSDFYRFZROHYzSXlmWE9SemdQMHVSNHdMU0ZsRndlbEl1V3IyRl9taFJ0X0lOSk15U0V5eVhiUVJZZHR2NDAtSjFTWWhJNlBjZHpza3ZraXZXMkVjRXBqaWg0R0ZRaWtfWlZDVUR2bUZtUUltSUZmZHJHVmF30gHGAUFVX3lxTE5sWDdtN0NZQXd5Z09ITkZTSGtmQ01MRl83d1I4NWYyTHdGZWVSQVVJQml5SXhSMDJZS3NpS1VDc2JEUGQxSTBmano3T1kyMlliWkhsek1kQUpwRlU2emdmTllDY0ZPeDM0WUdBT0JuMGU5cGFtUVFJTlNyTUZNT1NmQ2V6SU1ldEk1cHhPZFo3UFBDeDRxcTFQclNLTWlNb0ZSWkVsQTlMbHhyNGRZVVhET1A5Z0RVa1htSXdMNURmNHNjU1ZPQQ?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "eb4c699283d2b638a522",
-      "title": "‘Free the Dallas Cowboys,’ ‘Too Old to Be Lying Still’ – Fans React As Jerry Jones Claims He’s ‘More Disappointed Than Anybody’ Over 30-Year Super Bowl Drought",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYk9GRWdfaUJPcEJ4WmlFTk50dHU1eUtnYzdTUGF3SmpRZzM3WlBBWFN6SDdZNm56Q2dVbGM3X2RTdW5fdEVyT3RFRmdwd0hzSlVYQm9EZV9PRTZOU2hINTVxc2dEbkR1czBwbEZ2N3V3Ung0X2hUNWVhM3ZyZDZ0NnR4VnlWWlE?oc=5",
-      "source": "Yahoo Sports",
-      "summary": "‘Free the Dallas Cowboys,’ ‘Too Old to Be Lying Still’ – Fans React As Jerry Jones Claims He’s ‘More Disappointed Than Anybody’ Over 30-Year Super Bowl Drought Yahoo Sports",
-      "published_at": "2026-12-04T23:10:11+00:00",
-      "category": "Sports",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🏟️ SPORTS — DFW\n\n‘Free the Dallas Cowboys,’ ‘Too Old to Be Lying Still’ – Fans React As Jerry Jones Claims He’s ‘More Disappointed Than Anybody’ Over 30-Year Super Bowl Drought\n\nSource: Yahoo Sports\nRead more: https://news.google.com/rss/articles/CBMihwFBVV95cUxPYk9GRWdfaUJPcEJ4WmlFTk50dHU1eUtnYzdTUGF3SmpRZzM3WlBBWFN6SDdZNm56Q2dVbGM3X2RTdW5fdEVyT3RFRmdwd0hzSlVYQm9EZV9PRTZOU2hINTVxc2dEbkR1czBwbEZ2N3V3Ung0X2hUNWVhM3ZyZDZ0NnR4VnlWWlE?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "93fefb70f6c5f0922740",
-      "title": "Plano, Dallas Stars agreement on Willow Bend arena expires",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTms1RnBreW91UlZFQ01Sa1AtRmwzME13OWFDZzh4dkJNak5MUlNvVURUWkRuWDJmUk91aXQ4TTBJY1RfMWY5Z3o3V3RuU2ctdElDa0FQeUhUTFpPUzJEc21oUHZwWEZaTUtmYVFBNEhZdVJSVWZtb0tLMk52ZTBmRWQ5b0puZnp6TU43VFVIaFN2QWFlVTRUazhVcTY4Z3ZLQ25wa3BYQQ?oc=5",
-      "source": "Community Impact Newspaper",
-      "summary": "Plano, Dallas Stars agreement on Willow Bend arena expires Community Impact Newspaper",
-      "published_at": "2026-12-04T23:08:06+00:00",
-      "category": "Sports",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🏟️ SPORTS — DFW\n\nPlano, Dallas Stars agreement on Willow Bend arena expires\n\nSource: Community Impact Newspaper\nRead more: https://news.google.com/rss/articles/CBMipwFBVV95cUxOTms1RnBreW91UlZFQ01Sa1AtRmwzME13OWFDZzh4dkJNak5MUlNvVURUWkRuWDJmUk91aXQ4TTBJY1RfMWY5Z3o3V3RuU2ctdElDa0FQeUhUTFpPUzJEc21oUHZwWEZaTUtmYVFBNEhZdVJSVWZtb0tLMk52ZTBmRWQ5b0puZnp6TU43VFVIaFN2QWFlVTRUazhVcTY4Z3ZLQ25wa3BYQQ?oc=5\n\nTexas News Roundup"
+      "caption": "📍 COMMUNITY — DFW\n\n$41 million Community Park at Fair Park breaks ground in South Dallas\n\nSource: NBC 5 Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjB0elNTeVJoRjk0ZlNkc2pwLW1RXzJ0eV8tYTV6UGVNeVpWODdnY0NUWVcwX2VZeW5WbXZCV0ZISWdLaTZ4NXZ1c2tlUXcyTkpzWWh0WGR5MUw4a3VkUnQ4NXRVVWdQWFlvb3ljakdHSjNIUm4wSE1DRi14bTY2cWY1dGZ6UE1yRjJnYW1QbVZFMFNMWlJZbnF0eVVWZXRUV3pTV0UzN2VQa3E4bDFESGJLZXF0Xzh20gHAAUFVX3lxTFBDLXo2amdRLUl5U1FGQWdBREdvZ25Wb0UyTkk2aVNoN01NT01pT3NqVW1RMVR0RkRzekxNUjhPUndYWEtaNkgzbU9RYUdWZ3EtaG1qbUM3QzkwcVRtWmduQjc3azhVVGhrQVRmRS1qN19OQjdKcnllYUN6em5fbHRGWndOVUhnQ1VfUFZXRWoxa3FWVnZRcUZlaEN5U2hOMVZsSTRnZ21WdUZYM3FvZ2czVEJEcEhNTi1LXzAtbE42MA?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "365c7a27043da18f6eab",
@@ -561,10 +849,22 @@
       "source": "NBC 5 Dallas-Fort Worth",
       "summary": "Fair Park's $41 million community park breaks ground, marks new chapter for South Dallas NBC 5 Dallas-Fort Worth",
       "published_at": "2026-12-04T23:04:50+00:00",
-      "category": "Breaking",
+      "category": "Community",
       "thumbnail": "",
       "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nFair Park's $41 million community park breaks ground, marks new chapter for South Dallas\n\nSource: NBC 5 Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMimgFBVV95cUxNZXZMV040OGtXaGRJSGtqeDEzUU1uMnJlX0pzbTRZQ09Ob1BiWFFPQVIxMzAyb3FYWFRyRmMxOWg5YUlweml4c0FxVkJTN01xT1VLbUZvMm1obWdtMVZ1SXhTZmtOUVM5QkNIeVg0NmpOUGRZbFFnRkp1WFpPb29TcmZtR2F3M0cwR2w3TE8tVkkzdmtyVDRWbW5n0gGiAUFVX3lxTE1nUDkwMmdOX2dJTFNnU3RQclg3eXNqTVRaM1VWdlI4dktTM1dRYlRLWVdNTjhhVjhReWRkd3BPZUYyZGhBV3JMSUt5VmlxbE5ndGxvcmIzUk4xWjFIci1FTmxzOXFvUXRYWjRhS1B4aFJYNDRhd21fdFQyTHNuY1BKQ05PdXg0MnpDZjZ5VnROVldrTG5URWp4VFMzcjVTdThXUQ?oc=5\n\nTexas News Roundup"
+      "caption": "📍 COMMUNITY — DFW\n\nFair Park's $41 million community park breaks ground, marks new chapter for South Dallas\n\nSource: NBC 5 Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMimgFBVV95cUxNZXZMV040OGtXaGRJSGtqeDEzUU1uMnJlX0pzbTRZQ09Ob1BiWFFPQVIxMzAyb3FYWFRyRmMxOWg5YUlweml4c0FxVkJTN01xT1VLbUZvMm1obWdtMVZ1SXhTZmtOUVM5QkNIeVg0NmpOUGRZbFFnRkp1WFpPb29TcmZtR2F3M0cwR2w3TE8tVkkzdmtyVDRWbW5n0gGiAUFVX3lxTE1nUDkwMmdOX2dJTFNnU3RQclg3eXNqTVRaM1VWdlI4dktTM1dRYlRLWVdNTjhhVjhReWRkd3BPZUYyZGhBV3JMSUt5VmlxbE5ndGxvcmIzUk4xWjFIci1FTmxzOXFvUXRYWjRhS1B4aFJYNDRhd21fdFQyTHNuY1BKQ05PdXg0MnpDZjZ5VnROVldrTG5URWp4VFMzcjVTdThXUQ?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "2c5daad0a0a835087c58",
+      "title": "Fort Worth lights state's largest tree",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmtlbTIzX0xpcmcwa1RlQ2VZWUp4S3phaTYzQTd4THJPZ0I3YW91X25LbWdNYTZCNVRkZXVnZkk3NzJYTi1ld28ySlppLWJjSUh4QjdYUnd3RWUteHNnZVgyOVBicmdFakhrdnl0SW1QWDhiWkRoYUtzM0k3aEUzMEJaRmZCMzlIMnRSNTV2dFc?oc=5",
+      "source": "Axios",
+      "summary": "Fort Worth lights state's largest tree Axios",
+      "published_at": "2026-12-04T23:03:28+00:00",
+      "category": "Community",
+      "thumbnail": "",
+      "official": false,
+      "caption": "📍 COMMUNITY — DFW\n\nFort Worth lights state's largest tree\n\nSource: Axios\nRead more: https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmtlbTIzX0xpcmcwa1RlQ2VZWUp4S3phaTYzQTd4THJPZ0I3YW91X25LbWdNYTZCNVRkZXVnZkk3NzJYTi1ld28ySlppLWJjSUh4QjdYUnd3RWUteHNnZVgyOVBicmdFakhrdnl0SW1QWDhiWkRoYUtzM0k3aEUzMEJaRmZCMzlIMnRSNTV2dFc?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "c7866346a0c6b6b7126c",
@@ -627,28 +927,16 @@
       "caption": "🚨 POLICE — DFW\n\nDallas man freed over 30 years after crime new DNA evidence says he did not commit\n\nSource: FOX 4 News Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2s2TVh3b2NkWnJxZjVtUTBDSUZZalgwSHNfVm9EODZTZDUySmlSQnBOR0dScGdVWlFvTGEzWmU4UGR6ZHp1UUVhdV85azQ2Unhybk9hak1lSGs2LVYwZENlZmt6dUVUd2tPZkx3VXdpanVwT1hvUHg4bzRtQjdNcUl0WU16OG5abldkNDNQU09FSkJxcDYtb2otTHI1LWlDUHhxenBlVE4ydTg?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "e727061fc5b59e542f4e",
-      "title": "Former Theatre Arlington director Penny Patrick dies at 77",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTWVvenlxdHdGa3lyTnFHbjBOY3psN2JYU1Fib0FfclBEY0JlSmE5QTd5TjBHa2hpODRKUzdRNzdsV19MUFRtN1BYMnVvVUdCUXMybk95VXN3OEFvRF9yRXRXMU9NMGJJTDVMeXBLWm1DU3RVRkVyVV9HOF9DbUxmZzhCRHphdWdiVXg0Z2VYVDAzY0RsUURCMkhDNXUySTQ?oc=5",
-      "source": "Fort Worth Report",
-      "summary": "Former Theatre Arlington director Penny Patrick dies at 77 Fort Worth Report",
-      "published_at": "2026-12-04T22:07:12+00:00",
-      "category": "Weather",
+      "id": "921db2ff007fccb975dc",
+      "title": "Dallas Animal Services invites residents to bring a shelter dog home for the holidays",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNanVfbjVWczVZM2FRSkxKQ0lQSzBtSzNOck55SVlMQ18tQnNXNGc1QU1VVWRrQ3Biczl3MVRsblplTlM4TUNuWG1rUkpkMFR1YnVINHV0RnpsSDZVenNZZFNmY3NfOFUyU2dQdG1sYTFWM3pjU1FVa1czOXl0LXRRZlZnSUpMVnQ2N3dBc19FY21yUUtWWWVBTEkwYnZ3ZlhiVHB4RVJmam1ydXhRRFY2Q3NUQlB4ZDQ?oc=5",
+      "source": "Dallas City News",
+      "summary": "Dallas Animal Services invites residents to bring a shelter dog home for the holidays Dallas City News",
+      "published_at": "2026-12-04T22:21:32+00:00",
+      "category": "Breaking",
       "thumbnail": "",
       "official": false,
-      "caption": "🌪️ WEATHER — DFW\n\nFormer Theatre Arlington director Penny Patrick dies at 77\n\nSource: Fort Worth Report\nRead more: https://news.google.com/rss/articles/CBMinwFBVV95cUxOTWVvenlxdHdGa3lyTnFHbjBOY3psN2JYU1Fib0FfclBEY0JlSmE5QTd5TjBHa2hpODRKUzdRNzdsV19MUFRtN1BYMnVvVUdCUXMybk95VXN3OEFvRF9yRXRXMU9NMGJJTDVMeXBLWm1DU3RVRkVyVV9HOF9DbUxmZzhCRHphdWdiVXg0Z2VYVDAzY0RsUURCMkhDNXUySTQ?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "2e74cf3ef2bf51dce66c",
-      "title": "Mavericks’ 3-Point Skid Ties NBA’s Longest This Season",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMlJ2Q3ZxS0VYb2RsWnZMc3ltdTI5TVRjeWJLcWlmaHVJeFE0YzRsOVFnYWRGejRPUFFVdloxbUxTSHVyc0UzMHpUSUVEa2t5YnJ2dXZxM2xINUxiTFNfclZjMDVtUDNQOWNRcHZsNU5sQkREbGlhbWxBXzJMQVkwSGtrWS15YTdldnVkY0JRbmlDNGM?oc=5",
-      "source": "Dallas Hoops Journal",
-      "summary": "Mavericks’ 3-Point Skid Ties NBA’s Longest This Season Dallas Hoops Journal",
-      "published_at": "2026-12-04T22:03:14+00:00",
-      "category": "Sports",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🏟️ SPORTS — DFW\n\nMavericks’ 3-Point Skid Ties NBA’s Longest This Season\n\nSource: Dallas Hoops Journal\nRead more: https://news.google.com/rss/articles/CBMikwFBVV95cUxNMlJ2Q3ZxS0VYb2RsWnZMc3ltdTI5TVRjeWJLcWlmaHVJeFE0YzRsOVFnYWRGejRPUFFVdloxbUxTSHVyc0UzMHpUSUVEa2t5YnJ2dXZxM2xINUxiTFNfclZjMDVtUDNQOWNRcHZsNU5sQkREbGlhbWxBXzJMQVkwSGtrWS15YTdldnVkY0JRbmlDNGM?oc=5\n\nTexas News Roundup"
+      "caption": "🔴 BREAKING — DFW\n\nDallas Animal Services invites residents to bring a shelter dog home for the holidays\n\nSource: Dallas City News\nRead more: https://news.google.com/rss/articles/CBMitwFBVV95cUxNanVfbjVWczVZM2FRSkxKQ0lQSzBtSzNOck55SVlMQ18tQnNXNGc1QU1VVWRrQ3Biczl3MVRsblplTlM4TUNuWG1rUkpkMFR1YnVINHV0RnpsSDZVenNZZFNmY3NfOFUyU2dQdG1sYTFWM3pjU1FVa1czOXl0LXRRZlZnSUpMVnQ2N3dBc19FY21yUUtWWWVBTEkwYnZ3ZlhiVHB4RVJmam1ydXhRRFY2Q3NUQlB4ZDQ?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "1f1fd55d316f179b5bed",
@@ -681,10 +969,10 @@
       "source": "NBC 5 Dallas-Fort Worth",
       "summary": "Judge finds Dallas County man actually innocent after new DNA testing NBC 5 Dallas-Fort Worth",
       "published_at": "2026-12-04T21:54:34+00:00",
-      "category": "Community",
+      "category": "Breaking",
       "thumbnail": "",
       "official": false,
-      "caption": "📍 COMMUNITY — DFW\n\nJudge finds Dallas County man actually innocent after new DNA testing\n\nSource: NBC 5 Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMisgFBVV95cUxNVFdERkltTXJRX001dVZ6UlRxbDF6dFJPNXp4REFvMG1IU1cxcW1nWjJ2NjdDODdZMFp2Z2RhVXgtM3dhcXRZUXpIS19ta1FVdnFBd0NFdjNwa2pFNXBhTER2VlJ1aG5zOUNuemhqTVI1YnY5NzZzZF9nZlhJMk9fNUN0OXh6Z1Z1WVlIRG5YUFp2T2pCOUhTTVAzOFlpMUdrRy1jNDgtdGdDX193SFBaLTN30gG6AUFVX3lxTFB4dGpITElFQ3IwQzZfU3JiWFFrSm1peG0yQmV6WTRXNGlEWDNKZ0IwbVdQVmlNc2xNbXlDQTd2R0I4ZjdfenJIaFFaX1NFQkRNZFhfSE9HS2M1MURaQkY2YlRXSi1iNkRwZGZDRkU3dm5aR0JUQ0h6ek1kLTVVbFVuWjdxdEZGY2pZeHNPLWdVUEdNNFJ1NHZWVDBtX3JTLVc5enRaR2FfYkNaRTEtVXRJNHY3U3RVMllzdw?oc=5\n\nTexas News Roundup"
+      "caption": "🔴 BREAKING — DFW\n\nJudge finds Dallas County man actually innocent after new DNA testing\n\nSource: NBC 5 Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMisgFBVV95cUxNVFdERkltTXJRX001dVZ6UlRxbDF6dFJPNXp4REFvMG1IU1cxcW1nWjJ2NjdDODdZMFp2Z2RhVXgtM3dhcXRZUXpIS19ta1FVdnFBd0NFdjNwa2pFNXBhTER2VlJ1aG5zOUNuemhqTVI1YnY5NzZzZF9nZlhJMk9fNUN0OXh6Z1Z1WVlIRG5YUFp2T2pCOUhTTVAzOFlpMUdrRy1jNDgtdGdDX193SFBaLTN30gG6AUFVX3lxTFB4dGpITElFQ3IwQzZfU3JiWFFrSm1peG0yQmV6WTRXNGlEWDNKZ0IwbVdQVmlNc2xNbXlDQTd2R0I4ZjdfenJIaFFaX1NFQkRNZFhfSE9HS2M1MURaQkY2YlRXSi1iNkRwZGZDRkU3dm5aR0JUQ0h6ek1kLTVVbFVuWjdxdEZGY2pZeHNPLWdVUEdNNFJ1NHZWVDBtX3JTLVc5enRaR2FfYkNaRTEtVXRJNHY3U3RVMllzdw?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "86240680e7c8085a8a90",
@@ -705,10 +993,10 @@
       "source": "WFAA",
       "summary": "Sunny South Dallas celebrates groundbreaking for $41M community park WFAA",
       "published_at": "2026-12-04T21:50:34+00:00",
-      "category": "Breaking",
+      "category": "Community",
       "thumbnail": "",
       "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nSunny South Dallas celebrates groundbreaking for $41M community park\n\nSource: WFAA\nRead more: https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUVQ2eDNFOGFDTlRoTVlEQTBIekRjN0hvQkhIQ2l5cjFkZXV3WE9MS0RyWjBEYzN4TFB4REZ4akpZYk5YWUxjT1Bka1Z5TjlvclZfZlo3RDRuOE9oejB5WGIxa044ZmhKSFZqMDFYU0xzaXVvdG5vMTlYVkM2dDhxX3cwa1NPUWVoWHQzTmpCR3RTY05GcXloZEM5ZlU2bTdBMjdOMldWaVYzajQxWkRjREs3dTJFdVJZSWF3QlB3UGQ2Qm9qeFJJZHhLS3c4d0UtRlh0YThuZVpoTWI3bC04U0o5MTYzeW8?oc=5\n\nTexas News Roundup"
+      "caption": "📍 COMMUNITY — DFW\n\nSunny South Dallas celebrates groundbreaking for $41M community park\n\nSource: WFAA\nRead more: https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUVQ2eDNFOGFDTlRoTVlEQTBIekRjN0hvQkhIQ2l5cjFkZXV3WE9MS0RyWjBEYzN4TFB4REZ4akpZYk5YWUxjT1Bka1Z5TjlvclZfZlo3RDRuOE9oejB5WGIxa044ZmhKSFZqMDFYU0xzaXVvdG5vMTlYVkM2dDhxX3cwa1NPUWVoWHQzTmpCR3RTY05GcXloZEM5ZlU2bTdBMjdOMldWaVYzajQxWkRjREs3dTJFdVJZSWF3QlB3UGQ2Qm9qeFJJZHhLS3c4d0UtRlh0YThuZVpoTWI3bC04U0o5MTYzeW8?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "3ac00e959a5a588b66ab",
@@ -717,22 +1005,22 @@
       "source": "Dallas News",
       "summary": "Need gas this weekend? Here are North Texas’ lowest listed prices Dallas News",
       "published_at": "2026-12-04T21:23:44+00:00",
-      "category": "Breaking",
+      "category": "Traffic",
       "thumbnail": "",
       "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nNeed gas this weekend? Here are North Texas’ lowest listed prices\n\nSource: Dallas News\nRead more: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFBHdjF5b1pGT3Vta3RnRXpHSTVQbldKNG16cGdtR2tMVDJTdGNGQlFYSlk4VUNJWjhQbmFiXzAta1JsZV83U2NPeEVrRDMtYXRPU1owRVpEdXhOUGJiOXUtTmNXcnNsVFpTdjROelAtODlrUkdOQUJmWGd5dkNpRHR5Y2pIUXNLbnhqMGxnOE1FMTVVWjBFeXhYd1R4eXk1UHdMT2lqMjZzZw?oc=5\n\nTexas News Roundup"
+      "caption": "🚧 TRAFFIC — DFW\n\nNeed gas this weekend? Here are North Texas’ lowest listed prices\n\nSource: Dallas News\nRead more: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFBHdjF5b1pGT3Vta3RnRXpHSTVQbldKNG16cGdtR2tMVDJTdGNGQlFYSlk4VUNJWjhQbmFiXzAta1JsZV83U2NPeEVrRDMtYXRPU1owRVpEdXhOUGJiOXUtTmNXcnNsVFpTdjROelAtODlrUkdOQUJmWGd5dkNpRHR5Y2pIUXNLbnhqMGxnOE1FMTVVWjBFeXhYd1R4eXk1UHdMT2lqMjZzZw?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "4fd95304c2565c08d9fd",
-      "title": "Leaders aim to spur development in Richardson’s West Spring Valley area",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmZjRGY1MUdwNTlGX1d2WXlVQVdMRVhFTkNZR3BaUXBxV1JOMVJIZTg1UE1SODNMVlVSMm5UaE5tVDBrZlNGZVhpbmFsaHlFMjcya3BrbVNoSnozQlF0NW1jbGxCOFlFa1UwaUF2bGtzS1drNkktMEJZR05nbU5JQzlIeXk2RWROQnM3YWtsQ2xHTHJ6UkJqWS1xNzNVcm9ZckVabGppR0tnZnRrOXVZbk00VGdmMlBERTkyNUMxNUc?oc=5",
-      "source": "Community Impact Newspaper",
-      "summary": "Leaders aim to spur development in Richardson’s West Spring Valley area Community Impact Newspaper",
-      "published_at": "2026-12-04T21:11:39+00:00",
+      "id": "2574c8627babbc890e13",
+      "title": "Texas Supreme Court leaves Tarrant County statehouse candidate eligibility to state secretary",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNm8tM3hCeURIeTBZcHdabFNJYTBIWUlNaDlXZnIyNHNCMU1aTFY4T3ZLTVp6M1phZDFDRzYtWU1nODF0bVdDaVBMSXBiV19hQkhyZjV5SnVhcW1PQVZNelVDU3hlMWI1MFlNZWNqSE9EU29OSkNHdXhQN2E3ZW1ULVZZRUlZOVhDcWVrVTY5VDZMRXhuQUdVWjJfMk5vRmctdlNJaTA4ZlpFRDQ?oc=5",
+      "source": "Dallas News",
+      "summary": "Texas Supreme Court leaves Tarrant County statehouse candidate eligibility to state secretary Dallas News",
+      "published_at": "2026-12-04T21:16:33+00:00",
       "category": "Community",
       "thumbnail": "",
       "official": false,
-      "caption": "📍 COMMUNITY — DFW\n\nLeaders aim to spur development in Richardson’s West Spring Valley area\n\nSource: Community Impact Newspaper\nRead more: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmZjRGY1MUdwNTlGX1d2WXlVQVdMRVhFTkNZR3BaUXBxV1JOMVJIZTg1UE1SODNMVlVSMm5UaE5tVDBrZlNGZVhpbmFsaHlFMjcya3BrbVNoSnozQlF0NW1jbGxCOFlFa1UwaUF2bGtzS1drNkktMEJZR05nbU5JQzlIeXk2RWROQnM3YWtsQ2xHTHJ6UkJqWS1xNzNVcm9ZckVabGppR0tnZnRrOXVZbk00VGdmMlBERTkyNUMxNUc?oc=5\n\nTexas News Roundup"
+      "caption": "📍 COMMUNITY — DFW\n\nTexas Supreme Court leaves Tarrant County statehouse candidate eligibility to state secretary\n\nSource: Dallas News\nRead more: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNm8tM3hCeURIeTBZcHdabFNJYTBIWUlNaDlXZnIyNHNCMU1aTFY4T3ZLTVp6M1phZDFDRzYtWU1nODF0bVdDaVBMSXBiV19hQkhyZjV5SnVhcW1PQVZNelVDU3hlMWI1MFlNZWNqSE9EU29OSkNHdXhQN2E3ZW1ULVZZRUlZOVhDcWVrVTY5VDZMRXhuQUdVWjJfMk5vRmctdlNJaTA4ZlpFRDQ?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "b1c4e41431540d0ee0ff",
@@ -757,18 +1045,6 @@
       "thumbnail": "",
       "official": false,
       "caption": "🏟️ SPORTS — DFW\n\nFor Tyler Booker, there's no such thing as just another game\n\nSource: Dallas Cowboys | Official Site of the Dallas Cowboys\nRead more: https://news.google.com/rss/articles/CBMimgFBVV95cUxPOHpTal9oYjNJMzEwM0ptWEhrS0lpUTV5ODIwVzMzTTZPd1hoSFB3d2U4UWZOZ3doS2tRT1NweEItdUZWWXhob3NtWE5GWmNxZTJaZGt3eWNVOFJXZEdCNDg5STBNVHBGdHFBbDZOSU04Nml3RzU5Tmp4YWRIN1ZlZnBUbEFTeGVXbzNIcUdPM2FZY0VZVE9QbXZB?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "6451219489bbd2a65de6",
-      "title": "Edward Gamez – Nov. 7, 1932 – Dec. 3, 2026",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yNUZ2a0FZN3pmQnFGaUY1SjE3M0p3UzFXUjBrYmlGSzM3bzFBbzhfMkdvMjV4eUVrN19mSjIzaHF5RVNZOGRhdE5yTWVpbEdoQ0g1dnV2WGNPYzBqLTZSSy1rNWxWaVhObXRiNnZUcGh0YUVYaHZfQUR6VGZJaUU?oc=5",
-      "source": "Fort Worth Report",
-      "summary": "Edward Gamez – Nov. 7, 1932 – Dec. 3, 2026 Fort Worth Report",
-      "published_at": "2026-12-04T20:56:39+00:00",
-      "category": "Breaking",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nEdward Gamez – Nov. 7, 1932 – Dec. 3, 2026\n\nSource: Fort Worth Report\nRead more: https://news.google.com/rss/articles/CBMif0FVX3lxTE4yNUZ2a0FZN3pmQnFGaUY1SjE3M0p3UzFXUjBrYmlGSzM3bzFBbzhfMkdvMjV4eUVrN19mSjIzaHF5RVNZOGRhdE5yTWVpbEdoQ0g1dnV2WGNPYzBqLTZSSy1rNWxWaVhObXRiNnZUcGh0YUVYaHZfQUR6VGZJaUU?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "aa675228026a42cd1a72",
@@ -843,18 +1119,6 @@
       "caption": "🏟️ SPORTS — DFW\n\nKaVontae Turpin ruled out vs. Seahawks, Cowboys options\n\nSource: Dallas Cowboys | Official Site of the Dallas Cowboys\nRead more: https://news.google.com/rss/articles/CBMikgFBVV95cUxPSkRJU29MSHZURVgwYzRtdGhFLVRFcFoxMjVqdVdDelNUQmVtbDJlajkzdTF6bU1DVWROZ1Y4dnZEZkV6ME9uTks2bk5pZ0xSNG5vS1ZXd0d3LVJIdkFPNWJiajR0dzhKN0hOazVyUlhUc29Mc0V0eXhMZU5vWmE4RjhQNlFzVnZRNUI2elp3U1I3Zw?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "80196dbf8daa4265b633",
-      "title": "$300 million Sunset Amphitheater sets date for McKinney debut",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdDBRak9JY0x0cERPYnlTYXdtaVVKTDRuMEtuY0llSnlqZDcwX2FzTGt5ZEhlUjZqZGFWM2s0UHJNTkRORXdvSkl6NUZBa0tja3F4OFF3ZGcxODg1RDMtNGZydDlObDUtV2k1MEx3V0VuRkdXWG9oc3JmNEdqS05sU2lSdFBfU2gyMjZZVmwwa0phSDJkYWlyT1FpbUxpZTZ2VVE5SlJzdXFZdw?oc=5",
-      "source": "The Business Journals",
-      "summary": "$300 million Sunset Amphitheater sets date for McKinney debut The Business Journals",
-      "published_at": "2026-12-04T19:53:00+00:00",
-      "category": "Weather",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🌪️ WEATHER — DFW\n\n$300 million Sunset Amphitheater sets date for McKinney debut\n\nSource: The Business Journals\nRead more: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdDBRak9JY0x0cERPYnlTYXdtaVVKTDRuMEtuY0llSnlqZDcwX2FzTGt5ZEhlUjZqZGFWM2s0UHJNTkRORXdvSkl6NUZBa0tja3F4OFF3ZGcxODg1RDMtNGZydDlObDUtV2k1MEx3V0VuRkdXWG9oc3JmNEdqS05sU2lSdFBfU2gyMjZZVmwwa0phSDJkYWlyT1FpbUxpZTZ2VVE5SlJzdXFZdw?oc=5\n\nTexas News Roundup"
-    },
-    {
       "id": "4f07db6184fe66d839f9",
       "title": "Zero to 100: When Dak faces No. 1 pass defense",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEgzdFRxOHM0VUdLRm5ld0wya05mek9DZ2tWb0ZQREg4dVlwX3BNMVBVWHMyR3Y1VEVMb3lvWG4zOXJFNnpXc2xDaElFczktX2RPZVkzWWttaktuMGpFODN6NEpmakZiUjZoWnhXTmsteV9xZHJUY196MERELVVDZEFNZ0Uydw?oc=5",
@@ -915,30 +1179,6 @@
       "caption": "🚨 POLICE — DFW\n\nPolice investigating possible murder-suicide that left 2 dead in Fort Worth home\n\nSource: WFAA\nRead more: https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeVYtc01hM0k0RTlDREpmclBxaG9LS29PT1JSYzBrMTRwQVRYSkowTnZHZDZsRDk4M1A5eWhiS0RLYkhCNjEtNkE0YXctQmVOemVERHNYbGs1YWVaRHR4Umx4cU02bG05d1ZSY3V1QjdzWUNDSW0tSHFUbnhzSVdJYjdzdUh4T2FKMWtXTEpKTjlSWU1VazJsX3ZrdDV1b1h5aDk5dnlKanlPcmN2U3JwWGowZWxjQlI2TWtkeWk2OWVaeTc3ampQZGoyTmFKRGdUYmlURWZaX3ZhQTlCUXdHMWNybzJBWlVLbVZpSUlfbFdxaG8?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "8b941e0bed1ff3691475",
-      "title": "Mattie Parker Rules Out Fourth Term As Fort Worth Mayor",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTGxfT3M1d1J1NlBjVGwxbDR5U1JxQXg0bDlzVEU2WnBsM3h3UFNQVXNBREhZcW8tTnNjNHdpdTVLWXZoYmV3MjVaeDJRTEhCckFtc0NPVkdoTzZsTmxFWDNqUDZpeGFKNFZaWm40eUlDZDlCbklERTMzNjlfRDlvTDJIMUE5X2Q3V1VVOXdEb0VXVlVl?oc=5",
-      "source": "Dallas Express",
-      "summary": "Mattie Parker Rules Out Fourth Term As Fort Worth Mayor Dallas Express",
-      "published_at": "2026-12-04T19:33:01+00:00",
-      "category": "Breaking",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🔴 BREAKING — DFW\n\nMattie Parker Rules Out Fourth Term As Fort Worth Mayor\n\nSource: Dallas Express\nRead more: https://news.google.com/rss/articles/CBMilAFBVV95cUxPTGxfT3M1d1J1NlBjVGwxbDR5U1JxQXg0bDlzVEU2WnBsM3h3UFNQVXNBREhZcW8tTnNjNHdpdTVLWXZoYmV3MjVaeDJRTEhCckFtc0NPVkdoTzZsTmxFWDNqUDZpeGFKNFZaWm40eUlDZDlCbklERTMzNjlfRDlvTDJIMUE5X2Q3V1VVOXdEb0VXVlVl?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "157dde6d6815b947bd44",
-      "title": "As Mavericks decide to stay, Jerry Jones lauds team's meaning to downtown Dallas 'culture'",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdFRCQUZ2Zmcycy1TdFhnQ3R0WEZPVHN2RjNjZmZtUTYtLUlJZ3hNSkVnV2JKd041NHVUemlkbkMzWFRuNkxVa2hmZjMwLU04LXRfR3h4cTF3Z2R5WHFFZFM1NHJpaXZCU3JUczlOUmpoVTdtNlpOTWU0S3NwR252WUc5ektNM2R6NDRDVE5EYkNuV0hQbk5abU8tQ05ackg0NUVqNldiMWxuYjA?oc=5",
-      "source": "Dallas News",
-      "summary": "As Mavericks decide to stay, Jerry Jones lauds team's meaning to downtown Dallas 'culture' Dallas News",
-      "published_at": "2026-12-04T19:32:28+00:00",
-      "category": "Sports",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🏟️ SPORTS — DFW\n\nAs Mavericks decide to stay, Jerry Jones lauds team's meaning to downtown Dallas 'culture'\n\nSource: Dallas News\nRead more: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdFRCQUZ2Zmcycy1TdFhnQ3R0WEZPVHN2RjNjZmZtUTYtLUlJZ3hNSkVnV2JKd041NHVUemlkbkMzWFRuNkxVa2hmZjMwLU04LXRfR3h4cTF3Z2R5WHFFZFM1NHJpaXZCU3JUczlOUmpoVTdtNlpOTWU0S3NwR252WUc5ektNM2R6NDRDVE5EYkNuV0hQbk5abU8tQ05ackg0NUVqNldiMWxuYjA?oc=5\n\nTexas News Roundup"
-    },
-    {
       "id": "f94129283f1b99da9015",
       "title": "University Celebrates Davidson Building, Couple’s Legacy",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TUE9GRFR4czc1QTE0MXl6Rk1kcTNuVURud0tzczJPZ1lWNzVxX2tLSEJUZGVYNURaVWM3YmRrVFphOGJDZTVlOUpWT3ZIS084VHhLazU4WXgtcGZtYU9sV3NfTVoyb0NqODZTYTlndFJ5WnNLMlpTUTA2S09rQQ?oc=5",
@@ -951,28 +1191,16 @@
       "caption": "📍 COMMUNITY — DFW\n\nUniversity Celebrates Davidson Building, Couple’s Legacy\n\nSource: The University of Texas at Dallas\nRead more: https://news.google.com/rss/articles/CBMifkFVX3lxTE1TUE9GRFR4czc1QTE0MXl6Rk1kcTNuVURud0tzczJPZ1lWNzVxX2tLSEJUZGVYNURaVWM3YmRrVFphOGJDZTVlOUpWT3ZIS084VHhLazU4WXgtcGZtYU9sV3NfTVoyb0NqODZTYTlndFJ5WnNLMlpTUTA2S09rQQ?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "bd1a0063b627b056ce05",
-      "title": "What to know: D-FW storms, severe weather may impact weekend holiday festivities",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTHMwOG42ZjlLaEJYWWxPTHNPVzBfRkZ4QUZkSDVxWEwyZHktdXlsdElJZkJSam1wRm96RzFpX2VpWFZ4aDBVcE1oN25IS2l0SUU4ZDFrUGVSdW1uUHJTX2JUZnc2c21RTjhMUVh3SVRBUjZxX2lidlV0ZUhmaWdjTlhrM2N2dS1tZWpZdVNmd3E1TmZjVFVLVzBpNmF2U3Z3RXdjYTQtbw?oc=5",
-      "source": "Dallas News",
-      "summary": "What to know: D-FW storms, severe weather may impact weekend holiday festivities Dallas News",
-      "published_at": "2026-12-04T19:26:12+00:00",
-      "category": "Weather",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🌪️ WEATHER — DFW\n\nWhat to know: D-FW storms, severe weather may impact weekend holiday festivities\n\nSource: Dallas News\nRead more: https://news.google.com/rss/articles/CBMipwFBVV95cUxPTHMwOG42ZjlLaEJYWWxPTHNPVzBfRkZ4QUZkSDVxWEwyZHktdXlsdElJZkJSam1wRm96RzFpX2VpWFZ4aDBVcE1oN25IS2l0SUU4ZDFrUGVSdW1uUHJTX2JUZnc2c21RTjhMUVh3SVRBUjZxX2lidlV0ZUhmaWdjTlhrM2N2dS1tZWpZdVNmd3E1TmZjVFVLVzBpNmF2U3Z3RXdjYTQtbw?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "8f2d6e23cd17d10a2c6f",
-      "title": "Two dead in apparent murder-suicide at far southwest Fort Worth home, police say",
+      "id": "d50267a36e1c40c77af1",
+      "title": "High school assistant principal dies in apparent murder-suicide in Fort Worth",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wMmkyS0I2Z3UyMl9ta2FzZHZ4dXY1VW5PQ2x3eHB1SWRMTXZJTFREZW1SdnVCcVE5NlNTVWRUUzJFWEpoZXRqME1hZUloVHhWYjZ3YVhpR3EtY1ZBU3lMa3dFalY3ZURMbXFGMER3b09uVkk4dU00?oc=5",
       "source": "Fort Worth Star-Telegram",
-      "summary": "Two dead in apparent murder-suicide at far southwest Fort Worth home, police say Fort Worth Star-Telegram",
+      "summary": "High school assistant principal dies in apparent murder-suicide in Fort Worth Fort Worth Star-Telegram",
       "published_at": "2026-12-04T19:26:00+00:00",
       "category": "Police",
       "thumbnail": "",
       "official": false,
-      "caption": "🚨 POLICE — DFW\n\nTwo dead in apparent murder-suicide at far southwest Fort Worth home, police say\n\nSource: Fort Worth Star-Telegram\nRead more: https://news.google.com/rss/articles/CBMid0FVX3lxTE5wMmkyS0I2Z3UyMl9ta2FzZHZ4dXY1VW5PQ2x3eHB1SWRMTXZJTFREZW1SdnVCcVE5NlNTVWRUUzJFWEpoZXRqME1hZUloVHhWYjZ3YVhpR3EtY1ZBU3lMa3dFalY3ZURMbXFGMER3b09uVkk4dU00?oc=5\n\nTexas News Roundup"
+      "caption": "🚨 POLICE — DFW\n\nHigh school assistant principal dies in apparent murder-suicide in Fort Worth\n\nSource: Fort Worth Star-Telegram\nRead more: https://news.google.com/rss/articles/CBMid0FVX3lxTE5wMmkyS0I2Z3UyMl9ta2FzZHZ4dXY1VW5PQ2x3eHB1SWRMTXZJTFREZW1SdnVCcVE5NlNTVWRUUzJFWEpoZXRqME1hZUloVHhWYjZ3YVhpR3EtY1ZBU3lMa3dFalY3ZURMbXFGMER3b09uVkk4dU00?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "e1b1c02c951728aab4de",
@@ -1009,18 +1237,6 @@
       "thumbnail": "",
       "official": false,
       "caption": "🌪️ WEATHER — DFW\n\nNBC 5 Forecast: Storms likely Saturday\n\nSource: NBC 5 Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMikwFBVV95cUxQRm02aW1YVURrZXNCWEFSMTk0UV82QjZTcTFmVkhOMFM0czdfOE01QThSa2VDWVFaU0dvV3hqX1prXzRyelZyY2o4Vms0Z3NpYmJqZGRrdG1yVjU0SEJvNE5BTS1pWldkQmg3T1o2c1BsRzlZTVNZVlpYa2ctdGt5M05mSDZ0ZmVFRnJiZmktRTJnWWvSAZsBQVVfeXFMTXlmdnh1bnk1TmlCbllzblJpTkRxb1JTUmZseDB2NlhoQk9sV25kdU9yNWQ5UFRuVEVlWnBmUDlFSnRIaEFVTDVwbWVXTkhGWlhWUEN1anpYR01feUdacUNNR3ZxRWpqVkZndjM0TFd4MDhVb3BKa3BJZEgtOWxNSE0xbDhkeW5TemxGOWRETjFiT0FuQUhxaXpRdHc?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "d98be0fcb444383d44a9",
-      "title": "Tornadoes possible in North Texas Saturday evening, Level 3 risk",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdzdJUU5vaU82cVZHWWNCVVRMb1JJU09tbXVrX0J6aGE1c0pCeF9HNnNzaXJUbDV2M1kwRFNsWWdEbU01WWRyUHNRcEFSTVd4RXJoMGRuNzR3RDBnNll1LXAxd1dNYUZiQVptZDlrWjdKNjVHNFBsczNqTXhkUlVTNVpzU00zbnM2QklJRVdFUFo2ajdiZVNmY2tsYlM3VnBrQzVfZm81LVByazhWWmRSVVVoS25uUQ?oc=5",
-      "source": "Texas Storm Chasers",
-      "summary": "Tornadoes possible in North Texas Saturday evening, Level 3 risk Texas Storm Chasers",
-      "published_at": "2026-12-04T18:25:02+00:00",
-      "category": "Weather",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🌪️ WEATHER — DFW\n\nTornadoes possible in North Texas Saturday evening, Level 3 risk\n\nSource: Texas Storm Chasers\nRead more: https://news.google.com/rss/articles/CBMitgFBVV95cUxOdzdJUU5vaU82cVZHWWNCVVRMb1JJU09tbXVrX0J6aGE1c0pCeF9HNnNzaXJUbDV2M1kwRFNsWWdEbU01WWRyUHNRcEFSTVd4RXJoMGRuNzR3RDBnNll1LXAxd1dNYUZiQVptZDlrWjdKNjVHNFBsczNqTXhkUlVTNVpzU00zbnM2QklJRVdFUFo2ajdiZVNmY2tsYlM3VnBrQzVfZm81LVByazhWWmRSVVVoS25uUQ?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "21d751d86bfb1f69d72c",
@@ -1071,18 +1287,6 @@
       "caption": "🚨 POLICE — DFW\n\nDallas County Sheriff Shares Holiday Updates, Drug Enforcement Activity, and Recent Arrests\n\nSource: Deltaplex News\nRead more: https://news.google.com/rss/articles/CBMiywFBVV95cUxPSWtlMU9tWVU0N2JWUm1FRVk5cDJRclloaGRqWkRFYmhKcFcyNzdSNkFsTVBBQll0YXk4bjJLVmFLeUI0MjB5WkJuRi02eTVtZGNNdDNsbXUxMGQ2S3hlek5VcDItV3JHTzlkeENiekRJZVlheFpmTlRBSWw4Zl9rRVZJMldSbVFTNTR3UnpTbEtweWNGY1R3VDZqOFEzdVphVTJCNDFJNDdZNHVSWk4xamFKVHk2dWF2c1htSkkybnVIQXgyY1Q3SDBkMA?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "08c4860f32d69619101e",
-      "title": "Fort Worth lights state's largest tree",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdk5QdHhxNnJwcUZmdS1NakxaN3o4S3pxZmhBWlR0TWtRT0pjd2J4QjNXQXBMVDZ0MkF2X3BpcmtRaldKbFNwU3ROWVhTV3JTVnpFdlNvWV8yUkhIUnFhVGhrTGtvNm0wTnlUU0ZGazBHTnBUNVcxVjNnUTN3UF9qTHZtRGMzT2xzaVRFYVMyTHc0ZGJiWjZ6OTVfMkRTQXhiYldHRGZSR2U?oc=5",
-      "source": "Axios",
-      "summary": "Fort Worth lights state's largest tree Axios",
-      "published_at": "2026-12-04T17:47:19+00:00",
-      "category": "Community",
-      "thumbnail": "",
-      "official": false,
-      "caption": "📍 COMMUNITY — DFW\n\nFort Worth lights state's largest tree\n\nSource: Axios\nRead more: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdk5QdHhxNnJwcUZmdS1NakxaN3o4S3pxZmhBWlR0TWtRT0pjd2J4QjNXQXBMVDZ0MkF2X3BpcmtRaldKbFNwU3ROWVhTV3JTVnpFdlNvWV8yUkhIUnFhVGhrTGtvNm0wTnlUU0ZGazBHTnBUNVcxVjNnUTN3UF9qTHZtRGMzT2xzaVRFYVMyTHc0ZGJiWjZ6OTVfMkRTQXhiYldHRGZSR2U?oc=5\n\nTexas News Roundup"
-    },
-    {
       "id": "f90d920f89ba3dc63b83",
       "title": "Blue Alert issued for North Texas man accused of setting fire, burning officer",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyblQ5cHhWZWNIbVl2U3JwRVFNX2kzMGpBUWYwcFVjcHB1TmZoYUFzRVhRMHNYT1FjRnBQc2p0cE1SZ1gtUFA0WFpJM3JGQW9lSV9lbjh5NXczOTdwUnllZ1kyeGMzVmJNcUNZZmVndkpmQ1liLWdN0gF3QVVfeXFMTU9aQmFvTWhyRU5vMVRfdm1XSHVoNzlEcU1NX1VuMWplVlFvZGpSaTg5SHh6MWM3QUJ4bkg2aktGZHZaNmJ4aVU1MnR4Yk5KQ21wQ3Z3Q01PeERBREJneFFpc2RqdXo2N0xxWWpjQlNvdm1MclZERTg?oc=5",
@@ -1107,18 +1311,6 @@
       "caption": "📍 COMMUNITY — DFW\n\nCommunities Foundation Of Texas Invests $12.9 Million In Dallas-Area Housing\n\nSource: Local Profile\nRead more: https://news.google.com/rss/articles/CBMixAFBVV95cUxQNjlsazFPSkFNS3JBVXZiaFJxY0RQakFEZ0NCc2tTbDBMbWh4emZVNnlDeHpkOUZGQlNFRVFOQmZHMUNDU3VxQjB6cEFURGpab0RHSWg1RDhjaW5LZk85M1o5eXBNNGo4aUIyODhXVE5DaENwM0tsLUgxWDJGN1dZM3g3WVIweHpmSmZnNHNUN0tDUFBmTGpXZTk4MWZGMFhEY2FJaE1Gd1B1eG4yOFladXBVRUhoMXRCdW5CZXNYbnhwVkJS0gHEAUFVX3lxTFA2OWxrMU9KQU1LckFVdmJoUnFjRFBqQURnQ0Jza1NsMExtaHh6ZlU2eUN4emQ5RkZCU0VFUU5CZkcxQ0NTdXFCMHpwQVREalpvREdJaDVEOGNpbktmTzkzWjl5cE00ajhpQjI4OFdUTkNoQ3AzS2wtSDFYMkY3V1kzeDdZUjB4emZKZmc0c1Q3S0NQUGZMaldlOTgxZkYwWERjYUloTUZ3UHV4bjI4WVp1cFVFSGgxdEJ1bkJlc1hueHBWQlI?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "3168603b3a12d247848a",
-      "title": "‘Get To The Third Side’: Dallas Mavericks Need Quicker Decisions Against San Antonio Spurs In NBA Cup Quarterfinal",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTmdOSDNjZXZ6N0xoZWhfNVM0V3dSdVo5ZFlQODB1RkZzWHZyb2tTbmMyTkV1dFBkVjZQLUYyVDFJYjNZVEJjdzdFZmFhZzZUZ2NZQktHTUpzdXB2a1dCdFZtcEVOanNiMzlzZmVUVVhjU1BpZmVoWjJacnJ5aXJ1LU9tcw?oc=5",
-      "source": "Dallas Hoops Journal",
-      "summary": "‘Get To The Third Side’: Dallas Mavericks Need Quicker Decisions Against San Antonio Spurs In NBA Cup Quarterfinal Dallas Hoops Journal",
-      "published_at": "2026-12-04T17:29:29+00:00",
-      "category": "Sports",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🏟️ SPORTS — DFW\n\n‘Get To The Third Side’: Dallas Mavericks Need Quicker Decisions Against San Antonio Spurs In NBA Cup Quarterfinal\n\nSource: Dallas Hoops Journal\nRead more: https://news.google.com/rss/articles/CBMigwFBVV95cUxQTmdOSDNjZXZ6N0xoZWhfNVM0V3dSdVo5ZFlQODB1RkZzWHZyb2tTbmMyTkV1dFBkVjZQLUYyVDFJYjNZVEJjdzdFZmFhZzZUZ2NZQktHTUpzdXB2a1dCdFZtcEVOanNiMzlzZmVUVVhjU1BpZmVoWjJacnJ5aXJ1LU9tcw?oc=5\n\nTexas News Roundup"
-    },
-    {
       "id": "229124cd71f1d8243124",
       "title": "Fort Worth Police Seek Help Identifying Porch Thief",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa1NPM2FTaWhwUWVKd3Z5Qlc1cnhzblp1akwwNExhc3JRNnFmOW5xSTlzSmdVWU9QOEtBQ0dkQnRGVmhRMmI2YjQ1NlpZSC1yczJFYmpJY2FUWlZ6aDZpN0ZkeXNWbnl6UDZTTVUwZEpEXzNiWkpaWm5zTDVuNHEwRUdTV1ZqR3JjNjIybTNjMlpla090U3NNQmhaeWsxTHZISVJNSjNB?oc=5",
@@ -1131,40 +1323,16 @@
       "caption": "🚨 POLICE — DFW\n\nFort Worth Police Seek Help Identifying Porch Thief\n\nSource: Wisevoter\nRead more: https://news.google.com/rss/articles/CBMipgFBVV95cUxQa1NPM2FTaWhwUWVKd3Z5Qlc1cnhzblp1akwwNExhc3JRNnFmOW5xSTlzSmdVWU9QOEtBQ0dkQnRGVmhRMmI2YjQ1NlpZSC1yczJFYmpJY2FUWlZ6aDZpN0ZkeXNWbnl6UDZTTVUwZEpEXzNiWkpaWm5zTDVuNHEwRUdTV1ZqR3JjNjIybTNjMlpla090U3NNQmhaeWsxTHZISVJNSjNB?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "14a93a7f852f559ffe6d",
-      "title": "Mavericks’ Max Christie Sends Clear Message on Kyrie Irving",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdXZtclhsZ0R1LUY5dV9faV9BWE9WV3RNZ3BTUVlkR05OWE54WFZnakR5cF9xM1FkeVlsRFFJaEFxdHlxUEI1ZXQxT1p5V04tN1o1MEFzVFZVcWlKZVhTT21LcG82Nkg2bU1Ia192WlVmc3k4SEloNWdsdGk3YzZPWlN5V19UME9N?oc=5",
-      "source": "Dallas Hoops Journal",
-      "summary": "Mavericks’ Max Christie Sends Clear Message on Kyrie Irving Dallas Hoops Journal",
-      "published_at": "2026-12-04T17:23:01+00:00",
-      "category": "Sports",
+      "id": "c5217212fa7bf5047972",
+      "title": "Large hail, damaging winds possible in North Texas as severe storms arrive",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hZVJqLWhBWHhtS1JuNldKZ3I4VklJQW40THBxaUNBV042bVVDcUVUanlva1JIeDJza0FsOERER3Z3VEZybnJrQ1dsSHhQVWVHUHFCeWJBb3V1VUJUWGpCcnVrWHp3Q0dZQlRMNmlXaTBMRDBnRC1pZw?oc=5",
+      "source": "Fort Worth Star-Telegram",
+      "summary": "Large hail, damaging winds possible in North Texas as severe storms arrive Fort Worth Star-Telegram",
+      "published_at": "2026-12-04T17:18:00+00:00",
+      "category": "Weather",
       "thumbnail": "",
       "official": false,
-      "caption": "🏟️ SPORTS — DFW\n\nMavericks’ Max Christie Sends Clear Message on Kyrie Irving\n\nSource: Dallas Hoops Journal\nRead more: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdXZtclhsZ0R1LUY5dV9faV9BWE9WV3RNZ3BTUVlkR05OWE54WFZnakR5cF9xM1FkeVlsRFFJaEFxdHlxUEI1ZXQxT1p5V04tN1o1MEFzVFZVcWlKZVhTT21LcG82Nkg2bU1Ia192WlVmc3k4SEloNWdsdGk3YzZPWlN5V19UME9N?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "cd106487fe225270c7fb",
-      "title": "Dallas Cowboys Coaching Candidates: Looking into Mike Tomlin would have significant George Pickens implications",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLXlITlhERFpzUWFwYmRISEtXWEY5dnJYLW9qeWt4MjFNNEs2bVNKbUdVR1d1SEdTX3A4TXdHYmpYTGkzRl8tLWFnR0RmOHplT3RHTU85N0hjeXF1T3BGSXJEVlUzcHJHUEROQl9oLVFGZkMzVTBORXRCdG5CSmJNV2VNZE5FTU5HOHo3ZUx0dzVNcWMtMzJGeF9Wb1Bma2J5N2c?oc=5",
-      "source": "A to Z Sports",
-      "summary": "Dallas Cowboys Coaching Candidates: Looking into Mike Tomlin would have significant George Pickens implications A to Z Sports",
-      "published_at": "2026-12-04T17:20:30+00:00",
-      "category": "Sports",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🏟️ SPORTS — DFW\n\nDallas Cowboys Coaching Candidates: Looking into Mike Tomlin would have significant George Pickens implications\n\nSource: A to Z Sports\nRead more: https://news.google.com/rss/articles/CBMiogFBVV95cUxQLXlITlhERFpzUWFwYmRISEtXWEY5dnJYLW9qeWt4MjFNNEs2bVNKbUdVR1d1SEdTX3A4TXdHYmpYTGkzRl8tLWFnR0RmOHplT3RHTU85N0hjeXF1T3BGSXJEVlUzcHJHUEROQl9oLVFGZkMzVTBORXRCdG5CSmJNV2VNZE5FTU5HOHo3ZUx0dzVNcWMtMzJGeF9Wb1Bma2J5N2c?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "4ed6da23411344cb55ce",
-      "title": "Here We Goooo: Breaking down the Cowboys offense's biggest challenge yet",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzQteEpEd0dOVnpXTVd3bTF6NXNIMFBDUjN5RHNWZHhMTVBBQXQzNTlWbDQ1dEJTdzZxeDJMbWx1MUowcnl4MXdCcVFFbHNPOFpRM3lGR1VsNE1QV0NyZjFrbl9VSGZ2eWRVWHJ6cERseGpZcG95UW1mTk9rM01DYWh2b0ZXRS1XMjc1SXAyLXdWWEl6am1pMUR2RlpyYndGdmdWWUJLUlB0UQ?oc=5",
-      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "summary": "Here We Goooo: Breaking down the Cowboys offense's biggest challenge yet Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "published_at": "2026-12-04T17:16:46+00:00",
-      "category": "Sports",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🏟️ SPORTS — DFW\n\nHere We Goooo: Breaking down the Cowboys offense's biggest challenge yet\n\nSource: Dallas Cowboys | Official Site of the Dallas Cowboys\nRead more: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzQteEpEd0dOVnpXTVd3bTF6NXNIMFBDUjN5RHNWZHhMTVBBQXQzNTlWbDQ1dEJTdzZxeDJMbWx1MUowcnl4MXdCcVFFbHNPOFpRM3lGR1VsNE1QV0NyZjFrbl9VSGZ2eWRVWHJ6cERseGpZcG95UW1mTk9rM01DYWh2b0ZXRS1XMjc1SXAyLXdWWEl6am1pMUR2RlpyYndGdmdWWUJLUlB0UQ?oc=5\n\nTexas News Roundup"
+      "caption": "🌪️ WEATHER — DFW\n\nLarge hail, damaging winds possible in North Texas as severe storms arrive\n\nSource: Fort Worth Star-Telegram\nRead more: https://news.google.com/rss/articles/CBMieEFVX3lxTE9hZVJqLWhBWHhtS1JuNldKZ3I4VklJQW40THBxaUNBV042bVVDcUVUanlva1JIeDJza0FsOERER3Z3VEZybnJrQ1dsSHhQVWVHUHFCeWJBb3V1VUJUWGpCcnVrWHp3Q0dZQlRMNmlXaTBMRDBnRC1pZw?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "26843269e74e76d2b50e",
@@ -1232,23 +1400,11 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Nb3Z5UTVfdWVIVWJHMDU3d0lpcGNLN2pHQ0d6YThzWV93Vk1NWkI2N2ZwYnJXNlpxNTVSNU4xLXpVc3RHM3QxVnZIN2ZKSVh1N0plY2llUkpiTGNNbWFnUmd2V1pkM3FaaVlZTzM3MjFKUU9QS3NB?oc=5",
       "source": "Fort Worth Star-Telegram",
       "summary": "20-year-old man fatally shot in east Arlington parking lot, police say Fort Worth Star-Telegram",
-      "published_at": "2026-12-04T16:21:09+00:00",
+      "published_at": "2026-12-04T16:21:00+00:00",
       "category": "Police",
       "thumbnail": "",
       "official": false,
       "caption": "🚨 POLICE — DFW\n\n20-year-old man fatally shot in east Arlington parking lot, police say\n\nSource: Fort Worth Star-Telegram\nRead more: https://news.google.com/rss/articles/CBMid0FVX3lxTE9Nb3Z5UTVfdWVIVWJHMDU3d0lpcGNLN2pHQ0d6YThzWV93Vk1NWkI2N2ZwYnJXNlpxNTVSNU4xLXpVc3RHM3QxVnZIN2ZKSVh1N0plY2llUkpiTGNNbWFnUmd2V1pkM3FaaVlZTzM3MjFKUU9QS3NB?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "1dde62f7043ed6c1b031",
-      "title": "Blue Line Pest Police Expands Dallas-Fort Worth Footprint with New Rockwall Franchise",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY2FjQ3JmeHZpN3NFOUtDX3YyM3pyWGkyVjFtcG1VcWhvb0VDc1pXdGM1cXltSFdaRG15UGVBT2xOS3AtOFU5OW5wVU1GUjNjMTlIbzlUY0RHb18wdl95OWNhSUN5b1ozMzc3Y3RhcUF2cWFKYkVrR0Q3NjlaZmpybEVYQmxvTmpocHBfdlRNTWtQWFBLQ1lCNFFmNWVBR1B2WGZRY1l5cmJsbjFEenZTRDFkSDdsa3M0NmFXanM5Y3h2SVFNQ3RQU0EyUnNVY1dJRF9YQg?oc=5",
-      "source": "IndyStar",
-      "summary": "Blue Line Pest Police Expands Dallas-Fort Worth Footprint with New Rockwall Franchise IndyStar",
-      "published_at": "2026-12-04T16:04:08+00:00",
-      "category": "Police",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🚨 POLICE — DFW\n\nBlue Line Pest Police Expands Dallas-Fort Worth Footprint with New Rockwall Franchise\n\nSource: IndyStar\nRead more: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY2FjQ3JmeHZpN3NFOUtDX3YyM3pyWGkyVjFtcG1VcWhvb0VDc1pXdGM1cXltSFdaRG15UGVBT2xOS3AtOFU5OW5wVU1GUjNjMTlIbzlUY0RHb18wdl95OWNhSUN5b1ozMzc3Y3RhcUF2cWFKYkVrR0Q3NjlaZmpybEVYQmxvTmpocHBfdlRNTWtQWFBLQ1lCNFFmNWVBR1B2WGZRY1l5cmJsbjFEenZTRDFkSDdsa3M0NmFXanM5Y3h2SVFNQ3RQU0EyUnNVY1dJRF9YQg?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "4166a20715ef483fa0e1",
@@ -1287,18 +1443,6 @@
       "caption": "🏟️ SPORTS — DFW\n\nSET THE STAGE: FC Dallas vs. St. Louis CITY SC | Conference Semifinal\n\nSource: FC Dallas\nRead more: https://news.google.com/rss/articles/CBMimgFBVV95cUxQOFZLNGdwSzlIWnZMVTcwQVUxNEV0WUhQQm9EVGY3eUVVOUxrSzFSVzVqN0czNGgwTjJQZ19rZUZ4dU1rUmhkY2pDdi1DVUJvMUp6Ry11UjRVS0hFSlhWSURVbW53WldrNk9VQXhYUGxSRV9kZEt6dEFLS0wzUGVKUjNSZEtNQzctY1JOUWtrN29XUmhsUHBubHhn?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "603b33f000a0b48e700f",
-      "title": "Dallas Mavericks Release Injury Report for NBA Cup Game vs. San Antonio Spurs",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjY3RzczeDY3US1zMzlYaGs4SUlGYS1NSDhvcWhPSGx1UHdGTGlkZU9LOGpxRDRoOEJhSmx1bVBMSkZYTWR5M214cU9MWE9RZUNkcUZka211Vlh3M0tPS1JkMEtXUjBETm5LSXZmZnF3TzA1M2tNMUF6Y1I1Ny1GUHVhdjV4OEtacDl1SkJ4RWpXLVpOc3c?oc=5",
-      "source": "Yahoo Sports",
-      "summary": "Dallas Mavericks Release Injury Report for NBA Cup Game vs. San Antonio Spurs Yahoo Sports",
-      "published_at": "2026-12-04T15:44:00+00:00",
-      "category": "Sports",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🏟️ SPORTS — DFW\n\nDallas Mavericks Release Injury Report for NBA Cup Game vs. San Antonio Spurs\n\nSource: Yahoo Sports\nRead more: https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjY3RzczeDY3US1zMzlYaGs4SUlGYS1NSDhvcWhPSGx1UHdGTGlkZU9LOGpxRDRoOEJhSmx1bVBMSkZYTWR5M214cU9MWE9RZUNkcUZka211Vlh3M0tPS1JkMEtXUjBETm5LSXZmZnF3TzA1M2tNMUF6Y1I1Ny1GUHVhdjV4OEtacDl1SkJ4RWpXLVpOc3c?oc=5\n\nTexas News Roundup"
-    },
-    {
       "id": "8a39bf5a0af411e1ba14",
       "title": "Meet Molly! Arlington County PD introduces first electronic detection K9",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTFZjUXpZYnJ6VmhSOTBWVnpBSl9oMGpwa2RQaGJ3UTlwYXJtNTFnQ2p4MTZ0anNrZmZxZF80d1laZXVNUUVUekFSMmNBOXF2V3VkNnh0OG5JZklFSHo4ZERVS3Q0NHEyQzBjSVkyUEN6aWRfQ25YSmZwc1hWTFJIdkdMY1I3cjRPdUtpaGNXTDVSNjlxZXJFUDZFZ29wcmFkT3pYOEwzanpxTG52eHkyUUp1RmtGTnp3TFh3S3lSZGRHMDZKTkJ3UjdkQm1XVjBGNWVnMUtld9IB3AFBVV95cUxNel91ZW92MVhhb01hLUFkaGhEVHk3RzZUY0NLcnJvT3RscVBjVm5rSVdwS003TnFocjdkWFM0MXh2Q0thOTNNTjA2cng2Q2dQVWhjazhuNnVRWDZCVFNiRGkzV2Q1bWQ3LVk0dUctbDdSRDdTUFUtbUp1V2FEcGVEa2FQVk1zOUJublVSMUc4eHNIbjNZYnpYRmdUQWdTTlhUM3g5YlNFeS1mSEVEMThKZ1dsRmdNb1p6TDdqTFEyLUxwREx3S2Z4aWVXSnZrTDdhbVZBLUs5WGxfZGtm?oc=5",
@@ -1321,30 +1465,6 @@
       "thumbnail": "",
       "official": false,
       "caption": "📍 COMMUNITY — DFW\n\nConstruction begins on Fair Park Community Park\n\nSource: FOX 4 News Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JRVlZOVVYUjlFbXJicng4SXRxQTUta3l1eXJsZi1OaWVqYndkTmVtcWNCLVR3X2tKTVNLbDBtV3NnYy1KbmpablBsMC1MclFaalhEbFdtY0dxREFLdEt1NdIBZkFVX3lxTE9PWTNkNk0xNzZKNndWejd0TENHT1ZQV0FFTTdwampPdzNPTDVPWE1UQnE0TFBJZkI2VmMwNF9ydUc1dVk1cXFZQllmaTRRVDhxTmJsRWNlRDRzXzl3emRvWWxIeUdhdw?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "c31679460c08a47db843",
-      "title": "Match Preview | St. Louis CITY SC Travels to Face FC Dallas in Western Conference Semifinal on Sunday at Toyota Stadium",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPV0Y4eDBMdmhDNjZMRF96d3dlMFZ3V2lxSjlzdmtjaUdiU3RidHFsYzZCWTdlY1RJUU5yMl9kYmx1N1lxVnJRUWJIMUhMcnhzX213MGVYM1FwTGFPRV9ucDF4Z3A4UW9NY0pqb1o2NnJSYlZjUWxlcFBoUzUwOFVOUTkzSDRGU2lycmlqeVdXNUNLRkE2dlJ6UjdEaDZyUERxaUlRdlVYSTVvbEFGX2drZmhmYTk3eVA1eFJsRHUxb3dpUkZSTTRCbzhsd3JjY2c2bTNZazJrVWNtTlBEazFweg?oc=5",
-      "source": "St. Louis CITY SC",
-      "summary": "Match Preview | St. Louis CITY SC Travels to Face FC Dallas in Western Conference Semifinal on Sunday at Toyota Stadium St. Louis CITY SC",
-      "published_at": "2026-12-04T15:10:41+00:00",
-      "category": "Sports",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🏟️ SPORTS — DFW\n\nMatch Preview | St. Louis CITY SC Travels to Face FC Dallas in Western Conference Semifinal on Sunday at Toyota Stadium\n\nSource: St. Louis CITY SC\nRead more: https://news.google.com/rss/articles/CBMi4AFBVV95cUxPV0Y4eDBMdmhDNjZMRF96d3dlMFZ3V2lxSjlzdmtjaUdiU3RidHFsYzZCWTdlY1RJUU5yMl9kYmx1N1lxVnJRUWJIMUhMcnhzX213MGVYM1FwTGFPRV9ucDF4Z3A4UW9NY0pqb1o2NnJSYlZjUWxlcFBoUzUwOFVOUTkzSDRGU2lycmlqeVdXNUNLRkE2dlJ6UjdEaDZyUERxaUlRdlVYSTVvbEFGX2drZmhmYTk3eVA1eFJsRHUxb3dpUkZSTTRCbzhsd3JjY2c2bTNZazJrVWNtTlBEazFweg?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "3fe96751cd5088801694",
-      "title": "Mailbag: How should we evaluate progress?",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyZmpwOERaTmpiclNLajBsa0ExbTNyTWZXQ09EODZ5VkRmNnJuMjNCckN0M085MEliV2h1WkgtZjM0SnhEYTJNWG1IZTV1SGNJRFNIUHZmdUMzTlhPVnZHWFFHaERpbzRZVkw0ems0QUFDLTE5TXdPaEpWZS1kUU0?oc=5",
-      "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "summary": "Mailbag: How should we evaluate progress? Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "published_at": "2026-12-04T15:02:45+00:00",
-      "category": "Sports",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🏟️ SPORTS — DFW\n\nMailbag: How should we evaluate progress?\n\nSource: Dallas Cowboys | Official Site of the Dallas Cowboys\nRead more: https://news.google.com/rss/articles/CBMif0FVX3lxTFAyZmpwOERaTmpiclNLajBsa0ExbTNyTWZXQ09EODZ5VkRmNnJuMjNCckN0M085MEliV2h1WkgtZjM0SnhEYTJNWG1IZTV1SGNJRFNIUHZmdUMzTlhPVnZHWFFHaERpbzRZVkw0ems0QUFDLTE5TXdPaEpWZS1kUU0?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "106df2f2a6ff313d8fe9",
@@ -1395,40 +1515,16 @@
       "caption": "🚨 POLICE — DFW\n\nSoutheast Dallas Police Average Over Two Hours For Priority-Two Calls\n\nSource: Dallas Express\nRead more: https://news.google.com/rss/articles/CBMiowFBVV95cUxQZTlsdUctT0pzdmF4ZjZtYVdxTUluQW5wYnFQOGhiNERobDF3clNNZlhZaV9ZMXVLTG5wXzlnS1QzUnZzeDV3R1J5VXdDVE5NZUlPeGVKUGdJWFBIUXJoWC1RYWN4RnV6OHB1dVEybng1MDRneHhDRjdVYWNKaXZBUVRQa2hZYzdoNnFWSGltcnVNaDBwQ21LRGtxOGFNNEl2Vl9J?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "e072ed771c4ce5ef00c8",
-      "title": "Dallas Weather: Severe storms Saturday could bring tornadoes, large hail",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qTThoSUJIMDBHM0gtUGd6bGpYRS1Vb2ZCM0tTZVpuZjNhN3VoMC1OTEtPZ0xOSjRIYzRmTmRqSWNxRi0yZmtuYzZZQUpTcHVXWnk2Y2hFSXN5bFl4ZEJ6VE9OZ1dGZU5iV2pzOWhVNnY2UlVkREVRVldVanA?oc=5",
-      "source": "FOX 4 News Dallas-Fort Worth",
-      "summary": "Dallas Weather: Severe storms Saturday could bring tornadoes, large hail FOX 4 News Dallas-Fort Worth",
-      "published_at": "2026-12-04T12:50:08+00:00",
-      "category": "Weather",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🌪️ WEATHER — DFW\n\nDallas Weather: Severe storms Saturday could bring tornadoes, large hail\n\nSource: FOX 4 News Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMifEFVX3lxTE5qTThoSUJIMDBHM0gtUGd6bGpYRS1Vb2ZCM0tTZVpuZjNhN3VoMC1OTEtPZ0xOSjRIYzRmTmRqSWNxRi0yZmtuYzZZQUpTcHVXWnk2Y2hFSXN5bFl4ZEJ6VE9OZ1dGZU5iV2pzOWhVNnY2UlVkREVRVldVanA?oc=5\n\nTexas News Roundup"
-    },
-    {
       "id": "cd049cba1090231950cf",
       "title": "Dallas’ Fair Park to break ground on $40 million community park",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWVh1cWFlNm9BZWJ5SEZldEJTaUZUOHZ2WUVtS3ZsbFR4T1BPQUNwUU9jYldzcVZrdjh2TWZaU09xTHB2ZXBLbWVNa29vRDhxdU4tVEE2TzR2MGk1WGo1eWpMMkNodUI2VTNHcFl4eFhvTW9UNWZKRHJmX291Uk1abnd2ZnhBcWl3eHlwX3NlMTd4R1Y2QmxyS19xRDRyeDg?oc=5",
       "source": "CBS News",
       "summary": "Dallas’ Fair Park to break ground on $40 million community park CBS News",
       "published_at": "2026-12-04T12:50:00+00:00",
-      "category": "Police",
+      "category": "Community",
       "thumbnail": "",
       "official": false,
-      "caption": "🚨 POLICE — DFW\n\nDallas’ Fair Park to break ground on $40 million community park\n\nSource: CBS News\nRead more: https://news.google.com/rss/articles/CBMinwFBVV95cUxOWVh1cWFlNm9BZWJ5SEZldEJTaUZUOHZ2WUVtS3ZsbFR4T1BPQUNwUU9jYldzcVZrdjh2TWZaU09xTHB2ZXBLbWVNa29vRDhxdU4tVEE2TzR2MGk1WGo1eWpMMkNodUI2VTNHcFl4eFhvTW9UNWZKRHJmX291Uk1abnd2ZnhBcWl3eHlwX3NlMTd4R1Y2QmxyS19xRDRyeDg?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "e25db1bf51d3c3d8eb8b",
-      "title": "Strong to severe storms threaten North Texas this weekend, bringing possible hail, dangerous winds and tornadoes",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l0LWQwVHVldW9JYXBXb1A2b1RGQjlBQWFsX1A1TlV3Z0tfeGZiNHIteUtoYVdDOTlvV2tKSm13bExLVldxbTdUYThrcjloQjU0aGNwdl9qMXZIZkxGdkpXMmx0QmZrNzQwZjhXWFlkd3p1NUF1NTNTT3VqcjctbF81OHNRYUxvN2JNY2lBcnEyOGM2d0JRYW9UZmhRdWxxZzFWMQ?oc=5",
-      "source": "CBS News",
-      "summary": "Strong to severe storms threaten North Texas this weekend, bringing possible hail, dangerous winds and tornadoes CBS News",
-      "published_at": "2026-12-04T12:32:00+00:00",
-      "category": "Weather",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🌪️ WEATHER — DFW\n\nStrong to severe storms threaten North Texas this weekend, bringing possible hail, dangerous winds and tornadoes\n\nSource: CBS News\nRead more: https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l0LWQwVHVldW9JYXBXb1A2b1RGQjlBQWFsX1A1TlV3Z0tfeGZiNHIteUtoYVdDOTlvV2tKSm13bExLVldxbTdUYThrcjloQjU0aGNwdl9qMXZIZkxGdkpXMmx0QmZrNzQwZjhXWFlkd3p1NUF1NTNTT3VqcjctbF81OHNRYUxvN2JNY2lBcnEyOGM2d0JRYW9UZmhRdWxxZzFWMQ?oc=5\n\nTexas News Roundup"
+      "caption": "📍 COMMUNITY — DFW\n\nDallas’ Fair Park to break ground on $40 million community park\n\nSource: CBS News\nRead more: https://news.google.com/rss/articles/CBMinwFBVV95cUxOWVh1cWFlNm9BZWJ5SEZldEJTaUZUOHZ2WUVtS3ZsbFR4T1BPQUNwUU9jYldzcVZrdjh2TWZaU09xTHB2ZXBLbWVNa29vRDhxdU4tVEE2TzR2MGk1WGo1eWpMMkNodUI2VTNHcFl4eFhvTW9UNWZKRHJmX291Uk1abnd2ZnhBcWl3eHlwX3NlMTd4R1Y2QmxyS19xRDRyeDg?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "399250386492bc86eb94",
@@ -1479,18 +1575,6 @@
       "caption": "🚒 FIRE — DFW\n\nUS: 64 year-old Sikh man brutally attacked for 13 minutes at Dallas gas station; Family flags racial abuse, seeks probe\n\nSource: Organiser\nRead more: https://news.google.com/rss/articles/CBMihgJBVV95cUxNSG10NjRMdUg0R2FwUHhKNVdxa09tMHg0dXRzWjhjNWRyaWU3Ymo0SHB1MUtjaFdpeWpseXNGWTBQZGlFV1p6ZTNTWkYxSFlEOUdDcHNLMWtxemsxVTRfVmJ0X21JMFNJMlFmbHlORi1IMVZfTWZ6NnZZT2R3UWlZOEdkMmwtLWl0bV92eDJaeGxWRWFLM2ZGUGRlZzB5TF9kOXE5dFotUHY5RGdGSFoxMV9tTWJMc1JzWXp6Qkh2Qmo3eTlJcC0tUTZNRTZ1bGZzNmRybU9naTFDSklGdnRJbzFza2tLcDM5R0hLS05DMnQ3bDhHbUFZb0NWa1NlQUViMkxvZDhB0gGGAkFVX3lxTE1IbXQ2NEx1SDRHYXBQeEo1V3FrT20weDR1dHNaOGM1ZHJpZTdiajRIcHUxS2NoV2l5amx5c0ZZMFBkaUVXWnplM1NaRjFIWUQ5R0Nwc0sxa3F6azFVNF9WYnRfbUkwU0kyUWZseU5GLUgxVl9NZno2dllPZHdRaVk4R2QybC0taXRtX3Z4Mlp4bFZFYUszZkZQZGVnMHlMX2Q5cTl0Wi1QdjlEZ0ZIWjExX21NYkxzUnNZenpCSHZCajd5OUlwLS1RNk1FNnVsZnM2ZHJtT2dpMUNKSUZ2dElvMXNra0twMzlHSEtLTkMydDdsOEdtQVlvQ1ZrU2VBRWIyTG9kOEE?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "70bb604745a69fba6f82",
-      "title": "2 killed in Scurry plane crash as community rallies around affected family",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSktZcnFIZzdGZ09FSjQzbEIxZE1CWUxtQXRwWkluTE84bWRLYVc2eVd4WVFNMk9ubGpZRmYwNGRIZVVILTNibGRSdUE1ZjhsSUY3SXZvaHE3WWpacGpHWURVeVdCVktlanEtV214U29xU29FcUVXd25HZlh2VDFwR3ROZ1A0RklqY3lmSG91ZERvSGJON0FJT2JfQWE4cW5ObW12dlVRZ2FTWjdpRzZabVNiWU1PNkVWUkRuWGdZOGvSAcgBQVVfeXFMTnNFZTQyMXFWQWlvZ21MWkR6SHY2WXBHTENpWnZDU1ZUMkhuWmpzS3F2dVZxVk5OM1gwWDdCT3JiMUdCWDI3OFZ5YzdVazBTMVRBLXM2d0txVjdRS2NRM1liUzB0cl9YRlBZZmVZalRTVDFtVS1oNnY4UjNXcmJRWV9SUUFSc0VwRm04S2FhSzZBUEN6SU9vMldMaHZQUGRZSGNkeGx1Z21DMVdFOFQ1bmJEZHNzcHdBZHhqZDFFeHg2SktVSVY2Qm4?oc=5",
-      "source": "NBC 5 Dallas-Fort Worth",
-      "summary": "2 killed in Scurry plane crash as community rallies around affected family NBC 5 Dallas-Fort Worth",
-      "published_at": "2026-12-04T04:11:28+00:00",
-      "category": "Traffic",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🚧 TRAFFIC — DFW\n\n2 killed in Scurry plane crash as community rallies around affected family\n\nSource: NBC 5 Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSktZcnFIZzdGZ09FSjQzbEIxZE1CWUxtQXRwWkluTE84bWRLYVc2eVd4WVFNMk9ubGpZRmYwNGRIZVVILTNibGRSdUE1ZjhsSUY3SXZvaHE3WWpacGpHWURVeVdCVktlanEtV214U29xU29FcUVXd25HZlh2VDFwR3ROZ1A0RklqY3lmSG91ZERvSGJON0FJT2JfQWE4cW5ObW12dlVRZ2FTWjdpRzZabVNiWU1PNkVWUkRuWGdZOGvSAcgBQVVfeXFMTnNFZTQyMXFWQWlvZ21MWkR6SHY2WXBHTENpWnZDU1ZUMkhuWmpzS3F2dVZxVk5OM1gwWDdCT3JiMUdCWDI3OFZ5YzdVazBTMVRBLXM2d0txVjdRS2NRM1liUzB0cl9YRlBZZmVZalRTVDFtVS1oNnY4UjNXcmJRWV9SUUFSc0VwRm04S2FhSzZBUEN6SU9vMldMaHZQUGRZSGNkeGx1Z21DMVdFOFQ1bmJEZHNzcHdBZHhqZDFFeHg2SktVSVY2Qm4?oc=5\n\nTexas News Roundup"
-    },
-    {
       "id": "934223aa071651494e54",
       "title": "1 dead, 1 hospitalized in Pleasant Grove shooting, Dallas police say",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNjV6WjRBbFhOUzREWWxYRm56QXRXVjNtazJVMEZucUtCLW55RXFlM0JvQVIzbEd5UndiSGpVZURfbHJPd2tTZWk3Q3BQV25sVzZjR2JyWldvYmVySmdBekhoYWp1WEpLWWtIbmdGLWd3aC1xQXp0bHRNZ0NyRmgyd3lYak01M0dmRmNOdktXdlgteDhHSThtcHZYZHU?oc=5",
@@ -1513,18 +1597,6 @@
       "thumbnail": "",
       "official": false,
       "caption": "🚨 POLICE — DFW\n\nDallas shooting leaves one dead, one hospitalized\n\nSource: FOX 4 News Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMihAFBVV95cUxNRER0YnJKcXJORUdtenJPNlZCTDRSUlhDTlB2LXZwbTh5a1AyOHByU3JhTmc4c2E5TXppWXFod3oxc0pqV2x0VjlLUXpSaTRMSVBPU2JXX3poYU43dEpxN1VJcldrekJJcTI5aE5PcnUwcERRdFRpa0gyWjVZUmJ6S0hwSUE?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "117df919ee23c7faa480",
-      "title": "Dallas ISD considers new rules for notifying parents of employee misconduct",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb3l2dmUxZzZEeXpSeFFWckZ5R2cyT1FodmFuNVlXMUd3ZmxHRHo3YnpZd2NqbzIteS0xXzZyUUdQOGdWYXM2WFhTTUFtaTNWOWxHVWJqOHh6NlU0d2JwYlFSbF83czlFRENXY0VFcjNqZkdTZWNsMzBkSEdxN0JXRV95a0I1WVpwMEktSGtTd09pLXYxX09TNFVRQkNPZEVrYmF2VW0zNWRacWtPMGpVVzBB?oc=5",
-      "source": "CBS News",
-      "summary": "Dallas ISD considers new rules for notifying parents of employee misconduct CBS News",
-      "published_at": "2026-12-04T01:14:00+00:00",
-      "category": "Traffic",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🚧 TRAFFIC — DFW\n\nDallas ISD considers new rules for notifying parents of employee misconduct\n\nSource: CBS News\nRead more: https://news.google.com/rss/articles/CBMisgFBVV95cUxQb3l2dmUxZzZEeXpSeFFWckZ5R2cyT1FodmFuNVlXMUd3ZmxHRHo3YnpZd2NqbzIteS0xXzZyUUdQOGdWYXM2WFhTTUFtaTNWOWxHVWJqOHh6NlU0d2JwYlFSbF83czlFRENXY0VFcjNqZkdTZWNsMzBkSEdxN0JXRV95a0I1WVpwMEktSGtTd09pLXYxX09TNFVRQkNPZEVrYmF2VW0zNWRacWtPMGpVVzBB?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "439eb091605566361335",
@@ -1599,6 +1671,30 @@
       "caption": "📍 COMMUNITY — DFW\n\nGun violence awareness forum seeks solutions through conversation\n\nSource: Fort Worth Report\nRead more: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSWZyV0U4NXdDYVBxZndEOEFCT1ItOUJCcTItTmE1TWVPeXhaZGh2T0Q3d21lWTlENXp3cTNTVE02cmFtMFF4ZWpIYW9hSnlGa1c5azB1YktRaUlZMmJrcGFPb3EyU2k5c2pEYXROTU5COW00b3djTTVwQjg2YWpDeXNqUTZ6LUt1RGJaQ3JfYWF6QjhsakE0a3hpdjJhODNMRzBmWGl1YTQ?oc=5\n\nTexas News Roundup"
     },
     {
+      "id": "337adb453af69b01e1a6",
+      "title": "Fort Worth celebrates 80th annual Christmas tree lighting",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORlVGQUNCZFY1bG5abXprelA5c2s5MS1SX1dCOUFKMTBzUWlVZDdTSUh2dVJrUXBDalFNYXdxa2tUQ3NZQnlHeUQzQUlVSm5sN1BCamRmZFFXZElia0dzaUJWMHZqWko4bmNCal9oRlhGenpKMWt4UXdPZjVncXZXdHAyOThtM2Y4WkY3eWplZWoxdw?oc=5",
+      "source": "TCU 360",
+      "summary": "Fort Worth celebrates 80th annual Christmas tree lighting TCU 360",
+      "published_at": "2026-12-03T23:46:37+00:00",
+      "category": "Community",
+      "thumbnail": "",
+      "official": false,
+      "caption": "📍 COMMUNITY — DFW\n\nFort Worth celebrates 80th annual Christmas tree lighting\n\nSource: TCU 360\nRead more: https://news.google.com/rss/articles/CBMikgFBVV95cUxORlVGQUNCZFY1bG5abXprelA5c2s5MS1SX1dCOUFKMTBzUWlVZDdTSUh2dVJrUXBDalFNYXdxa2tUQ3NZQnlHeUQzQUlVSm5sN1BCamRmZFFXZElia0dzaUJWMHZqWko4bmNCal9oRlhGenpKMWt4UXdPZjVncXZXdHAyOThtM2Y4WkY3eWplZWoxdw?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "61804c0d38432eba0d62",
+      "title": "Arlington assistant fire chief set to take Frisco Fire Department’s top job",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMm5hTmZfeE1JZ2c5Zl9BczBiUGY5VmlDNXZ4UUhjcXFHdXNyb0hrRGRvQ3pub3JvbFFDZ1plVWtHSUE1a1lhOUl1VFBNdFlZbkFWU1RoelU4dC1IdFp2WHpRUWZIN1VvV2ZnbDNIOVY3NDhNTFJTMmNOWmlGMFZYV015a0R4cjNSeVVsN3l3ZlR2blprQVZtNXFmdXcwUXlsNTJzMjQ3Z1haeGc?oc=5",
+      "source": "KERA News Breakthroughs",
+      "summary": "Arlington assistant fire chief set to take Frisco Fire Department’s top job KERA News Breakthroughs",
+      "published_at": "2026-12-03T23:38:07+00:00",
+      "category": "Fire",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🚒 FIRE — DFW\n\nArlington assistant fire chief set to take Frisco Fire Department’s top job\n\nSource: KERA News Breakthroughs\nRead more: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMm5hTmZfeE1JZ2c5Zl9BczBiUGY5VmlDNXZ4UUhjcXFHdXNyb0hrRGRvQ3pub3JvbFFDZ1plVWtHSUE1a1lhOUl1VFBNdFlZbkFWU1RoelU4dC1IdFp2WHpRUWZIN1VvV2ZnbDNIOVY3NDhNTFJTMmNOWmlGMFZYV015a0R4cjNSeVVsN3l3ZlR2blprQVZtNXFmdXcwUXlsNTJzMjQ3Z1haeGc?oc=5\n\nTexas News Roundup"
+    },
+    {
       "id": "c6f9020d5d39e00fc2b1",
       "title": "Harris County deputy dies in motorcycle crash while escorting oversized load in north Texas",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS0QzZDNaZk9GbXl6T0F6aVhEOXBkVmRDRWlfcThqSVc0Y3ltd2h2VHlKTlZmYXhwWHI1cHNlVmNteEVKeUNRbGN1a29VZXZkc0VNOHhvMUNKUGlla0VNeXRZb0d3TFhlY2ktcjJCSHd5S0FBTTJodlJaSmxJbWNOWHZualBVM2R5c2NZZ1cwMXE3dXRQcTN6aWFUemZWd25lTFp2OUVfRUxPeFdwOWpxQ1FtRHZSMHpZRGFIN2tYOA?oc=5",
@@ -1635,6 +1731,30 @@
       "caption": "🚧 TRAFFIC — DFW\n\nNTSB investigates deadly instructional plane crash near Scurry\n\nSource: NBC 5 Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMisAFBVV95cUxPVXprTUdGMEU2T2hWbzB1VnhKeHhmQkdfRFVTclA2dklNVzNNSThmTDhLTGxEeUxjWUFod2liMmlVR1duSHh3bTNIbUR6WDdHcFBxN2RUOFFtRWdtb3N5emFqdlpwT1JiQno4enZraXp2UU92bFJTYWtEbXVzZnRvc01fWnZzZkVMNGpaazJ0bHFZQmVnQlN6U1VfcXl1U05SSFNRc0NuTWpiZDhNLU5ROdIBuAFBVV95cUxPVXlMbEtRWWtmM2lYcm9HZHcxUW5TNnYwUDJveEExV25QVkRLdWE5eDR3TW4tajc1V2Ywa0xKdWJrdncxT3o4VkhBbVUzVXg3WWJvRnIwU2w5cGJ1STl3T3k4YlhpeEhvSzFwRVpoQ3dYMFlJaWpVN2dFdkZVTEprMWNoRVJrTU4wMjEwckoyLUhET3I2MlpnaU11WmJTUmY5Z0N3MzB6blVwTXhpYUJQSkZLRmFiR1lV?oc=5\n\nTexas News Roundup"
     },
     {
+      "id": "117e94310c211fde06e6",
+      "title": "Mayor Mattie Parker will not seek 4th term in Fort Worth",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbFFycXlKRUFCTHAtZjZPbTFxVS1pTE5KT2U1TDgtcFBxVlJUN1BqaWlhaEx1d2UweDg1b3ItV1pDdHJOdGtFQ2MwTVBxMl9TaHhSOGxOWXVya2I1emtYNlNtc3MxVVExMEdNZnBjWTV3eDU1dGdmQnN3b1p4WS1wZlVZV0lwTDQ5bjhyLWM4ZXU4QTZhM0ZBSw?oc=5",
+      "source": "CBS News",
+      "summary": "Mayor Mattie Parker will not seek 4th term in Fort Worth CBS News",
+      "published_at": "2026-12-03T23:08:00+00:00",
+      "category": "Traffic",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🚧 TRAFFIC — DFW\n\nMayor Mattie Parker will not seek 4th term in Fort Worth\n\nSource: CBS News\nRead more: https://news.google.com/rss/articles/CBMimAFBVV95cUxPbFFycXlKRUFCTHAtZjZPbTFxVS1pTE5KT2U1TDgtcFBxVlJUN1BqaWlhaEx1d2UweDg1b3ItV1pDdHJOdGtFQ2MwTVBxMl9TaHhSOGxOWXVya2I1emtYNlNtc3MxVVExMEdNZnBjWTV3eDU1dGdmQnN3b1p4WS1wZlVZV0lwTDQ5bjhyLWM4ZXU4QTZhM0ZBSw?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "e5146af00301ff434c88",
+      "title": "Pedestrian killed, another injured in Farmers Branch major accident",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTW5aNXFIT2JURFhoTno4NmlDRldSU1hoeHVObEdkaklzWXJYdDY1bDBTcThrbDVGQ3FxeVlibWRaUzVWajNaZUlKMDluNUc1c19RV1lueDNPR0czcGhxQ3dFcVQ5Z1hhOE5wbi1tOE52ZkdCbVRtUG9IUGMyMktEaVV1WUpCbkpyNXF2WGtKZllvUWtQVnU0Ug?oc=5",
+      "source": "FOX 4 News Dallas-Fort Worth",
+      "summary": "Pedestrian killed, another injured in Farmers Branch major accident FOX 4 News Dallas-Fort Worth",
+      "published_at": "2026-12-03T23:03:01+00:00",
+      "category": "Traffic",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🚧 TRAFFIC — DFW\n\nPedestrian killed, another injured in Farmers Branch major accident\n\nSource: FOX 4 News Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMimAFBVV95cUxNTW5aNXFIT2JURFhoTno4NmlDRldSU1hoeHVObEdkaklzWXJYdDY1bDBTcThrbDVGQ3FxeVlibWRaUzVWajNaZUlKMDluNUc1c19RV1lueDNPR0czcGhxQ3dFcVQ5Z1hhOE5wbi1tOE52ZkdCbVRtUG9IUGMyMktEaVV1WUpCbkpyNXF2WGtKZllvUWtQVnU0Ug?oc=5\n\nTexas News Roundup"
+    },
+    {
       "id": "f39fd0f9b17b14ebecbd",
       "title": "North Texas Community Foundation announces grants",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmZLamFMTVRUa2cyTmd1R2hRSHVvRjc1aFdST05tWTZUektCdS1DR3dINy1hVTU3MEdBb3djT0J5WEZpVVFjelRpU3JNRmU0Rlo4YWZPMk93YVpqQjR3Zy1SOHJ6X3VNelRWYXpHTWJjdzZDSGJOek9LY0Ywc1hrRFFDNVdlY09TX19icXdabVMtVGs?oc=5",
@@ -1659,6 +1779,18 @@
       "caption": "🌪️ WEATHER — DFW\n\nSevere weather threat returns to North Texas Saturday\n\nSource: CBS News\nRead more: https://news.google.com/rss/articles/CBMilAFBVV95cUxPSVJibVY4Z1dlb0luZTEyX294a2F4QTZHWW0wSHpab3lja2ozd1hrZ2NzZjl4M3VWSTRjQS03X2cwSGJoQW1taWJOUGllZDJLdENYbVRfLXpOYUJCQWxrSjg1VktoYW45c1ZsalJqSlcwOHQ0d0lhaU5ULXVPYndXbGNpQ1VPanhuaDNaLTRCZEktRU5x?oc=5\n\nTexas News Roundup"
     },
     {
+      "id": "bd6fe87f1dacb02616cf",
+      "title": "Fort Worth Mayor Mattie Parker will not seek fourth term",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV1JCSU1ndHNsZDB6cURkQXc1c1dHUDhhN3F5dWFjallJcERXUEYxekR2cVM0c1JVNFBPa2E1SjZQek0xRGtjemI1SXRNRlY2SW15UDhCUUtqYVh6b182OFowTmtHSFJKOFI0SlJBRndiWEwwN2dRT3lwNUtMSkN2TW5Wb1Utc0Y1Rmt4NTJqYU5vM09JQkNrdw?oc=5",
+      "source": "CBS News",
+      "summary": "Fort Worth Mayor Mattie Parker will not seek fourth term CBS News",
+      "published_at": "2026-12-03T22:12:00+00:00",
+      "category": "Traffic",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🚧 TRAFFIC — DFW\n\nFort Worth Mayor Mattie Parker will not seek fourth term\n\nSource: CBS News\nRead more: https://news.google.com/rss/articles/CBMimAFBVV95cUxNV1JCSU1ndHNsZDB6cURkQXc1c1dHUDhhN3F5dWFjallJcERXUEYxekR2cVM0c1JVNFBPa2E1SjZQek0xRGtjemI1SXRNRlY2SW15UDhCUUtqYVh6b182OFowTmtHSFJKOFI0SlJBRndiWEwwN2dRT3lwNUtMSkN2TW5Wb1Utc0Y1Rmt4NTJqYU5vM09JQkNrdw?oc=5\n\nTexas News Roundup"
+    },
+    {
       "id": "d4b5ce0353226c6499e7",
       "title": "South Dallas US-175 Crash Leaves One Dead",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzZsajdLS0U0c2k3YlY2ZWJhNFFWMllEaVYzc3BmbDVTamhaSHVWTWNfcV9sNG9RRFpIYjZRUnpZXzVnN1o3ZExGVUlsdVdJekFOR0NrMXpDR21ZOVlucl9sUzAtdHhYYnV3N2hST0I5SThqMnl0Z1cyblNqTEwtX2tjYUlMeFNmN19Eem1vNEo5czdwT0E?oc=5",
@@ -1671,16 +1803,28 @@
       "caption": "🚧 TRAFFIC — DFW\n\nSouth Dallas US-175 Crash Leaves One Dead\n\nSource: Hoodline\nRead more: https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzZsajdLS0U0c2k3YlY2ZWJhNFFWMllEaVYzc3BmbDVTamhaSHVWTWNfcV9sNG9RRFpIYjZRUnpZXzVnN1o3ZExGVUlsdVdJekFOR0NrMXpDR21ZOVlucl9sUzAtdHhYYnV3N2hST0I5SThqMnl0Z1cyblNqTEwtX2tjYUlMeFNmN19Eem1vNEo5czdwT0E?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "3ecfaf851a1b9d503177",
-      "title": "Arlington assistant fire chief set to take Frisco Fire Department’s top job",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUW5xTWV3UERBbXVuYVoyRUQ0aS1FZTB4ZU0tck9NY3VXa1A0dnlndXN2aF9iWXBhQjBFQzRjMXFob0d2NnlPUndoYURkWUV3TXNiVXQyRG5icGxrdU9WRExQZWNJT2pmUEFMcFpJQ1VrcnhBb3czWU4teDJGd0hRNTJOenpOeV9DdWVtbU5zVUdLVjZUckx5LWtnNU0zOE5NOFBRZjhHT0prSHA4TFB3aGlVZnk?oc=5",
-      "source": "Fort Worth Report",
-      "summary": "Arlington assistant fire chief set to take Frisco Fire Department’s top job Fort Worth Report",
-      "published_at": "2026-12-03T21:00:23+00:00",
-      "category": "Fire",
+      "id": "5a69e9654191d29346a1",
+      "title": "Harris County deputy killed in motorcycle crash in North Texas, Pct. 2 constable says",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVXpwSExMZEdyYXZVV0duVjlIVTBzYXREaEJvSmozQWNIUWZ4R0hPcDVqNHlYLXVETTZmTUtnVGwzam14WHktOVJGbW9NalVKcS0xSTYtVzJnRE9QMHlzYWJXMkpfcThVcVU4eWdQODFlTVJLTW13UFdyeHhNbW53M3dkWnNha0dRQnVDeFFnWXQxWnVzQ1JDbk13cFNjQkxUcHE4NGtCczNRZkZNek9taU1VNVFDQlhUMDJ0c2ZCZFpKTGdMaGNfNXYxTjc2d3lVZlZmcmI4RHlTMmM?oc=5",
+      "source": "KHOU",
+      "summary": "Harris County deputy killed in motorcycle crash in North Texas, Pct. 2 constable says KHOU",
+      "published_at": "2026-12-03T21:30:01+00:00",
+      "category": "Traffic",
       "thumbnail": "",
       "official": false,
-      "caption": "🚒 FIRE — DFW\n\nArlington assistant fire chief set to take Frisco Fire Department’s top job\n\nSource: Fort Worth Report\nRead more: https://news.google.com/rss/articles/CBMitAFBVV95cUxOUW5xTWV3UERBbXVuYVoyRUQ0aS1FZTB4ZU0tck9NY3VXa1A0dnlndXN2aF9iWXBhQjBFQzRjMXFob0d2NnlPUndoYURkWUV3TXNiVXQyRG5icGxrdU9WRExQZWNJT2pmUEFMcFpJQ1VrcnhBb3czWU4teDJGd0hRNTJOenpOeV9DdWVtbU5zVUdLVjZUckx5LWtnNU0zOE5NOFBRZjhHT0prSHA4TFB3aGlVZnk?oc=5\n\nTexas News Roundup"
+      "caption": "🚧 TRAFFIC — DFW\n\nHarris County deputy killed in motorcycle crash in North Texas, Pct. 2 constable says\n\nSource: KHOU\nRead more: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVXpwSExMZEdyYXZVV0duVjlIVTBzYXREaEJvSmozQWNIUWZ4R0hPcDVqNHlYLXVETTZmTUtnVGwzam14WHktOVJGbW9NalVKcS0xSTYtVzJnRE9QMHlzYWJXMkpfcThVcVU4eWdQODFlTVJLTW13UFdyeHhNbW53M3dkWnNha0dRQnVDeFFnWXQxWnVzQ1JDbk13cFNjQkxUcHE4NGtCczNRZkZNek9taU1VNVFDQlhUMDJ0c2ZCZFpKTGdMaGNfNXYxTjc2d3lVZlZmcmI4RHlTMmM?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "d451904013efce7c6e44",
+      "title": "23-year-old motorcyclist killed in crash at intersection, Fort Worth police say",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqOFRnbUFIaXNtdHNTZ2JNaGZYVTBzTTl4Y1YtM3JDb3FHSVotU2ZYdnFiOVlfcDJPeFFmQUZkbld6RnBZZHVYdER1V1ZnUGt3czNHbjkyX1hZQUtpamFsMVRqREdTeEJKSDVfUW1hZlZFVlRpeFBYNXZKcmt1QdIBfkFVX3lxTFBROWk5cnpSM0h1RkdfUmtGVzUxZmpnSlQwc3UxcHpuVnIzQzlQOTJVd240NzFjTW40MkRxZ1hycVY1dDVhMmRkandOa1hqU1hZNmtBUE45WTNIV0RQV2l0dTMzOGZzRi1KY2ZaQWxYcm9tTTl2cTJNcldYWWhLQQ?oc=5",
+      "source": "Fort Worth Star-Telegram",
+      "summary": "23-year-old motorcyclist killed in crash at intersection, Fort Worth police say Fort Worth Star-Telegram",
+      "published_at": "2026-12-03T21:01:37+00:00",
+      "category": "Traffic",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🚧 TRAFFIC — DFW\n\n23-year-old motorcyclist killed in crash at intersection, Fort Worth police say\n\nSource: Fort Worth Star-Telegram\nRead more: https://news.google.com/rss/articles/CBMifkFVX3lxTFBqOFRnbUFIaXNtdHNTZ2JNaGZYVTBzTTl4Y1YtM3JDb3FHSVotU2ZYdnFiOVlfcDJPeFFmQUZkbld6RnBZZHVYdER1V1ZnUGt3czNHbjkyX1hZQUtpamFsMVRqREdTeEJKSDVfUW1hZlZFVlRpeFBYNXZKcmt1QdIBfkFVX3lxTFBROWk5cnpSM0h1RkdfUmtGVzUxZmpnSlQwc3UxcHpuVnIzQzlQOTJVd240NzFjTW40MkRxZ1hycVY1dDVhMmRkandOa1hqU1hZNmtBUE45WTNIV0RQV2l0dTMzOGZzRi1KY2ZaQWxYcm9tTTl2cTJNcldYWWhLQQ?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "305d25b5f037f52532a6",
@@ -1695,16 +1839,16 @@
       "caption": "🚒 FIRE — DFW\n\nFire Them All? | Just Wondering\n\nSource: FOX 4 News Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ReS0tNG1iTGVpcjRHak1nRFdpaElQRUxLOEFzTmlYdVFNekRpSXVnUHRFQV9tTHdtUGhDNlJxX1ZqVy1raTh3VUViMWhFaldPeFJlSWtZQ2sxVks4SFVmUk9EaFF2Z9IBZkFVX3lxTE1ReS0tNG1iTGVpcjRHak1nRFdpaElQRUxLOEFzTmlYdVFNekRpSXVnUHRFQV9tTHdtUGhDNlJxX1ZqVy1raTh3VUViMWhFaldPeFJlSWtZQ2sxVks4SFVmUk9EaFF2Zw?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "24584d93a028840bc18b",
-      "title": "Dallas ISD trustee seeks second vote on J.J. Rhoads closure",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRzI3ME5xSmtDVEh2dFJheUhPQkpRZERMZ2JiVi05TzRYT1RhREtaRGR2d3FXcUdvODdhQmJhRDhfX05JdmtLelhvMktZa3luZ1U5WUtxZjRwODFyTkM3QXpyZDEySUEzXzZicDF3UVhZYllwVmY2cHB2Q0JYS3M0T3ktcFFnc05Nc0N0NXprSE92VmtKSWc?oc=5",
-      "source": "Yahoo",
-      "summary": "Dallas ISD trustee seeks second vote on J.J. Rhoads closure Yahoo",
-      "published_at": "2026-12-03T19:57:27+00:00",
+      "id": "d2d4e96cbc65c0c47b97",
+      "title": "Dallas ISD trustee wants a second vote on closing J.J. Rhoads",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSHBRUnN4emh5N3p6T0s4T25VVjQtTnhDeTdxSG1ycWhJaHpBMkJURlNiSTg2dVdBSmp1QU9JVDBneHZCX2YxeU5NVnpYY1NIa2ZuZEFLVXBzZGhHeGF4REw0S3BVdkdLNXA2enFrbzl5R0k4MDAwVVI2TmVXMGdEWEJHWFZxWmprWHJMOXc1czNfa3dwQ0E?oc=5",
+      "source": "Dallas News",
+      "summary": "Dallas ISD trustee wants a second vote on closing J.J. Rhoads Dallas News",
+      "published_at": "2026-12-03T20:08:28+00:00",
       "category": "Traffic",
       "thumbnail": "",
       "official": false,
-      "caption": "🚧 TRAFFIC — DFW\n\nDallas ISD trustee seeks second vote on J.J. Rhoads closure\n\nSource: Yahoo\nRead more: https://news.google.com/rss/articles/CBMilgFBVV95cUxNRzI3ME5xSmtDVEh2dFJheUhPQkpRZERMZ2JiVi05TzRYT1RhREtaRGR2d3FXcUdvODdhQmJhRDhfX05JdmtLelhvMktZa3luZ1U5WUtxZjRwODFyTkM3QXpyZDEySUEzXzZicDF3UVhZYllwVmY2cHB2Q0JYS3M0T3ktcFFnc05Nc0N0NXprSE92VmtKSWc?oc=5\n\nTexas News Roundup"
+      "caption": "🚧 TRAFFIC — DFW\n\nDallas ISD trustee wants a second vote on closing J.J. Rhoads\n\nSource: Dallas News\nRead more: https://news.google.com/rss/articles/CBMilgFBVV95cUxOSHBRUnN4emh5N3p6T0s4T25VVjQtTnhDeTdxSG1ycWhJaHpBMkJURlNiSTg2dVdBSmp1QU9JVDBneHZCX2YxeU5NVnpYY1NIa2ZuZEFLVXBzZGhHeGF4REw0S3BVdkdLNXA2enFrbzl5R0k4MDAwVVI2TmVXMGdEWEJHWFZxWmprWHJMOXc1czNfa3dwQ0E?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "25aada75787629d98931",
@@ -1765,18 +1909,6 @@
       "thumbnail": "",
       "official": false,
       "caption": "🚧 TRAFFIC — DFW\n\nSmall plane crashes into Kaufman County home, killing 2 onboard, FAA says\n\nSource: Dallas News\nRead more: https://news.google.com/rss/articles/CBMimAFBVV95cUxQTWt1ZjRJY3VETXFseXRmb2s3VFdlNGJSY2hnOEI3SWZ3d2oyOGY1NkhJenhrMkFMVTdSYVhiandfbVN1bEEyMGh6UUFDb0dhQ19TcDNrYUlQYlN0bWQ5ajNMWS1HOU1IcUtuYUIzNTBmclRuVFBsQzJNN044MEpQRFctbHU3aEtReFRPTUhOdXRPRnp4bjBCSA?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "a29276b06c447b22a135",
-      "title": "At least two people killed in Kaufman County plane crash",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSkl6d1VPS29ScnFRenZ4bzltMllZbFB1OXV4ajdtUVFlN25JSDhuYl9fakR6c2VhbjYyVjFOY1gzZTZUaWR1Q3EteVYyUDJjZE1rYU9OZzJnQV93eDZWOUJfYW5LUEZaU2VVMTRGM01qMlhCdW1odWhpUDhOcXBZcWNmSlRPZ0pTdnczTHlBT1VfOHpwTG9ONDVBTmNaVDZhNkpxZG5Bc2vSAbABQVVfeXFMTWxUSjVoN2xiMFZBZDlXczAxSlRmd3lKSWhTdVVnZ0hRVXBDYmh1SDJNM1dyRlFYS0pCQmFWa0tsOFVLOUpwUUZCSEg0V3IzNTc2a0hoUlhJNjhoN0ItUnN2WThFa1ZDNmV5eGE1TWw1TDJIeG9Gcm5feEptTS02WUlFWENRU0RGNEZ6bEloWURpYUZBWmU0a1MzN0xvZ05iWDA3WnVWc3BjSVd5WTd3bG4?oc=5",
-      "source": "NBC 5 Dallas-Fort Worth",
-      "summary": "At least two people killed in Kaufman County plane crash NBC 5 Dallas-Fort Worth",
-      "published_at": "2026-12-03T18:32:48+00:00",
-      "category": "Traffic",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🚧 TRAFFIC — DFW\n\nAt least two people killed in Kaufman County plane crash\n\nSource: NBC 5 Dallas-Fort Worth\nRead more: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSkl6d1VPS29ScnFRenZ4bzltMllZbFB1OXV4ajdtUVFlN25JSDhuYl9fakR6c2VhbjYyVjFOY1gzZTZUaWR1Q3EteVYyUDJjZE1rYU9OZzJnQV93eDZWOUJfYW5LUEZaU2VVMTRGM01qMlhCdW1odWhpUDhOcXBZcWNmSlRPZ0pTdnczTHlBT1VfOHpwTG9ONDVBTmNaVDZhNkpxZG5Bc2vSAbABQVVfeXFMTWxUSjVoN2xiMFZBZDlXczAxSlRmd3lKSWhTdVVnZ0hRVXBDYmh1SDJNM1dyRlFYS0pCQmFWa0tsOFVLOUpwUUZCSEg0V3IzNTc2a0hoUlhJNjhoN0ItUnN2WThFa1ZDNmV5eGE1TWw1TDJIeG9Gcm5feEptTS02WUlFWENRU0RGNEZ6bEloWURpYUZBWmU0a1MzN0xvZ05iWDA3WnVWc3BjSVd5WTd3bG4?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "5394169e089bb5dc1c9d",
@@ -1923,28 +2055,16 @@
       "caption": "🚧 TRAFFIC — DFW\n\nUS plane crashes into Texas home near Dallas, bursts into flames; pilot, passenger killed\n\nSource: The Times of India\nRead more: https://news.google.com/rss/articles/CBMi7gFBVV95cUxOa2V0Wk81UGRoVGpvdVZvZ1pfNkVhbmxzd1owcFgtMHFnOFlZTUpNbGZPY1QzaDNHdVpJaDRhcVJ3aDFkd1pTb0FSdEVVT1MtUDZOcU41WldoQk03VkFNVHlNcExGNHI5RDhUTHl2cVVXWG1EMDRhTkJ4SDZUV0VyZTRBNXJ4bjVDanNWeWtXZ3FGdlNZZXVyRTlwVFZlQU5HbUF0cGYxaDFxcS1UMWpCMlZWMDQ3RHFVN0VZN2FJRktfY0FJSHhqaFhPZ2hsMWRDSVF1Skpma2l1clBGWmIzc2JUMndLeWtUVHR6RnBB0gHzAUFVX3lxTE5IYllHY2l6ampIMWgzZ2dnRU9fLWZ1eXRGaWtNNFh3b255ZHI5NWE3TXF4OEV1RDhXTm9ZQkRpekx6YXQyMTlrdGZSb0hTcjAwbjJoNGFFYnVpQ2JVWnZHRXpwZUR2ZEtQbExZRnpGN0NnTDdlUlFVTnlGNS1hN1JtRGVaYzY2LTNaMnJ3YXYwTUV3WnNrTmR1ZEUxY0x3WFNiS1pJM2N1SWNIU2t2NF9vVEVLeTNZcFRGQ1dCLUw5NXNjQmhhWFZtTDJ5eEpJdU5oLWx4WXN3WHhDYnIzMjlBVW4wNk5jR01TUW1faVhXLW8xaw?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "9778eda25bc9929bd3dc",
-      "title": "FAA Halts Flights to Dallas Fort Worth Airport",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWjJKdk9QWUJyUWtHVmhrcGxzamw5V0pjU2xoU0Z6X0xKY2pwZEc2ZVFsNEI1eGxWaGhwVk1GU3pMUzRJNUZEWHBYZTNwZVlxTjdtb0FOay1CM2MwR251eDdvWktBUDJ1SHhIQVlSaGVHclRuMDYxai05UDVqc2VVeWFoMi1udmY0bG84Qkw1M0RydGQ2U0JsSw?oc=5",
-      "source": "Wisevoter",
-      "summary": "FAA Halts Flights to Dallas Fort Worth Airport Wisevoter",
-      "published_at": "2026-12-03T14:30:25+00:00",
-      "category": "Traffic",
-      "thumbnail": "",
-      "official": false,
-      "caption": "🚧 TRAFFIC — DFW\n\nFAA Halts Flights to Dallas Fort Worth Airport\n\nSource: Wisevoter\nRead more: https://news.google.com/rss/articles/CBMimAFBVV95cUxNWjJKdk9QWUJyUWtHVmhrcGxzamw5V0pjU2xoU0Z6X0xKY2pwZEc2ZVFsNEI1eGxWaGhwVk1GU3pMUzRJNUZEWHBYZTNwZVlxTjdtb0FOay1CM2MwR251eDdvWktBUDJ1SHhIQVlSaGVHclRuMDYxai05UDVqc2VVeWFoMi1udmY0bG84Qkw1M0RydGQ2U0JsSw?oc=5\n\nTexas News Roundup"
-    },
-    {
-      "id": "0644c0cc2622452956df",
+      "id": "f33da788e61bc1db691f",
       "title": "Dallas cop turns a corner — and an AK-style rifle opens fire | Behind the Bodycam (Video)",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM0t4MEdhRm9ST1NDRGJMOHNvUnBCQ0ZhM0tkTngwQWpmQlhMcGpaV3d3TS1hT25MWFVIa1Q3bEpiUVRIOV9YcGdNbWVWeWhkU1BiYXJBSnp0RFUwdlliMm1IenFrb1hvdDZKTnNsYkxkWUt5cnBIamZ3Ykwwci1QRW1fTElPLUdmTllaZFBYVDFaTkgydkNSWENZeURhZ2RuWTR1YWVn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRGJsQ0ZfMkgyNVcyZDNVWUt1TTVqd0p4WjlXdzdtZndRR2FNd1BLMmVXT21uc2w1X3VucUJrQmJhSDlHMTV5X3R1V3JKLWdDY3duWnUyOWlCbS1sWE14U2ZZYlNfWkpZb1JXU3lDMVBSTVItYmY2RHRzS2hCa21ZSEoyaFhsOWhjUkdLLVJER2VEdFdSNUxHdUQ1Z09mSzVTMV84SUpaa2JIWmVGYUx2Tld3QmlzZDBUM2Q2MDdYSXNPSXE4R01ZVFhvTldfLXB5N1g4cVNraUQ2OXc?oc=5",
       "source": "New York Post",
       "summary": "Dallas cop turns a corner — and an AK-style rifle opens fire | Behind the Bodycam (Video) New York Post",
       "published_at": "2026-12-03T14:27:17+00:00",
       "category": "Fire",
       "thumbnail": "",
       "official": false,
-      "caption": "🚒 FIRE — DFW\n\nDallas cop turns a corner — and an AK-style rifle opens fire | Behind the Bodycam (Video)\n\nSource: New York Post\nRead more: https://news.google.com/rss/articles/CBMipgFBVV95cUxQM0t4MEdhRm9ST1NDRGJMOHNvUnBCQ0ZhM0tkTngwQWpmQlhMcGpaV3d3TS1hT25MWFVIa1Q3bEpiUVRIOV9YcGdNbWVWeWhkU1BiYXJBSnp0RFUwdlliMm1IenFrb1hvdDZKTnNsYkxkWUt5cnBIamZ3Ykwwci1QRW1fTElPLUdmTllaZFBYVDFaTkgydkNSWENZeURhZ2RuWTR1YWVn?oc=5\n\nTexas News Roundup"
+      "caption": "🚒 FIRE — DFW\n\nDallas cop turns a corner — and an AK-style rifle opens fire | Behind the Bodycam (Video)\n\nSource: New York Post\nRead more: https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRGJsQ0ZfMkgyNVcyZDNVWUt1TTVqd0p4WjlXdzdtZndRR2FNd1BLMmVXT21uc2w1X3VucUJrQmJhSDlHMTV5X3R1V3JKLWdDY3duWnUyOWlCbS1sWE14U2ZZYlNfWkpZb1JXU3lDMVBSTVItYmY2RHRzS2hCa21ZSEoyaFhsOWhjUkdLLVJER2VEdFdSNUxHdUQ1Z09mSzVTMV84SUpaa2JIWmVGYUx2Tld3QmlzZDBUM2Q2MDdYSXNPSXE4R01ZVFhvTldfLXB5N1g4cVNraUQ2OXc?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "049e0054c2bb06955e21",
@@ -1995,16 +2115,16 @@
       "caption": "🚧 TRAFFIC — DFW\n\nSmall plane crashes into home and bursts into flames southeast of Dallas\n\nSource: MySA\nRead more: https://news.google.com/rss/articles/CBMihAFBVV95cUxNTy1aNnJkVk1PWEhCWnJvUHF2dVFZYVVrOTdVWnV4Q3dkSDlESENUN21nclBQbkNad2M4b3JWblpWRUtyVWc0d0YwQ21mbVphOGVBS3h4Qm81R3RCdktoVlB5eFZkVEhkNFhXaFFGQklzZkFDN1dlTUJJb2U5d1RNX20tbl8?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "fa4a5c7452dc09b60f2a",
-      "title": "Harris County deputy killed in motorcycle crash in North Texas, Pct. 2 constable says",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT0pYMXNuV0NkQnp2anBPWFFZNFRZbGtrbUZRd1JselJKMkRCQmNsRmpzWkRuOUc2YlBqQkh3bEtSdXZlcjMtaWlVeThsN1RCYXA0dWlUdFRrMUtXQ3lYMFRvSGtRdWw4MHNLQ24yOTBvTUF5MUYzNVBsLXpQQU1xSGhtSlFra1I3NHZXZElmM1VJVW9meWxxbkdzN1M4ZG9SUkZ5LXdEQld5Q1MzbGxpWERnVFlpMW9fM2tmRU5SM1lCTlFlcjZhMXRPNWVtbHRvREtIY3o4SEhISG50?oc=5",
-      "source": "kens5.com",
-      "summary": "Harris County deputy killed in motorcycle crash in North Texas, Pct. 2 constable says kens5.com",
-      "published_at": "2026-12-03T08:00:00+00:00",
-      "category": "Traffic",
+      "id": "e5844d6e132da6afc942",
+      "title": "Who’s Really Running Your HOA? Dallas Dirt Goes Inside the Business of Community Management",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDZDcHZGOXZqaUZUQ0lxWW1mamxySnhqZm10M0dMMzJDcU5iOGVkejNtMTVqTmhXYkJvOE4yYTVxdVNLeE96V1ozS1c3T2prRVdzcW13cmgwV0hraS0yanA4Q19EZUFYNmtBSUV3dWpiXzJvMkptRlU1MFNoSlBidkZFOG01RWNIeFN0eU1iTnJMZjBwN2FZdFRuVkthdUsxS19ubDVHOWZZTkRIR0JsWU1IdFFhMmZkZFE3UEVDbDFSdw?oc=5",
+      "source": "CandysDirt.com",
+      "summary": "Who’s Really Running Your HOA? Dallas Dirt Goes Inside the Business of Community Management CandysDirt.com",
+      "published_at": "2026-12-03T10:28:52+00:00",
+      "category": "Community",
       "thumbnail": "",
       "official": false,
-      "caption": "🚧 TRAFFIC — DFW\n\nHarris County deputy killed in motorcycle crash in North Texas, Pct. 2 constable says\n\nSource: kens5.com\nRead more: https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT0pYMXNuV0NkQnp2anBPWFFZNFRZbGtrbUZRd1JselJKMkRCQmNsRmpzWkRuOUc2YlBqQkh3bEtSdXZlcjMtaWlVeThsN1RCYXA0dWlUdFRrMUtXQ3lYMFRvSGtRdWw4MHNLQ24yOTBvTUF5MUYzNVBsLXpQQU1xSGhtSlFra1I3NHZXZElmM1VJVW9meWxxbkdzN1M4ZG9SUkZ5LXdEQld5Q1MzbGxpWERnVFlpMW9fM2tmRU5SM1lCTlFlcjZhMXRPNWVtbHRvREtIY3o4SEhISG50?oc=5\n\nTexas News Roundup"
+      "caption": "📍 COMMUNITY — DFW\n\nWho’s Really Running Your HOA? Dallas Dirt Goes Inside the Business of Community Management\n\nSource: CandysDirt.com\nRead more: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDZDcHZGOXZqaUZUQ0lxWW1mamxySnhqZm10M0dMMzJDcU5iOGVkejNtMTVqTmhXYkJvOE4yYTVxdVNLeE96V1ozS1c3T2prRVdzcW13cmgwV0hraS0yanA4Q19EZUFYNmtBSUV3dWpiXzJvMkptRlU1MFNoSlBidkZFOG01RWNIeFN0eU1iTnJMZjBwN2FZdFRuVkthdUsxS19ubDVHOWZZTkRIR0JsWU1IdFFhMmZkZFE3UEVDbDFSdw?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "3a84356db72be287e625",
@@ -2043,16 +2163,16 @@
       "caption": "🚒 FIRE — DFW\n\nHoliday Fire Safety Reminders\n\nSource: Upper Arlington, OH (.gov)\nRead more: https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iMlpjOHBNZUpucFctU3M3eUlZN1NkUTk1WE5FZDZYcEp4d3BuOHU5aTZVb19kUFBsbFpxaEcwU2d3bG9xNXNTN1k3NmVRbF9RT2hURXlSSEdMZGhSTlNwa1l4MHlPYm12?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "8585abe2863c74f4c80c",
-      "title": "Small plane crashes into home and bursts into flames southeast of Dallas",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGoyaC16eVVpUEhpUWhkVDV4S09yUDF4Wmlmck1kV2tKb3RKZDVVSUFzYi1pVVlSZ1lzaUxsaXFXcmQ1MjJyci1UellwaUo3SFpEU0JVdFVEbTNTdlZMRloxc0xieTRZRDFqWWJjNUc4NmhUT0hyU01hUjFUY1QxemdhU0VEREc3NnJKMFVtZ1VURG5vRzV4TVp5UTVzd1Z3?oc=5",
-      "source": "AP News",
-      "summary": "Small plane crashes into home and bursts into flames southeast of Dallas AP News",
-      "published_at": "2026-12-03T04:50:00+00:00",
-      "category": "Traffic",
+      "id": "33cf4d78df5995d48196",
+      "title": "Mavs' players relish idea of having a new arena in downtown Dallas",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV0E1bzhhV2xCc254NFdXUG9kNVVhQkdzMnNHNEp2UTh6RWlTUHZaNWVlYW9HV0lXdS0xMkVPTGpzcHF3OUFtajNpcVprMmtPNEFqX1RpcWxiT1F2eHZoT3dWeU1PeFJLTVU2OWhWSGptWWJsdzdQdTNvMjhLZm5PN2t4d1hMTEd0NDJMbTczc1lJR0YxV3VvZEVYaFdlcTZaN1E?oc=5",
+      "source": "NBA.com",
+      "summary": "Mavs' players relish idea of having a new arena in downtown Dallas NBA.com",
+      "published_at": "2026-12-03T04:13:48+00:00",
+      "category": "Community",
       "thumbnail": "",
       "official": false,
-      "caption": "🚧 TRAFFIC — DFW\n\nSmall plane crashes into home and bursts into flames southeast of Dallas\n\nSource: AP News\nRead more: https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGoyaC16eVVpUEhpUWhkVDV4S09yUDF4Wmlmck1kV2tKb3RKZDVVSUFzYi1pVVlSZ1lzaUxsaXFXcmQ1MjJyci1UellwaUo3SFpEU0JVdFVEbTNTdlZMRloxc0xieTRZRDFqWWJjNUc4NmhUT0hyU01hUjFUY1QxemdhU0VEREc3NnJKMFVtZ1VURG5vRzV4TVp5UTVzd1Z3?oc=5\n\nTexas News Roundup"
+      "caption": "📍 COMMUNITY — DFW\n\nMavs' players relish idea of having a new arena in downtown Dallas\n\nSource: NBA.com\nRead more: https://news.google.com/rss/articles/CBMiogFBVV95cUxQV0E1bzhhV2xCc254NFdXUG9kNVVhQkdzMnNHNEp2UTh6RWlTUHZaNWVlYW9HV0lXdS0xMkVPTGpzcHF3OUFtajNpcVprMmtPNEFqX1RpcWxiT1F2eHZoT3dWeU1PeFJLTVU2OWhWSGptWWJsdzdQdTNvMjhLZm5PN2t4d1hMTEd0NDJMbTczc1lJR0YxV3VvZEVYaFdlcTZaN1E?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "7b0b9a9d63d400d20a44",
@@ -2067,6 +2187,18 @@
       "caption": "🚨 POLICE — DFW\n\nUpper Arlington police seek tips in case against former gymnastics coach\n\nSource: 10TV\nRead more: https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN3VIN2xpS0NPS3VScUVKVzcxX1FiRGtoSC15S0RYdUtOVzZoelAyT0w1eGE3TmlOWHhkNkZUNjQxQjZtdmpObTJ6b01LS0tNblhIVEdyaGxWMUlaMkp6OFMweElNbER6WmRHRDR0cXRBUzFDdWpBOFFha0pQSjJOdmxQbGdtQ2tJQmdwU3gtYWlUSVNTUXUyTGY4elZNRkE1a2psZHVqUlpVWFRKX1JCV1RDM2YxVDF0NTRRRmdVblZqbC1hZ2V5MEV4ZGdZSXNFNkg3eXF5Mzg0WDFQX3R4aV83TGw?oc=5\n\nTexas News Roundup"
     },
     {
+      "id": "a063626dc8660d670eaf",
+      "title": "Mavs chart transformational future in the heart of downtown Dallas",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdlJuQ0ZnRFctVlJlaHg4eGhra21FT1VmeGdJQkFqWVdBd0JZbzFIVVpXYXU1eXhodHktTk1iajFwTkJsSmxETlJGb0FSVkNGeFZidS1WazVDNlQ0YXRrcFR4QkVvdy05RDFkRWhtcWtHUzJWNDFBeWN0a1pqMXpZaFVTenR1OHNZSUR1QnJEVk9QWlJjV3VzQlk2OGE?oc=5",
+      "source": "NBA.com",
+      "summary": "Mavs chart transformational future in the heart of downtown Dallas NBA.com",
+      "published_at": "2026-12-03T01:14:47+00:00",
+      "category": "Community",
+      "thumbnail": "",
+      "official": false,
+      "caption": "📍 COMMUNITY — DFW\n\nMavs chart transformational future in the heart of downtown Dallas\n\nSource: NBA.com\nRead more: https://news.google.com/rss/articles/CBMinAFBVV95cUxPdlJuQ0ZnRFctVlJlaHg4eGhra21FT1VmeGdJQkFqWVdBd0JZbzFIVVpXYXU1eXhodHktTk1iajFwTkJsSmxETlJGb0FSVkNGeFZidS1WazVDNlQ0YXRrcFR4QkVvdy05RDFkRWhtcWtHUzJWNDFBeWN0a1pqMXpZaFVTenR1OHNZSUR1QnJEVk9QWlJjV3VzQlk2OGE?oc=5\n\nTexas News Roundup"
+    },
+    {
       "id": "e21b78bcf1ece9ed7961",
       "title": "William Holstine Obituary (1938 - 2026) - Plano, IL - Kendall County Now",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEx1RlpWNVl1ZzFVY196cUlrMm15ZVFjZHBmRUw4RDB0cWZDSnN6MFJ0RmhpUEF3RnR3RDJFcGZ0dTZrc2JSSEFXY0hnbmV0WnZEVGZDRWxuQkRRMlZWcFFxMEZIWE02WDhUX0FjWHVBeVBDVldLNl9WZERhQ0E1LWczLUNMVzNDMC04RnpsakZtOVNYbnVEV2dmXy0?oc=5",
@@ -2077,6 +2209,18 @@
       "thumbnail": "",
       "official": false,
       "caption": "🚒 FIRE — DFW\n\nWilliam Holstine Obituary (1938 - 2026) - Plano, IL - Kendall County Now\n\nSource: Legacy obituary\nRead more: https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEx1RlpWNVl1ZzFVY196cUlrMm15ZVFjZHBmRUw4RDB0cWZDSnN6MFJ0RmhpUEF3RnR3RDJFcGZ0dTZrc2JSSEFXY0hnbmV0WnZEVGZDRWxuQkRRMlZWcFFxMEZIWE02WDhUX0FjWHVBeVBDVldLNl9WZERhQ0E1LWczLUNMVzNDMC04RnpsakZtOVNYbnVEV2dmXy0?oc=5\n\nTexas News Roundup"
+    },
+    {
+      "id": "8b4c9efcc4ad3887033b",
+      "title": "Atlantis Fire buys DFW's Austin Morgan to deepen its home market",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPckhON3ZIOTBhSEdIQlpWanZfaFJwTGt2U2ZjVEZKRDVzQWNnaUpDSWJsUV9OOWNjMWFpYWNGcFJleWllcGtqRXR5NW5KR3JweUpvZDA5dHhKMUtkOEN2eVllZlVaSUVjWnJQNm1VVEZCVENMUEM1SUVLWjgzdjZ5VW9VaW9lWDQ1b3RQTDYxdTFuZHIteHJaQXNxTm1YQ28?oc=5",
+      "source": "Dealroom",
+      "summary": "Atlantis Fire buys DFW's Austin Morgan to deepen its home market Dealroom",
+      "published_at": "2026-12-03T00:09:42+00:00",
+      "category": "Fire",
+      "thumbnail": "",
+      "official": false,
+      "caption": "🚒 FIRE — DFW\n\nAtlantis Fire buys DFW's Austin Morgan to deepen its home market\n\nSource: Dealroom\nRead more: https://news.google.com/rss/articles/CBMinwFBVV95cUxPckhON3ZIOTBhSEdIQlpWanZfaFJwTGt2U2ZjVEZKRDVzQWNnaUpDSWJsUV9OOWNjMWFpYWNGcFJleWllcGtqRXR5NW5KR3JweUpvZDA5dHhKMUtkOEN2eVllZlVaSUVjWnJQNm1VVEZCVENMUEM1SUVLWjgzdjZ5VW9VaW9lWDQ1b3RQTDYxdTFuZHIteHJaQXNxTm1YQ28?oc=5\n\nTexas News Roundup"
     },
     {
       "id": "541b13869f84bd82cc75",
@@ -2223,16 +2367,16 @@
       "caption": "🚨 POLICE — DFW\n\nFires erupt at 2 mosques in Texas, prompting investigations\n\nSource: Dallas News\nRead more: https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTFLRFJTOXRoT0NYVkFxbWdjVnhYeWFqR21RSFR0Mzh5eFFjaXAtODVVdWJvUFNIWTJVSW9wcHlZaHZxZkU2NHpFQ0c3Qy1xV0RYWjB1WDJyU05yMzVQbDRzZkJ1WDZobjBqajEyVlJlc3B4R3RaRFp4ZG14V2h4cmtsd25vQjREeE1zZjhjdXBORTRLZzlxcllyTEE?oc=5\n\nTexas News Roundup"
     },
     {
-      "id": "85d19d3bae026e6e5fc6",
-      "title": "Southern Dallas County Fire District broke ground for third station at 1954 S. Ash Street.",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOVpkT3J5VktpYlluRk9QWVhnU3F0dlBaRUEydGc0NHltUm5meHVfclVCN0ZXT0IzRjlEUVJjYUNlbVU3SDRjVnNsUll5TXh2NU1RMzF6alBFU1BFdGdZN2tBaVVyUXVzZnJmTTRCUVdiSVhYc0FFNkpXYVdYM0RrVElFc05ZalAxTzBwbFFRUmRJSS1GT3RMQWhIdnNHbGNlZFl5eXZUM1l3VGp0dWsxUTU3WWVia3NYc1I5OGVsdGdidTJ4?oc=5",
-      "source": "Buffalo Reflex",
-      "summary": "Southern Dallas County Fire District broke ground for third station at 1954 S. Ash Street. Buffalo Reflex",
-      "published_at": "2026-12-02T06:02:35+00:00",
-      "category": "Fire",
+      "id": "6d84ebaf2fcedc28829c",
+      "title": "Man used \"bear hug\" to steal middle school student's phone, Fort Worth police say",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ2VWOE5BaVltUEhvQ0E5NnJpRFdOYjBZM2xpVTNWemhxQ1dsOS1BR0VFUEkxVGQ5NDQ1ZzJ1dTlyaGhBQW1Vc3VRZmhaMlUzOWxqYmtXdWNGVFFXWmZmaHpjZzYtbFphVzh1c1JIRm1yWlhYV3p6Skl2RzBMdHNfTlRhTmJyYWVMa0FhejZ6Tm5YT0RSU0hF?oc=5",
+      "source": "CBS News",
+      "summary": "Man used \"bear hug\" to steal middle school student's phone, Fort Worth police say CBS News",
+      "published_at": "2026-12-02T12:51:00+00:00",
+      "category": "Police",
       "thumbnail": "",
       "official": false,
-      "caption": "🚒 FIRE — DFW\n\nSouthern Dallas County Fire District broke ground for third station at 1954 S. Ash Street.\n\nSource: Buffalo Reflex\nRead more: https://news.google.com/rss/articles/CBMixAFBVV95cUxPOVpkT3J5VktpYlluRk9QWVhnU3F0dlBaRUEydGc0NHltUm5meHVfclVCN0ZXT0IzRjlEUVJjYUNlbVU3SDRjVnNsUll5TXh2NU1RMzF6alBFU1BFdGdZN2tBaVVyUXVzZnJmTTRCUVdiSVhYc0FFNkpXYVdYM0RrVElFc05ZalAxTzBwbFFRUmRJSS1GT3RMQWhIdnNHbGNlZFl5eXZUM1l3VGp0dWsxUTU3WWVia3NYc1I5OGVsdGdidTJ4?oc=5\n\nTexas News Roundup"
+      "caption": "🚨 POLICE — DFW\n\nMan used \"bear hug\" to steal middle school student's phone, Fort Worth police say\n\nSource: CBS News\nRead more: https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ2VWOE5BaVltUEhvQ0E5NnJpRFdOYjBZM2xpVTNWemhxQ1dsOS1BR0VFUEkxVGQ5NDQ1ZzJ1dTlyaGhBQW1Vc3VRZmhaMlUzOWxqYmtXdWNGVFFXWmZmaHpjZzYtbFphVzh1c1JIRm1yWlhYV3p6Skl2RzBMdHNfTlRhTmJyYWVMa0FhejZ6Tm5YT0RSU0hF?oc=5\n\nTexas News Roundup"
     }
   ]
 }
